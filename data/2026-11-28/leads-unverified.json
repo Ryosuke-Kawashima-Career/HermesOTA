@@ -1,0 +1,54 @@
+{
+  "run_date": "2026-11-28",
+  "status": "unverified_secondary_only",
+  "note": "AGENTS.md requires an opened primary source before any claim-level record is created in state/developments.json. All items below come from WebSearch result snippets only; no primary or trade-press source could be opened this run (network remains blocked per sources/2026-11-28/access-log.json). These are carried/updated leads for the next run with access, not claims.",
+  "supersedes": "data/2026-11-27/leads-unverified.json",
+  "leads": [
+    {
+      "topic": "Booking Holdings / Priceline FTC matter",
+      "priority": "highest",
+      "update_since_2026_11_27": "No material change in WebSearch snippets (query: 'Booking Holdings Priceline FTC settlement November 2026'). Still: no settlement signed; FTC staff told Priceline in July 2026 they intended to recommend a complaint over disclosures, fees, support and billing practices; Priceline in discussions with the FTC; a negotiated resolution would likely include payment to the FTC plus restitution to some U.S. consumers plus business-practice changes. $900M revenue-reduction / $100M G&A accrual figures repeated from the Q3 2026 10-Q paraphrase. Snippet repeats Booking's own language that FTC-sought penalties/restitution could exceed these booked amounts, and separately that Skift/other secondary reporting has cited a figure 'could exceed $1 billion'; a Techlicious piece frames this as an accounting charge, not cash already paid. Reuters is again cited (via secondary aggregation) as the source naming 'Guest Reservations' as the affiliate under FTC scrutiny; not named by the company. None of this has been read from the primary 10-Q filing.",
+      "candidate_primary_source": "https://www.sec.gov/Archives/edgar/data/0001075531/000107553126000045/bkng-20260930.htm",
+      "primary_source_status": "identified since 2026-11-26; still unreachable (CONNECT tunnel failed, HTTP 403 via proxy)",
+      "secondary_sources_in_snippet": [
+        "https://skift.com/?p=846888",
+        "https://skift.com/es/2026/11/18/booking-holdings-leaves-priceline-out-of-b2b-unit-amid-ftc-scrutiny/",
+        "https://www.techlicious.com/blog/priceline-owner-takes-1b-hit-over-alleged-deceptive-hotel-bookings/",
+        "https://www.pymnts.com/?p=2946012"
+      ],
+      "action_next_run": "Open the primary 10-Q URL directly once www.sec.gov is reachable; reconcile the $900M/$100M vs. >$1B vs. >$500M figures against the filing text itself, and check whether 'Guest Reservations' is named in the filing."
+    },
+    {
+      "topic": "Trip.com Group Q3 2026 results",
+      "priority": "medium",
+      "update_since_2026_11_27": "No change. WebSearch (query: 'Trip.com Group news November 2026') reconfirms the company's 2026-11-19 announcement (via secondary aggregator Plataforma Media) that Q3 2026 results are due 2026-12-01 (U.S. time), after market close, with a call the same day. No figures available yet; release date is now imminent (3 calendar days away from this run).",
+      "candidate_primary_source": "https://ctripcominternationalltd.gcs-web.com/ (investor relations news releases)",
+      "primary_source_status": "ir host blocked; not opened",
+      "action_next_run": "Not yet due. Revisit on or after 2026-12-01; do not expect Q3 financial figures before then. If access remains blocked past that date, this will be a second, independent material gap (missed earnings coverage) on top of the FTC-filing gap."
+    },
+    {
+      "topic": "Expedia Group x Meta Muse integration go-live",
+      "priority": "medium",
+      "update_since_2026_11_27": "No new WebSearch query targeted this specific item this cycle (general 'Expedia Group news' query returned only stale items from May-September 2026: Alfonso Paredes B2B/Supply unification, Bill Watkins advertising appointment, Derek Andersen CFO appointment, a reported Tiqets acquisition agreement with no date available, and a Q2 2026 earnings webcast reference). Carried unchanged from 2026-11-27: Skift (2026-11-09) reported the Expedia-in-Meta-Muse hotel booking integration live in the US; cancellations/rebooking excluded, routed to Expedia support since Expedia remains merchant of record. Still unverified because skift.com and ir.expediagroup.com remain blocked.",
+      "candidate_primary_source": "https://skift.com/2026/11/09/expedia-goes-live-on-muse-but-its-ai-wins-are-inside-its-own-apps/",
+      "primary_source_status": "blocked (host not allowed); not re-attempted this run (already confirmed blocked twice)",
+      "action_next_run": "Open the Skift article directly, and look for an Expedia or Meta primary announcement/press release of the same go-live, once trade-press and IR hosts are reachable. Also check whether the reported Tiqets acquisition agreement has a primary source and closing date."
+    },
+    {
+      "topic": "Airbnb Q3 2026 AI developments (shareholder letter, AI travel agent)",
+      "priority": "medium",
+      "update_since_2026_11_27": "WebSearch (query: 'Airbnb AI agent news November 2026') returned secondary coverage, all referencing the same Q3 2026 results (released 2026-11-05) and CEO Brian Chesky statements: planned AI trip-planning/booking agent targeted for first-half 2027 rollout, to cover 'every vertical in travel' via partner integrations within the Airbnb app; ~40% of Q3 2026 support issues resolved without a human agent (up from roughly a third in Q2 2026, per secondary paraphrase); Q3 revenue reported at $4.87B, up 19%, with raised full-year 2026 revenue growth guidance to 'high teens' (unverified against primary 8-K/shareholder letter). A separate 2026 Fall Update reportedly added AI-assisted natural-language/voice search, described as distinct from the future agent. No figures or claims here have been read from Airbnb's primary shareholder letter or 8-K.",
+      "candidate_primary_source": "Airbnb Q3 2026 shareholder letter (8-K exhibit), via news.airbnb.com or SEC EDGAR",
+      "primary_source_status": "news.airbnb.com and sec.gov both blocked; not opened",
+      "action_next_run": "Open Airbnb's Q3 2026 shareholder letter primary document once news.airbnb.com or sec.gov is reachable; confirm 40% support-automation figure, Q3 revenue/growth-guidance figures, and the precise H1 2027 agent-timeline wording."
+    },
+    {
+      "topic": "MakeMyTrip (India) Ltd. SEBI IPO clearance",
+      "priority": "low",
+      "update_since_2026_11_27": "No material change. WebSearch (query: 'MakeMyTrip IPO SEBI November 2026') reconfirms SEBI issued final observations 2026-11-06 on the confidentially-filed draft papers (filed July 2026), publicized on SEBI's site around 2026-11-09; IPO structured entirely as an offer-for-sale by MakeMyTrip (the Nasdaq-listed parent) and ibibo Group Holdings (Singapore) Pte Ltd, so the company receives no primary proceeds. Issue size, price band, and dates remain unannounced; a widely repeated $1B+ size figure is attributed to press reports, not the filing. Company must still file a final offer document before the issue opens.",
+      "candidate_primary_source": "SEBI filings / MakeMyTrip (India) Ltd. draft red herring prospectus",
+      "primary_source_status": "not opened (host access to SEBI/filing portals not tested this run; general network block applies session-wide)",
+      "action_next_run": "Check SEBI and MakeMyTrip (India) Ltd. filings once reachable; confirm relationship/disclosure obligations tying back to Nasdaq-listed MakeMyTrip Limited's own filings."
+    }
+  ]
+}

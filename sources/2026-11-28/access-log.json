@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-11-28",
+  "retrieval_timestamp_utc": "2026-11-28T17:46:15Z",
+  "environment_check": {
+    "tool": "get_environment",
+    "result": {
+      "network": {
+        "type": "limited",
+        "allow_mcp_servers": true,
+        "allow_package_managers": true,
+        "allowed_hosts": []
+      },
+      "is_default": true,
+      "editable_by_you": true
+    },
+    "note": "Identical to every run since 2026-11-21 (eighth consecutive day). allowed_hosts remains empty."
+  },
+  "probes": [
+    {
+      "method": "curl (Bash)",
+      "target": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany",
+      "timestamp_utc": "2026-11-28T17:46:00Z",
+      "result": "FAILED",
+      "detail": "curl exit 56: CONNECT tunnel failed, response 403. Agent-proxy log: connect_rejected, HTTP 403 for www.sec.gov:443."
+    },
+    {
+      "method": "WebFetch",
+      "target": "https://ir.bookingholdings.com/",
+      "timestamp_utc": "2026-11-28T17:46:05Z",
+      "result": "FAILED",
+      "detail": "getaddrinfo ENOTFOUND ir.bookingholdings.com (host not in allowed network domains for this session)."
+    },
+    {
+      "method": "WebSearch",
+      "result": "AVAILABLE",
+      "detail": "WebSearch remained usable and returned secondary-source snippets, as in all prior runs since 2026-11-21. Five targeted queries run this cycle (Booking/Priceline FTC, Expedia Group general, Airbnb AI agent, MakeMyTrip SEBI IPO, Trip.com Group general). Snippets are discovery aids only, not opened primary sources, per AGENTS.md; no claim-level records were created from them."
+    }
+  ],
+  "conclusion": "Blocker first identified 2026-11-21 is unchanged on 2026-11-28 (eighth consecutive scheduled run). No environment-change tool (update_environment) was called this run, consistent with the standing decision recorded in state/coverage-2026-11-23.json through state/coverage-2026-11-27.json that such a change requires live human approval not available to an unattended scheduled run, and that a prior retry was refused by the tool itself with an explicit instruction not to retry from an unattended run.",
+  "remediation_unchanged": "A person must either run this routine with \"Run now\" and approve the update_environment host-allowlist prompt, or add the hosts manually in the environment's Network access settings (session menu -> Edit environment -> Limited -> Allowed domains): www.sec.gov, data.sec.gov, sec.gov, news.airbnb.com, ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, ctripcominternationalltd.gcs-web.com, www.prnewswire.com, www.globenewswire.com, www.businesswire.com, www.agoda.com, group.trip.com, skift.com, www.phocuswire.com."
+}
