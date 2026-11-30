@@ -1,0 +1,22 @@
+{
+  "cutoff": "2026-11-30T17:46:11Z",
+  "window_start": "2026-11-29T17:45:46Z",
+  "companies": [
+    "Booking Holdings",
+    "Expedia Group",
+    "Trip.com Group",
+    "MakeMyTrip",
+    "Airbnb"
+  ],
+  "source_manifest": null,
+  "new_developments_added": 0,
+  "status": "blocked_network_access",
+  "limitations": "Tenth consecutive run blocked by the identical condition first reported 2026-11-21: get_environment shows network.type=limited, allowed_hosts=[], unchanged. This run re-ran the standard probes: curl to www.sec.gov and ir.bookingholdings.com (both CONNECT tunnel failed / connect_rejected, HTTP 403 via the agent proxy), and WebFetch to ir.bookingholdings.com and the Booking Holdings Q3 2026 10-Q URL on www.sec.gov (both getaddrinfo ENOTFOUND). Per the explicit instruction recorded on 2026-11-23 and reaffirmed through 2026-11-29 that a retried update_environment request was refused outright by the tool itself with a message that unattended scheduled runs cannot obtain human approval and the request should not be retried, update_environment was not called this run. WebSearch remained available; five targeted queries (Booking Holdings/Priceline FTC settlement status, Trip.com Group Q3 2026 earnings date, Expedia Group general news, Airbnb AI agent news, MakeMyTrip SEBI IPO price band) surfaced no material change versus 2026-11-29's leads -- all carried-forward items, with two reconciliation-relevant discrepancies now flagged for the next run with access: Airbnb's Q3 support-automation figure is reported as both 30% and 40% across secondary outlets, and Expedia's B2B growth figure is reported as both 19% (bookings) and 23% (a differently-scoped figure) across secondary outlets. Trip.com Group's Q3 2026 release is confirmed for 2026-12-01, now one calendar day away. Per AGENTS.md, none of this run's WebSearch output is claim-level evidence, so no new entries were added to state/developments.json. Because this blocker has now persisted ten consecutive days and a scheduled primary earnings release is imminent, this run escalated to the account owner via a push notification rather than only recording the gap in the report.",
+  "access_log": "sources/2026-11-30/access-log.json",
+  "leads": "data/2026-11-30/leads-unverified.json",
+  "report": "reports/daily/2026-11-30.md",
+  "validated_at": null,
+  "validation_path": null,
+  "prior_checkpoint": "state/coverage-2026-11-29.json",
+  "remediation": "Unchanged from 2026-11-21 through 2026-11-29: a person needs to either (a) start this routine with \"Run now\" and approve the update_environment host-allowlist request when prompted, or (b) add the hosts manually in the environment's Network access settings (cloud environment menu in the session title bar -> Edit -> Limited -> Allowed domains): www.sec.gov, data.sec.gov, sec.gov, news.airbnb.com, ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, ctripcominternationalltd.gcs-web.com, www.prnewswire.com, www.globenewswire.com, www.businesswire.com, www.agoda.com, group.trip.com, skift.com, www.phocuswire.com. This is now a ten-day-old unresolved blocker. Trip.com Group's Q3 2026 earnings are due 2026-12-01 (1 day after this run); if the blocker persists past that date, the routine will also miss covering a scheduled primary earnings release in real time, a second, independent material gap on top of the standing nine-plus-day Priceline/FTC filing gap."
+}
