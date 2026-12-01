@@ -1,0 +1,53 @@
+{
+  "run_date": "2026-12-01",
+  "status": "unverified_secondary_only",
+  "note": "AGENTS.md requires an opened primary source before any claim-level record is created in state/developments.json. All items below come from WebSearch result snippets only; no primary or trade-press source could be opened this run (network remains blocked per sources/2026-12-01/access-log.json). These are carried/updated leads for the next run with access, not claims.",
+  "supersedes": "data/2026-11-30/leads-unverified.json",
+  "leads": [
+    {
+      "topic": "Trip.com Group Q3 2026 results",
+      "priority": "highest (escalated -- release was due today, 2026-12-01)",
+      "update_since_2026_11_30": "The scheduled release date (2026-12-01 U.S. time, after market close) has arrived during this run, but WebSearch could not confirm whether it has actually been published. Two queries ('Trip.com Group Q3 2026 earnings results December 2026' and '\"Trip.com\" third quarter 2026 results financial release') both returned only Q3 2025 (released 2025-11-17) and Q2 2026 (released 2026-09-15) results as the most recent indexed figures -- no Q3 2026 revenue/income figures appeared in any snippet. One candidate URL surfaced repeatedly: https://www.sec.gov/Archives/edgar/data/0001269238/000119312526392473/d167816dex991.htm, titled by the search index as 'Trip.com Group Ltd - Form 6-K - FY2026'. Its accession number (000119312526392473) is sequentially later than the Q2 2026 6-K exhibit seen in prior runs (000119312526281805), which is consistent with it being a newer filing, but WebFetch to www.sec.gov failed (getaddrinfo ENOTFOUND, host not allowlisted), so its date and content could not be confirmed. This URL is NOT confirmed to be the Q3 2026 earnings release -- it is an unopened candidate only.",
+      "candidate_primary_source": "https://www.sec.gov/Archives/edgar/data/0001269238/000119312526392473/d167816dex991.htm (candidate, unconfirmed); https://ctripcominternationalltd.gcs-web.com/ (investor relations news releases)",
+      "primary_source_status": "www.sec.gov and ctripcominternationalltd.gcs-web.com both blocked; not opened",
+      "action_next_run": "This is now the top-priority item. Open the candidate SEC 6-K exhibit URL and/or investors.trip.com as soon as either host is reachable to determine: (a) whether Q3 2026 results have been released, (b) the exact release date/time, and (c) the reported financial figures. If the block persists, the next run must explicitly record that a scheduled primary earnings release was missed in real time, separately from the standing FTC-filing gap below."
+    },
+    {
+      "topic": "Booking Holdings / Priceline FTC matter",
+      "priority": "highest",
+      "update_since_2026_11_30": "No material change. WebSearch (query: 'Booking Holdings Priceline FTC settlement December 2026') reconfirms status unchanged: no finalized FTC settlement found; per the Q3 2026 10-Q paraphrase, Priceline remains in discussions with the FTC and litigation remains possible. $900M revenue-reduction / $100M accrued-loss figures repeated. Exposure estimates remain disputed across secondary sources (could exceed $1 billion per Skift-attributed coverage; above $500 million per other secondary coverage). The Priceline/'Booking Partner' B2B division exclusion item (Skift, translated, 2026-11-18) is unchanged and still unverified -- skift.com remains unreachable. A Reuters-reported identification of the undisclosed B2B affiliate as 'Guest Reservations' surfaced again this run via a search synthesis, but this is still secondary-source paraphrase, not a primary filing or an opened Reuters article.",
+      "candidate_primary_source": "https://www.sec.gov/Archives/edgar/data/0001075531/000107553126000045/bkng-20260930.htm",
+      "primary_source_status": "identified since 2026-11-26; still unreachable (curl timeout/HTTP 000 and CONNECT 403 via proxy this run; WebFetch not separately re-probed against this exact URL this run after a different sec.gov URL failed identically)",
+      "secondary_sources_in_snippet": [
+        "https://skift.com/es/2026/11/18/booking-holdings-leaves-priceline-out-of-b2b-unit-amid-ftc-scrutiny/",
+        "https://www.techlicious.com/blog/priceline-owner-takes-1b-hit-over-alleged-deceptive-hotel-bookings/",
+        "https://www.pymnts.com/cpi-posts/ftc-targets-booking-holdings-in-hotel-booking-advertising-probe/"
+      ],
+      "action_next_run": "Open the primary 10-Q URL directly once www.sec.gov is reachable; reconcile the $900M/$100M vs. >$1B vs. >$500M figures against the filing text itself; verify the Priceline/Booking Partner exclusion and the 'Guest Reservations' identification against a primary or independently-opened source once skift.com or an official Booking Holdings release is reachable."
+    },
+    {
+      "topic": "Expedia Group Q3 2026 results and related news",
+      "priority": "medium",
+      "update_since_2026_11_30": "No material change. WebSearch (query: 'Expedia Group news December 2026') found no December-dated items; most recent remains the 2026-11-04 Q3 2026 results (Total Gross Bookings +11%, revenue +12%) and the $0.48/share quarterly dividend declared 2026-11-04, payable 2026-12-10 (a December-dated event, but a routine dividend-payment date, not new news this run). The conflicting B2B growth figures (19% bookings-growth vs. 23% in a differently-scoped figure) remain unreconciled from prior runs; this run's search did not surface new context on the discrepancy. The previously reported Washington WARN notice for 58 Seattle role cuts remains unverified against a primary or fully independent source.",
+      "candidate_primary_source": "https://www.sec.gov/ (Expedia Group Form 10-Q, Q3 2026); ir.expediagroup.com earnings release and transcript",
+      "primary_source_status": "sec.gov and ir.expediagroup.com both blocked; not opened",
+      "action_next_run": "Open Expedia's Q3 2026 earnings release/10-Q and the 2026-11-04 call transcript once a primary IR or SEC host is reachable; reconcile the conflicting B2B growth percentages (19% vs. 23%); verify the WARN notice layoff figure against Washington state's public WARN database or an Expedia statement."
+    },
+    {
+      "topic": "Airbnb Q3 2026 AI developments (shareholder letter, AI travel agent)",
+      "priority": "medium",
+      "update_since_2026_11_30": "No material change. WebSearch (query: 'Airbnb AI agent launch news late November 2026') found no news dated after the Q3 2026 earnings release (2026-11-05); all results still describe the AI travel agent as targeted for first-half-2027 availability and still in development, with CEO Brian Chesky quoted ('We first need to launch the agent. We need to refine it. Then we figure out how ads work in that new world.'). Separately, the 2026 Fall Update's AI-assisted natural-language/voice search (launched 2026-09-30 per TechCrunch coverage cited in snippets) was reconfirmed as already available, distinct from the unreleased trip-planning agent -- this lifecycle distinction (launched feature vs. announced/piloted agent) should be preserved once primary-sourced. The unresolved 30% vs. 40% support-automation discrepancy from prior runs was not addressed by this run's query and remains outstanding.",
+      "candidate_primary_source": "Airbnb Q3 2026 shareholder letter (8-K exhibit), via news.airbnb.com or SEC EDGAR",
+      "primary_source_status": "news.airbnb.com and sec.gov both blocked; not opened",
+      "action_next_run": "Open Airbnb's Q3 2026 shareholder letter primary document once a primary host is reachable; confirm the support-automation figure (30% vs. 40% discrepancy), Q3 revenue/growth-guidance figures, the exact H1 2027 agent-timeline wording, and separately confirm the Fall 2026 AI-search feature's launch scope/geography against a primary or official product page."
+    },
+    {
+      "topic": "MakeMyTrip (India) Ltd. SEBI IPO",
+      "priority": "low",
+      "update_since_2026_11_30": "No material change. WebSearch (query: 'MakeMyTrip IPO SEBI price band December 2026') reconfirms SEBI issued final observations on 2026-11-06 on the confidentially-filed draft papers; structure remains an entire offer-for-sale by MakeMyTrip Limited (Nasdaq parent) and ibibo Group Holdings (Singapore) Pte Ltd, with no fresh capital to the company. No December-dated source confirming a price band, RHP filing, or subscription dates was found; secondary coverage consistently says the price band will be disclosed with the red herring prospectus, closer to the subscription window. Issue size (reportedly $1 billion+) remains unverified.",
+      "candidate_primary_source": "SEBI filings / MakeMyTrip (India) Ltd. draft red herring prospectus; NSE/BSE listing filings",
+      "primary_source_status": "not opened (SEBI/NSE/BSE hosts not on allowlist; general network block applies session-wide)",
+      "action_next_run": "Check SEBI, NSE and BSE filing portals and MakeMyTrip (India) Ltd.'s RHP once reachable; confirm issue size, price band, lead managers, and disclosure ties back to Nasdaq-listed MakeMyTrip Limited's own filings."
+    }
+  ]
+}
