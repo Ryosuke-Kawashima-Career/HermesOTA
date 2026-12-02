@@ -1,0 +1,79 @@
+{
+  "run_date": "2026-12-02",
+  "retrieval_timestamp_utc": "2026-12-02T17:46:42Z",
+  "environment_check": {
+    "tool": "get_environment",
+    "result": {
+      "network": {
+        "type": "limited",
+        "allow_mcp_servers": true,
+        "allow_package_managers": true,
+        "allowed_hosts": []
+      },
+      "is_default": true,
+      "editable_by_you": true,
+      "environment_id": "env_0144bVPgkceBiXkkQE9ZG6Pv",
+      "name": "Default"
+    },
+    "note": "Identical to every run since 2026-11-21. This is the twelfth consecutive scheduled run with allowed_hosts empty."
+  },
+  "probes": [
+    {
+      "method": "curl (Bash)",
+      "target": "https://www.sec.gov/",
+      "timestamp_utc": "2026-12-02T17:46:42Z",
+      "result": "FAILED",
+      "detail": "HTTP code 000; agent-proxy summary: connect_rejected, HTTP 403 (host not allowed for this session)."
+    },
+    {
+      "method": "curl (Bash)",
+      "target": "https://ir.bookingholdings.com/",
+      "timestamp_utc": "2026-12-02T17:46:42Z",
+      "result": "FAILED",
+      "detail": "HTTP code 000; agent-proxy summary: connect_rejected, HTTP 403."
+    },
+    {
+      "method": "curl (Bash)",
+      "target": "https://investors.trip.com/",
+      "timestamp_utc": "2026-12-02T17:46:42Z",
+      "result": "FAILED",
+      "detail": "HTTP code 000; agent-proxy summary: connect_rejected, HTTP 403."
+    },
+    {
+      "method": "curl (Bash)",
+      "target": "https://ir.expediagroup.com/",
+      "timestamp_utc": "2026-12-02T17:46:42Z",
+      "result": "FAILED",
+      "detail": "HTTP code 000; agent-proxy summary: connect_rejected, HTTP 403."
+    },
+    {
+      "method": "curl (Bash)",
+      "target": "https://news.airbnb.com/",
+      "timestamp_utc": "2026-12-02T17:46:42Z",
+      "result": "FAILED",
+      "detail": "HTTP code 000; agent-proxy summary: connect_rejected, HTTP 403."
+    },
+    {
+      "method": "WebFetch",
+      "target": "https://ctripcominternationalltd.gcs-web.com/news-releases",
+      "timestamp_utc": "2026-12-02T17:50:00Z",
+      "result": "FAILED",
+      "detail": "getaddrinfo ENOTFOUND ctripcominternationalltd.gcs-web.com (host not in allowed network domains for this session)."
+    },
+    {
+      "method": "WebFetch",
+      "target": "https://www.sec.gov/Archives/edgar/data/0001269238/000119312526484283/d150743dex991.htm",
+      "timestamp_utc": "2026-12-02T17:50:10Z",
+      "result": "FAILED",
+      "detail": "getaddrinfo ENOTFOUND www.sec.gov. This candidate URL (surfaced by WebSearch as the apparent Trip.com Group Q3 2026 Form 6-K exhibit, accession number 000119312526484283) could not be opened to confirm or extract figures. Per the tool's own guidance to stop further host probes once hosts fail identically, no further WebFetch probes were attempted this run."
+    },
+    {
+      "method": "WebSearch",
+      "result": "AVAILABLE",
+      "detail": "WebSearch remained usable and returned secondary-source snippets/synthesis, as in all prior runs since 2026-11-21. Five targeted queries run this cycle: (1) 'Trip.com Group Q3 2026 earnings release November December 2026', (2) '\"Trip.com Group\" \"third quarter of 2026\" financial results reports', (3) 'Booking Holdings Priceline FTC settlement December 2026', (4) 'Expedia Group news December 2026', (5) 'Airbnb AI agent news late November December 2026', (6) 'MakeMyTrip IPO SEBI price band RHP December 2026'. Snippets/synthesis are discovery aids only, not opened primary sources, per AGENTS.md; no claim-level records were created from them."
+    }
+  ],
+  "update_environment_decision": "Not called this run. Per the standing decision recorded in state/coverage-2026-11-23.json through state/coverage-2026-12-01.json, a prior retried update_environment request was refused outright by the tool itself with an explicit instruction that unattended scheduled runs cannot obtain live human approval and the request should not be retried. This run's get_environment call gave no indication that condition has changed (network.type still 'limited', allowed_hosts still empty), so update_environment was not attempted again.",
+  "conclusion": "Blocker first identified 2026-11-21 is unchanged on 2026-12-02 (twelfth consecutive scheduled run). WebSearch's own synthesis now describes specific Q3 2026 figures for Trip.com Group (e.g. RMB19.3 billion / US$2.9 billion total net revenue) attributed to an SEC Form 6-K exhibit dated around the 2026-12-01 scheduled release, but this run could not open that exhibit (or any other primary source) to verify the figures, the exact filing date, or that the WebSearch synthesis was not itself conflating prior-year data. Per AGENTS.md 'Open the source before citing its contents,' this remains an unverified lead, not a claim.",
+  "remediation_unchanged": "A person must either run this routine with \"Run now\" and approve the update_environment host-allowlist prompt, or add the hosts manually in the environment's Network access settings (cloud environment menu in the session title bar -> Edit -> Limited -> Allowed domains): www.sec.gov, data.sec.gov, sec.gov, news.airbnb.com, ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, ctripcominternationalltd.gcs-web.com, www.prnewswire.com, www.globenewswire.com, www.businesswire.com, www.agoda.com, group.trip.com, skift.com, www.phocuswire.com."
+}
