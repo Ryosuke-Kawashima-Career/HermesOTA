@@ -1,0 +1,56 @@
+{
+  "run_date": "2026-12-03",
+  "status": "unverified_secondary_only",
+  "note": "AGENTS.md requires an opened primary source before any claim-level record is created in state/developments.json. All items below come from WebSearch result snippets/synthesis only; no primary or trade-press source could be opened this run (network remains blocked per sources/2026-12-03/access-log.json). These are carried/updated leads for the next run with access, not claims.",
+  "supersedes": "data/2026-12-02/leads-unverified.json",
+  "leads": [
+    {
+      "topic": "Trip.com Group Q3 2026 results",
+      "priority": "highest (release apparently occurred 2026-12-01; figures still unverified)",
+      "update_since_2026_12_02": "WebSearch synthesis is now more specific and self-consistent than on 2026-12-02: it states the earnings release, filed as Exhibit 99.1 to a Form 6-K on SEC EDGAR, is dated 2026-12-01, and reports total net revenues of RMB19.3 billion (US$2.9 billion) -- consistent with 2026-12-02's figure -- plus two new details: (a) international-platform gross bookings up approximately 50% year-over-year and inbound travel bookings up at a 'high double-digit rate' year-over-year; (b) net income attributable to shareholders of RMB4.8 billion, versus RMB19.9 billion in Q3 2025, with EPS of $1.32 on $2.87 billion revenue against a consensus of $1.07/$2.81 billion, sourced to Earnings Whispers, which itself flags these as preliminary. The search synthesis separately re-flags that RTTNews/AP coverage in its result set describes Q3 2025, not Q3 2026, and should not be used -- the same caution as 2026-12-02. An allinvestview.com page titled 'Q3 2026 results' (dated 2026-11-18, i.e. before the release) was flagged by the search synthesis itself as describing Q2 figures and internally inconsistent; do not use. None of these figures have been verified against an opened primary source. The year-over-year net-income comparison (RMB4.8B vs RMB19.9B) is large enough that it may reflect a one-off item in either period (e.g. an equity-investment gain/loss) rather than a pure operating decline; this must be checked against the filing's MD&A, not inferred.",
+      "candidate_primary_source": "https://www.sec.gov/Archives/edgar/data/0001269238/000119312526484283/d150743dex991.htm (candidate, unopened); https://ctripcominternationalltd.gcs-web.com/ (investor relations news releases, unopened)",
+      "primary_source_status": "www.sec.gov and ctripcominternationalltd.gcs-web.com both blocked; not opened",
+      "action_next_run": "Top priority, now a two-day-old release still unverified. Open the candidate SEC 6-K exhibit URL (or the gcs-web.com IR news-releases page) as soon as either host is reachable. Confirm: (a) exact filed/release date, (b) reporting period is the three months ended 2026-09-30, (c) net revenue, net income (and whether the RMB4.8B/RMB19.9B YoY swing reflects a one-off item), segment revenues, and expense figures against the filing text itself -- not WebSearch's paraphrase, and (d) GAAP/non-GAAP basis and RMB/USD convenience-translation rate. Only once opened should any figure be promoted into state/developments.json."
+    },
+    {
+      "topic": "Booking Holdings / Priceline FTC matter",
+      "priority": "highest",
+      "update_since_2026_12_02": "No material change. WebSearch (query: 'Booking Holdings Priceline FTC settlement December 2026') reconfirms: no finalized FTC settlement; Priceline remains in discussions with the FTC per the Q3 2026 10-Q paraphrase, with litigation still possible. $900M revenue-reduction / $100M accrued-loss figures repeated. Exposure estimates remain disputed: Booking itself reportedly says the FTC may seek restitution/penalties exceeding $1 billion, while a Reuters figure cited by PYMNTS says potential penalties could exceed $500 million -- unreconciled. The FTC staff notice is dated July 2026 and concerns disclosures, fees, customer support, and billing practices; Reuters is again cited (via secondary coverage) as identifying the undisclosed B2B affiliate as 'Guest Reservations'. New item surfaced this run, unrelated to the FTC matter: a Texas Attorney General settlement in which Booking.com's parent paid US$9.5 million over hidden/junk-fee allegations (Yahoo Finance/CTV News coverage of a PYMNTS CPI post) -- this is a separate state-level matter, not the FTC proceeding, and is recorded here as a new, distinct, still-unverified lead rather than folded into the FTC item.",
+      "candidate_primary_source": "https://www.sec.gov/Archives/edgar/data/0001075531/000107553126000045/bkng-20260930.htm",
+      "primary_source_status": "identified since 2026-11-26; still unreachable this run",
+      "secondary_sources_in_snippet": [
+        "https://skift.com/2026/11/03/booking-takes-1-billion-hit-over-possible-ftc-settlement-sees-mixed-travel-market/",
+        "https://skift.com/es/2026/11/18/booking-holdings-leaves-priceline-out-of-b2b-unit-amid-ftc-scrutiny/",
+        "https://www.techlicious.com/blog/priceline-owner-takes-1b-hit-over-alleged-deceptive-hotel-bookings/",
+        "https://www.pymnts.com/cpi-posts/ftc-targets-booking-holdings-in-hotel-booking-advertising-probe/",
+        "https://www.pymnts.com/cpi-posts/texas-reaches-settlement-with-booking-holdings-in-junk-fee-case/",
+        "https://finance.yahoo.com/news/texas-fines-booking-com-9-090555138.html"
+      ],
+      "action_next_run": "Open the primary 10-Q URL directly once www.sec.gov is reachable; reconcile the $900M/$100M vs. >$1B vs. >$500M figures against the filing text itself. Separately, open the PYMNTS/Yahoo Finance coverage of the Texas $9.5 million junk-fee settlement once pymnts.com or finance.yahoo.com is reachable (neither is currently on the candidate allowlist -- add if this lead is confirmed as material) and determine whether it concerns Booking Holdings generally or a specific subsidiary, and whether it is final (paid) versus accrued."
+    },
+    {
+      "topic": "Expedia Group Q3 2026 results, acquisitions, and related news",
+      "priority": "medium",
+      "update_since_2026_12_02": "No items dated December 2026 itself found. Core Q3 2026 figures unchanged (Nov. 4 release: Gross Bookings +11%, revenue +12%, raised full-year guidance; $0.48/share dividend payable 2026-12-10, routine). New, more specific detail this run: a Skift article dated 2026-11-09 ('Expedia's $676 Million in Acquisitions Points to More B2B Buying') reportedly states Expedia spent $676 million on three acquisitions in the first nine months of 2026, which its SEC filing does not name but which Skift identifies as Tiqets (Amsterdam-based attractions platform), CarTrawler (Dublin-based car rental/ground transportation platform), and Layla (Berlin-based AI trip planner). If confirmed, the Layla acquisition in particular would be a distinct AI/product-strategy development worth its own record (an AI trip-planning startup acquisition), separate from the already-noted 'Expedia app inside ChatGPT' newsroom item (still unconfirmed, still listed on Expedia's newsroom per this run's search). Neither the Skift article nor Expedia's SEC filing has been opened this run.",
+      "candidate_primary_source": "https://www.sec.gov/ (Expedia Group Form 10-Q, Q3 2026, acquisitions footnote); ir.expediagroup.com earnings release and transcript; https://www.expedia.com/newsroom/",
+      "primary_source_status": "sec.gov, ir.expediagroup.com, and expedia.com newsroom all blocked; not opened; skift.com also blocked",
+      "action_next_run": "Open Expedia's Q3 2026 10-Q (acquisitions/business-combinations footnote) and the Skift article once a primary IR, SEC, or skift.com host is reachable, to confirm the $676 million figure and the Tiqets/CarTrawler/Layla identifications by name; if confirmed, create a dedicated development record for the Layla (AI trip planner) acquisition with an AI lifecycle classification. Also verify the 'Expedia app inside ChatGPT' newsroom item directly, and the still-unreconciled 19%-vs-23% B2B growth figures and Seattle WARN notice from prior runs."
+    },
+    {
+      "topic": "Airbnb Q3 2026 AI developments (shareholder letter, AI travel agent)",
+      "priority": "medium",
+      "update_since_2026_12_02": "No material change in substance. WebSearch synthesis continues to describe the AI travel agent as announced 2026-11-05 in the Q3 2026 shareholder letter, targeted for H1 2027, using 'travel-specific interface components (maps, photos, comparisons, calendars, itineraries)' rather than a pure text-chat interface; expansion into hotels/services/experiences is described as a longer-term expectation, not a launch-day commitment. This run's synthesis restates the support-automation figure as approximately one-third (~30%) of support issues resolved without a human agent, now described as 'live across North America' -- consistent with, but not clearly reconciling, the ~40% Q3-2026 figure surfaced on 2026-12-02 as a possible later/higher sequential-quarter number. This discrepancy (one-third vs ~40%, and whether 'live across North America' versus global) remains unresolved and must be checked against the primary shareholder letter, not search paraphrase.",
+      "candidate_primary_source": "Airbnb Q3 2026 shareholder letter (8-K exhibit), via news.airbnb.com or SEC EDGAR",
+      "primary_source_status": "news.airbnb.com and sec.gov both blocked; not opened",
+      "action_next_run": "Open Airbnb's Q3 2026 shareholder letter primary document once a primary host is reachable; resolve the ~30% vs ~40% support-automation figures and the exact geographic scope ('North America' vs global) against the primary text; confirm the H1 2027 agent-timeline wording verbatim and the described interface/scope language."
+    },
+    {
+      "topic": "MakeMyTrip (India) Ltd. SEBI IPO",
+      "priority": "low",
+      "update_since_2026_12_02": "No material change. SEBI issued observations on the confidential pre-filing on 2026-11-06; structure remains an entire offer-for-sale by MakeMyTrip Limited (Nasdaq parent) and ibibo Group Holdings (Singapore) Pte Ltd. No price band or RHP filing found this run either; multiple sources agree price band will only be disclosed in the public RHP, closer to the subscription window. The caution flagged on 2026-12-02 about placeholder/templated aggregator fields (Chittorgarh, IPO Platform showing blank '[●]' price-band fields) is reconfirmed this run. Issue size (reportedly $1 billion+) remains unverified against a primary filing.",
+      "candidate_primary_source": "SEBI filings / MakeMyTrip (India) Ltd. draft red herring prospectus; NSE/BSE listing filings",
+      "primary_source_status": "not opened (SEBI/NSE/BSE hosts not on allowlist; general network block applies session-wide)",
+      "action_next_run": "Check SEBI, NSE and BSE filing portals and MakeMyTrip (India) Ltd.'s RHP once reachable; confirm issue size, price band, lead managers, and disclosure ties back to Nasdaq-listed MakeMyTrip Limited's own filings."
+    }
+  ]
+}

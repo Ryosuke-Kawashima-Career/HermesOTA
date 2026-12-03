@@ -1,0 +1,22 @@
+{
+  "cutoff": "2026-12-03T00:10:00Z",
+  "window_start": "2026-12-02T17:46:42Z",
+  "companies": [
+    "Booking Holdings",
+    "Expedia Group",
+    "Trip.com Group",
+    "MakeMyTrip",
+    "Airbnb"
+  ],
+  "source_manifest": null,
+  "new_developments_added": 0,
+  "status": "blocked_network_access",
+  "limitations": "Thirteenth consecutive run blocked by the identical condition first reported 2026-11-21: get_environment shows network.type=limited, allowed_hosts=[], unchanged. This run re-probed www.sec.gov via WebFetch (getaddrinfo ENOTFOUND) and, departing from the last several runs' approach, called update_environment directly rather than relying on a prior run's paraphrased account of why it could not be retried. The tool itself refused the call outright with an explicit message that no person is present on an unattended routine run to approve it, that it should not be retried, and that no alternate route should be sought -- confirming directly, in this run, that the blocker cannot be cleared from within an unattended session. WebSearch remained available; five targeted queries (Trip.com Group Q3 2026 results, Booking Holdings/Priceline FTC settlement, Expedia Group news, Airbnb AI agent news, MakeMyTrip SEBI IPO) surfaced incremental secondary-source detail over 2026-12-02, recorded in data/2026-12-03/leads-unverified.json: a more specific (but still unverified) Trip.com Group Q3 2026 net-income figure and YoY comparison; a new Texas Attorney General $9.5M junk-fee settlement involving Booking.com's parent, distinct from the FTC matter; and named identification (via Skift, unopened) of three Expedia acquisitions (Tiqets, CarTrawler, Layla) behind a previously unattributed $676M acquisitions figure, including an AI trip-planner (Layla) that would warrant its own record if confirmed. Per AGENTS.md, none of this run's WebSearch output is claim-level evidence, so no new entries were added to state/developments.json.",
+  "access_log": "sources/2026-12-03/access-log.json",
+  "leads": "data/2026-12-03/leads-unverified.json",
+  "report": "reports/daily/2026-12-03.md",
+  "validated_at": null,
+  "validation_path": null,
+  "prior_checkpoint": "state/coverage-2026-12-02.json",
+  "remediation": "Unchanged from 2026-11-21 through 2026-12-02, now directly confirmed by the tool itself rather than inferred: a person needs to either (a) start this routine with \"Run now\" and approve the update_environment host-allowlist request when prompted in that live run, or (b) add the hosts manually in the environment's Network access settings (cloud environment menu in the session title bar -> Edit -> Limited -> Allowed domains): www.sec.gov, data.sec.gov, sec.gov, news.airbnb.com, ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, ctripcominternationalltd.gcs-web.com, www.prnewswire.com, www.globenewswire.com, www.businesswire.com, www.agoda.com, group.trip.com, skift.com, www.phocuswire.com, pymnts.com, finance.yahoo.com. This is now a thirteen-day-old unresolved blocker. The next run should prioritize opening the candidate Trip.com Group Q3 2026 SEC 6-K exhibit (https://www.sec.gov/Archives/edgar/data/0001269238/000119312526484283/d150743dex991.htm) first, since it is now two days old and still unverified."
+}
