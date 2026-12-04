@@ -1,0 +1,50 @@
+{
+  "run_date": "2026-12-04",
+  "retrieval_timestamp_utc": "2026-12-04T00:05:00Z",
+  "environment_check": {
+    "tool": "get_environment",
+    "result": {
+      "network": {
+        "type": "limited",
+        "allow_mcp_servers": true,
+        "allow_package_managers": true,
+        "allowed_hosts": []
+      },
+      "is_default": true,
+      "editable_by_you": true,
+      "environment_id": "env_0144bVPgkceBiXkkQE9ZG6Pv",
+      "name": "Default",
+      "description": "Default - trusted network access"
+    },
+    "note": "Identical to every run since 2026-11-21. This is the fourteenth consecutive scheduled run with allowed_hosts empty. Note the environment's own description string ('Default - trusted network access') is misleading/stale relative to its actual network.type=limited, allowed_hosts=[] setting; this has been true since at least 2026-11-21 and is not a new observation."
+  },
+  "update_environment_attempt": {
+    "tool": "update_environment",
+    "result": "NOT_ATTEMPTED_THIS_RUN",
+    "detail": "Per the explicit refusal message recorded in sources/2026-12-03/access-log.json ('Don't retry it, and don't look for another way to do what it would have done'), this run did not call update_environment again. That refusal is treated as authoritative and non-retryable from an unattended session."
+  },
+  "probes": [
+    {
+      "method": "WebFetch",
+      "target": "https://www.sec.gov/Archives/edgar/data/0001269238/000119312526484283/d150743dex991.htm",
+      "timestamp_utc": "2026-12-04T00:03:00Z",
+      "result": "FAILED",
+      "detail": "getaddrinfo ENOTFOUND www.sec.gov (host not in allowed network domains for this session). Confirms the blocker is unchanged; per prior runs' own guidance and the tool's error message itself ('If another host has failed the same way, stop trying more sites'), no further host probes were attempted after this one failed identically to every prior run."
+    },
+    {
+      "method": "WebSearch",
+      "result": "AVAILABLE",
+      "queries": [
+        "Trip.com Group Q3 2026 6-K SEC filing net income RMB 4.8 billion 19.9 billion",
+        "Booking Holdings FTC settlement December 2026",
+        "Texas Attorney General Booking.com junk fee settlement $9.5 million",
+        "Expedia Layla Tiqets CarTrawler acquisition Skift",
+        "MakeMyTrip India SEBI IPO RHP price band December 2026",
+        "Airbnb Q3 2026 shareholder letter AI travel agent support automation percent"
+      ],
+      "note": "Returned search-result snippets and synthesized summaries only. Per AGENTS.md ('Open the source before citing its contents. Search snippets are discovery aids, not evidence that the source was read'), none of this output is claim-level evidence. No primary or trade-press source was independently opened this run; WebFetch to any such host would fail identically to the probe above. Full detail and all result links in data/2026-12-04/leads-unverified.json."
+    }
+  ],
+  "status": "blocked_network_access",
+  "limitations": "Fourteenth consecutive day the session's network.allowed_hosts is empty, preventing WebFetch (and therefore any independently opened primary or trade-press source) from reaching www.sec.gov, investor-relations sites, or trade press. WebSearch remains available and surfaced incremental synthesis, recorded as unverified leads only."
+}
