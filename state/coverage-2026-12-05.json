@@ -1,0 +1,22 @@
+{
+  "cutoff": "2026-12-05T17:45:54Z",
+  "window_start": "2026-12-04T00:05:00Z",
+  "companies": [
+    "Booking Holdings",
+    "Expedia Group",
+    "Trip.com Group",
+    "MakeMyTrip",
+    "Airbnb"
+  ],
+  "source_manifest": null,
+  "new_developments_added": 0,
+  "status": "blocked_network_access",
+  "limitations": "Fifteenth consecutive run blocked by the identical condition first reported 2026-11-21: get_environment shows network.type=limited, allowed_hosts=[], unchanged. This run re-probed www.sec.gov via WebFetch (getaddrinfo ENOTFOUND) and, per that tool's own guidance and the explicit non-retry instruction update_environment itself returned on 2026-12-03 (no person present on an unattended run to approve the change; do not retry; do not seek an alternate route), did not call update_environment again. WebSearch remained available; eight targeted queries surfaced incremental secondary-source detail, recorded in data/2026-12-05/leads-unverified.json: a new, previously-unlogged lead that Airbnb's Q3 2026 10-Q discloses a related-party IP sale ($7.1M) by Airbnb to a private AI lab founded and controlled by CEO Brian Chesky, with CTO Ahmad Al-Dahle also holding equity in the lab, approved by a special board committee; confirmation and additional detail (deal date 2026-11-25, price undisclosed, 2025 revenue ~EUR227M, H1 2027 closing) on the previously-flagged Expedia/Kiwi.com acquisition, Expedia's fourth 2026 deal, with the three already-closed 2026 acquisitions named as Tiqets, CarTrawler, and Layla; firmed-up detail on Booking Holdings' new 'Booking Partner Division' excluding Priceline (Omri Morgenshtern as head, 'operational complexities' cited, a single-sourced and unconfirmed January 2027 start date); narrowing but still-unverified Trip.com Group Q3 2026 figures (net revenue RMB19.3bn, net income ~RMB4.8bn, segment breakdown), with two sources (Earnings Whispers, allinvestview.com) explicitly flagged as unreliable this run; and no material change on MakeMyTrip's SEBI IPO. Per AGENTS.md, none of this run's WebSearch output is claim-level evidence (no primary source could be opened), so no new entries were added to state/developments.json.",
+  "access_log": "sources/2026-12-05/access-log.json",
+  "leads": "data/2026-12-05/leads-unverified.json",
+  "report": "reports/daily/2026-12-05.md",
+  "validated_at": null,
+  "validation_path": null,
+  "prior_checkpoint": "state/coverage-2026-12-04.json",
+  "remediation": "Unchanged from 2026-11-21 through 2026-12-04: a person needs to either (a) start this routine with \"Run now\" and approve the update_environment host-allowlist request when prompted in that live run, or (b) add the hosts manually in the environment's Network access settings (cloud environment menu in the session title bar -> Edit -> Limited -> Allowed domains): www.sec.gov, data.sec.gov, sec.gov, news.airbnb.com, ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, ctripcominternationalltd.gcs-web.com, www.prnewswire.com, www.globenewswire.com, www.businesswire.com, www.agoda.com, group.trip.com, skift.com, www.phocuswire.com, pymnts.com, finance.yahoo.com, partner.expediagroup.com, corporate.cartrawler.com, s26.q4cdn.com, foster.com. This is now a fifteen-day-old unresolved blocker. No push notification was sent this run: one was already sent 2026-12-04 re-escalating the same unchanged condition, and sending another after only one day would be noise rather than new signal absent a material change in the blocker itself. The next run should prioritize opening the candidate Trip.com Group Q3 2026 SEC 6-K exhibit (https://www.sec.gov/Archives/edgar/data/0001269238/000119312526484283/d150743dex991.htm) first, since it is now four days old and still unverified, followed by the newly-surfaced Airbnb Chesky AI-lab related-party disclosure."
+}

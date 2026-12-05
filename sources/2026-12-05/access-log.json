@@ -1,0 +1,32 @@
+{
+  "run_date": "2026-12-05",
+  "retrieval_timestamp_utc": "2026-12-05T17:45:54Z",
+  "attempts": [
+    {
+      "tool": "WebFetch",
+      "target_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=booking+holdings&type=10-Q",
+      "result": "failed",
+      "failure_type": "dns_resolution_blocked",
+      "error_message": "getaddrinfo ENOTFOUND www.sec.gov",
+      "tool_guidance_received": "Host is outside the session's allowed network domains; stop trying more sites and carry on without them; re-fetch only once the user says the host is allowed.",
+      "notes": "Confirms the environment network is still limited with allowed_hosts=[], unchanged since 2026-11-21. Per the tool's own guidance, no further WebFetch attempts to other primary-source hosts (ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, news.airbnb.com, skift.com, etc.) were made this run; all are presumed blocked by the same session-wide limited-network condition already confirmed."
+    },
+    {
+      "tool": "update_environment (mcp__Claude_Code_Remote__update_environment)",
+      "result": "not_attempted_this_run",
+      "reason": "On 2026-12-03 this same unattended routine called update_environment directly and the tool itself refused outright, stating explicitly that no person is present on an unattended run to approve the change, that the call should not be retried, and that no alternate route should be sought. That instruction has not been superseded by any later run or live user turn, so it was not retried on 2026-12-05. get_environment was called instead (read-only) and confirms network.type=limited, allowed_hosts=[], unchanged."
+    },
+    {
+      "tool": "mcp__Claude_Code_Remote__get_environment",
+      "result": "succeeded_read_only",
+      "finding": "network: {type: limited, allow_mcp_servers: true, allow_package_managers: true, allowed_hosts: []}. is_current: true, is_default: true, editable_by_you: true."
+    },
+    {
+      "tool": "WebSearch",
+      "result": "available",
+      "notes": "Used for discovery only per AGENTS.md; snippets are not treated as opened primary sources and no claim-level records were added to state/developments.json from them. Eight targeted queries run this run; see data/2026-12-05/leads-unverified.json."
+    }
+  ],
+  "status": "blocked_network_access",
+  "consecutive_blocked_runs": "Fifteenth consecutive run (2026-11-21 through 2026-12-05) blocked by the identical network condition."
+}
