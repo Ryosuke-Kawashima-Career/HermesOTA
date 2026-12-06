@@ -1,0 +1,39 @@
+{
+  "run_date": "2026-12-06",
+  "retrieval_timestamp_utc": "2026-12-06T17:45:00Z",
+  "attempts": [
+    {
+      "tool": "mcp__Claude_Code_Remote__get_environment",
+      "result": "succeeded_read_only",
+      "finding": "network: {type: limited, allow_mcp_servers: true, allow_package_managers: true, allowed_hosts: []}. is_current: true, is_default: true, editable_by_you: true. Unchanged from every checkpoint since 2026-11-21."
+    },
+    {
+      "tool": "WebFetch",
+      "target_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=booking+holdings&type=10-Q&dateb=&owner=include&count=10",
+      "result": "failed",
+      "failure_type": "dns_resolution_blocked",
+      "error_message": "getaddrinfo ENOTFOUND www.sec.gov",
+      "tool_guidance_received": "Host is outside the session's allowed network domains; stop trying more sites and carry on without them; re-fetch only once the user says the host is allowed."
+    },
+    {
+      "tool": "WebFetch",
+      "target_url": "https://ir.bookingholdings.com",
+      "result": "failed",
+      "failure_type": "dns_resolution_blocked",
+      "error_message": "getaddrinfo ENOTFOUND ir.bookingholdings.com",
+      "notes": "Confirms the block is session-wide (limited network, allowed_hosts=[]), not host-specific. Per repeated tool guidance, no further WebFetch attempts were made against other primary-source hosts (ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, news.airbnb.com, skift.com, sec.gov EDGAR document pages, etc.); all are presumed blocked by the same condition already confirmed twice this run."
+    },
+    {
+      "tool": "update_environment (mcp__Claude_Code_Remote__update_environment)",
+      "result": "not_attempted_this_run",
+      "reason": "On 2026-12-03 this same unattended routine called update_environment directly and the tool itself refused outright, stating explicitly that no person is present on an unattended run to approve the change, that the call should not be retried, and that no alternate route should be sought. That instruction has not been superseded by any later run or live user turn, so it was not retried on 2026-12-06. This is now the sixteenth consecutive blocked daily run without the host allowlist (or network level) having been changed by a person."
+    },
+    {
+      "tool": "WebSearch",
+      "result": "available",
+      "notes": "Used for discovery only per AGENTS.md; snippets and tool-synthesized summaries are not treated as opened primary sources and no claim-level records were added to state/developments.json from them. Five targeted queries run this run (Airbnb/Chesky AI lab, Trip.com Q3 2026 results, Expedia/Kiwi.com, Booking Partner Division/FTC, MakeMyTrip IPO); see data/2026-12-06/leads-unverified.json."
+    }
+  ],
+  "status": "blocked_network_access",
+  "consecutive_blocked_runs": "Sixteenth consecutive run (2026-11-21 through 2026-12-06) blocked by the identical network condition (network.type=limited, allowed_hosts=[])."
+}
