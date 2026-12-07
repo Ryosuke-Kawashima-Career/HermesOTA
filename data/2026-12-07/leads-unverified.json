@@ -1,0 +1,56 @@
+{
+  "run_date": "2026-12-07",
+  "status": "unverified_secondary_only",
+  "note": "AGENTS.md requires an opened primary source before any claim-level record is created in state/developments.json. All items below come from WebSearch result snippets/synthesis only; no primary or trade-press source could be opened this run (WebFetch blocked; see sources/2026-12-07/access-log.json). These are carried/updated leads for the next run with access, not claims.",
+  "supersedes": "data/2026-12-06/leads-unverified.json",
+  "leads": [
+    {
+      "topic": "Trip.com Group Q3 2026 results",
+      "priority": "high (carried; release date and segment detail now surfaced, figures still unopened at source)",
+      "summary": "WebSearch this run surfaces the exhibit's own release date for the first time: the Form 6-K Exhibit 99.1 announcement is dated December 1, 2026 (Singapore time), with one press-wire copy instead dated December 2 (Singapore time) -- a one-day discrepancy between a primary-filing date and a syndicated copy's date, per AGENTS.md 'distinguish publication date wording' guidance, not yet resolved because the exhibit itself remains unopened. New segment-level detail surfaced this run: accommodation reservation revenue reportedly up 6% YoY to RMB8.5 billion; transportation ticketing revenue reportedly down 1% YoY to RMB6.2 billion; management highlighted international-platform gross bookings up roughly 50% YoY. Net revenue (~RMB19.3bn / ~US$2.9bn), net income (~RMB4.9bn, down from RMB19.9bn in Q3 2025), and the G&A-expense swing (reportedly down 80% QoQ, tied to the prior-quarter SAMR anti-monopoly penalty) are consistent with 2026-12-05/06 leads. All of this remains WebSearch-tool paraphrase of the filing, not the filing text itself.",
+      "candidate_primary_source": "https://www.sec.gov/Archives/edgar/data/0001269238/000119312526484283/d150743dex991.htm (Form 6-K Exhibit 99.1, 'Trip.com Group Limited Reports Unaudited Third Quarter of 2026 Financial Results')",
+      "primary_source_status": "sec.gov blocked; not opened (now six days old and still unverified against primary text)",
+      "action_next_run": "Top priority once network access is restored: open Exhibit 99.1 directly, confirm its own dateline (Dec 1 vs Dec 2 discrepancy), and reconcile segment revenue, net income, and non-GAAP EPS figures against the filing text before creating any development record."
+    },
+    {
+      "topic": "Booking Holdings / Priceline FTC matter and new 'Booking Partner Division'",
+      "priority": "high (carried; a direct Morgenshtern quote attribution surfaced but still unopened)",
+      "summary": "WebSearch this run attributes a direct quote to Omri Morgenshtern (division head and Agoda CEO) via Skift, describing the FTC investigation as having created 'operational complexities' -- a different quote from the 2026-12-06 lead's 'not the goal at the moment' quote, both still sourced only to search-engine synthesis of Skift articles (https://skift.com/2026/11/03/... and https://skift.com/2026/11/18/...), neither opened directly. The underlying facts are otherwise unchanged from 2026-12-06: $900M revenue reduction and $100M accrued loss tied to a potential FTC complaint against Priceline affiliate Guest Reservations (Reuters-sourced identification), FTC may seek restitution/penalties above $1 billion, company says it is in discussions with the FTC per The Edge Malaysia, and per FourWeekMBA's reading of the 10-Q no settlement has been agreed. No December 2026 settlement or complaint-filing news found this run.",
+      "candidate_primary_source": "https://www.sec.gov/Archives/edgar/data/0001075531/000107553126000045/bkng-20260930.htm (Booking Holdings Q3 2026 Form 10-Q); https://skift.com/2026/11/18/booking-holdings-leaves-priceline-out-of-b2b-unit-amid-ftc-scrutiny/ and https://skift.com/2026/11/03/booking-takes-1-billion-hit-over-possible-ftc-settlement-sees-mixed-travel-market/ (English originals, still not opened)",
+      "primary_source_status": "sec.gov and skift.com both presumed blocked; not opened",
+      "action_next_run": "Open the 10-Q and both Skift English-language articles directly to confirm the Morgenshtern quotes (both versions), the Chorev appointment, and the January 2027 operational-start date verbatim before creating a development record."
+    },
+    {
+      "topic": "Airbnb related-party IP sale to Brian Chesky's private AI lab",
+      "priority": "high (carried, unchanged in substance)",
+      "summary": "No new facts surfaced this run beyond 2026-12-06: $7.1 million cash payment from the lab to Airbnb (IP transfer plus expense reimbursement, not split out in reporting), CTO Ahmad Al-Dahle holds equity in and performs services for the lab, Airbnb received an internal-use IP license plus a non-binding option to invest in future funding rounds, special committee of independent directors approved it under Airbnb's related-party policy. Sources (Skift, Dealroom, The Next Web, Fortune, Bloomberg Law, finimize) still do not name the lab or value it; the 'self-funded' characterization remains attributed to The Information, not the filing. New context surfaced this run: Airbnb has separately stated it plans to roll out its own AI travel agent in H1 2027, but no source -- including the filing -- says whether that agent uses the lab's technology.",
+      "candidate_primary_source": "Airbnb Inc. Form 10-Q for the quarter ended 2026-09-30, Related Party Transactions note, via SEC EDGAR (sec.gov)",
+      "primary_source_status": "sec.gov blocked (confirmed again this run); not opened",
+      "action_next_run": "Unchanged from 2026-12-06: open the 10-Q related-party-transactions footnote directly once reachable; do not create a development record from secondary synthesis alone."
+    },
+    {
+      "topic": "Expedia Group Q4 2026 dividend declaration",
+      "priority": "medium (new lead this run)",
+      "summary": "WebSearch surfaces a dividend declaration not previously logged in prior leads files: Expedia Group's Executive Committee, acting on behalf of the Board, reportedly declared a quarterly cash dividend of $0.48 per share of outstanding common stock, payable December 10, 2026 to holders of record as of an unspecified later record date. No primary press release or 8-K was opened to confirm the declaration date, record date, or exact language.",
+      "candidate_primary_source": "Expedia Group 8-K or press release announcing the Q4 2026 dividend, via ir.expediagroup.com or SEC EDGAR",
+      "primary_source_status": "ir.expediagroup.com and sec.gov both presumed blocked; not opened",
+      "action_next_run": "Open the underlying 8-K/press release to confirm declaration date, record date, and payment date before creating a development record; this would be a reported_fact (board/committee action) once sourced to a primary filing, not a management claim."
+    },
+    {
+      "topic": "Expedia Group acquires Kiwi.com (fourth 2026 acquisition)",
+      "priority": "medium (carried, no material change since 2026-11-25 announcement)",
+      "summary": "No December update found this run beyond what was already logged 2026-11-25 through 2026-12-06: price undisclosed, closing expected H1 2027, Kiwi.com to continue as a standalone brand, and Skift's reporting that Expedia spent $676 million on three 2026 acquisitions (Tiqets, CarTrawler, Layla) through the first nine months of 2026 per a Q3 10-Q filing that does not itself name the targets.",
+      "candidate_primary_source": "Expedia Group press release (Business Wire, 2026-11-25) via ir.expediagroup.com; Expedia's Q3 2026 10-Q acquisitions footnote",
+      "primary_source_status": "ir.expediagroup.com and businesswire.com both presumed blocked (session-wide condition); not opened",
+      "action_next_run": "Unchanged from 2026-12-06."
+    },
+    {
+      "topic": "MakeMyTrip (India) Ltd. SEBI IPO",
+      "priority": "low (unchanged)",
+      "summary": "No material change since 2026-12-06. Confirmed again: SEBI issued final observations on 2026-11-06, visible on SEBI's site from 2026-11-09; structure is an offer-for-sale by MakeMyTrip Limited (Nasdaq parent) and ibibo Group Holdings (Singapore) Pte Ltd.; price band, issue size, and RHP remain undisclosed in all sources found. New detail surfaced this run: MakeMyTrip Limited (the Nasdaq parent) reported a net profit of $1.8 million for the quarter ended 2026-09-30, versus a net loss of $5.7 million a year earlier -- consistent with, but not yet cross-checked against, the Q2 FY2027/Q3 2026 10-Q/20-F style filing.",
+      "candidate_primary_source": "SEBI filings / MakeMyTrip (India) Ltd. draft red herring prospectus; NSE/BSE listing filings; MakeMyTrip Limited SEC filing for the quarter ended 2026-09-30",
+      "primary_source_status": "not opened (SEBI/NSE/BSE and sec.gov hosts not on allowlist; general network block applies session-wide)",
+      "action_next_run": "Unchanged from 2026-12-06; also verify the $1.8M net profit / $5.7M prior-year net loss figures against the primary filing."
+    }
+  ]
+}
