@@ -1,0 +1,22 @@
+{
+  "cutoff": "2026-12-08T00:00:00Z",
+  "window_start": "2026-12-07T17:45:59Z",
+  "companies": [
+    "Booking Holdings",
+    "Expedia Group",
+    "Trip.com Group",
+    "MakeMyTrip",
+    "Airbnb"
+  ],
+  "source_manifest": null,
+  "new_developments_added": 0,
+  "status": "blocked_network_access",
+  "limitations": "Eighteenth consecutive run blocked by the identical condition first reported 2026-11-21: get_environment shows network.type=limited, allowed_hosts=[], unchanged. This run reconfirmed the block via get_environment plus one WebFetch attempt against www.sec.gov (getaddrinfo ENOTFOUND, targeting the Trip.com Q3 2026 6-K exhibit), stopping after one host per the tool's own guidance since the condition is session-wide, not host-specific, and has been independently reconfirmed via multiple hosts on each of the prior seventeen runs. update_environment was not called again, for the same reason as every run since 2026-12-03 (no person present on an unattended run to approve the change). WebSearch remained available and seven targeted queries were run, recorded in data/2026-12-08/leads-unverified.json. No new claim-level facts beyond 2026-12-07's leads reached primary-source verification. WebSearch surfaced incremental secondary detail for Trip.com Group Q3 2026 (a three-way net-income discrepancy across secondary sources: RMB4.8bn vs RMB4.9bn; a revenue-growth discrepancy: 5% vs 11.3% YoY; new segment/EPS/EBITDA figures) and reconfirmed no change on the Booking/Priceline FTC matter, the Airbnb Chesky AI-lab deal, the Expedia dividend/Kiwi.com items, and the MakeMyTrip SEBI IPO -- all still WebSearch-tool paraphrase, not opened primary text, so per AGENTS.md no entries were added to state/developments.json.",
+  "access_log": "sources/2026-12-08/access-log.json",
+  "leads": "data/2026-12-08/leads-unverified.json",
+  "report": "reports/daily/2026-12-08.md",
+  "validated_at": null,
+  "validation_path": null,
+  "prior_checkpoint": "state/coverage-2026-12-07.json",
+  "remediation": "Unchanged from 2026-11-21 through 2026-12-07: a person needs to either (a) start this routine with \"Run now\" and approve the update_environment host-allowlist request when prompted in that live run, or (b) add the hosts manually in the environment's Network access settings (cloud environment menu in the session title bar -> Edit -> Limited -> Allowed domains): www.sec.gov, data.sec.gov, sec.gov, news.airbnb.com, ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, ctripcominternationalltd.gcs-web.com, www.prnewswire.com, www.globenewswire.com, www.businesswire.com, www.agoda.com, group.trip.com, skift.com, www.phocuswire.com, pymnts.com, finance.yahoo.com, partner.expediagroup.com, corporate.cartrawler.com, s26.q4cdn.com, foster.com. This is now an eighteen-day-old unresolved blocker. A push notification was sent on 2026-12-08 re-escalating the duration (last escalation was 2026-12-06). The next run should prioritize opening the Trip.com Group Q3 2026 SEC 6-K exhibit (https://www.sec.gov/Archives/edgar/data/0001269238/000119312526484283/d150743dex991.htm) first, since it is now seven days old and has accumulating secondary-source figure discrepancies, followed by Airbnb's Chesky AI-lab related-party disclosure, the Booking Partner Division/Skift articles, and the Expedia Q4 2026 dividend 8-K before its December 10, 2026 payment date passes unverified."
+}

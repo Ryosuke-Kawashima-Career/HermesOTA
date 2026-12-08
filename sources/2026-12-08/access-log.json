@@ -1,0 +1,31 @@
+{
+  "run_date": "2026-12-08",
+  "retrieval_timestamp_utc": "2026-12-08T00:00:00Z",
+  "attempts": [
+    {
+      "tool": "mcp__Claude_Code_Remote__get_environment",
+      "result": "succeeded_read_only",
+      "finding": "network: {type: limited, allow_mcp_servers: true, allow_package_managers: true, allowed_hosts: []}. is_current: true, is_default: true, editable_by_you: true. Unchanged from every checkpoint since 2026-11-21."
+    },
+    {
+      "tool": "WebFetch",
+      "target_url": "https://www.sec.gov/Archives/edgar/data/0001269238/000119312526484283/d150743dex991.htm",
+      "result": "failed",
+      "failure_type": "dns_resolution_blocked",
+      "error_message": "getaddrinfo ENOTFOUND www.sec.gov",
+      "tool_guidance_received": "Host is outside the session's allowed network domains; stop trying more sites and carry on without them; re-fetch only once the user says the host is allowed."
+    },
+    {
+      "tool": "update_environment (mcp__Claude_Code_Remote__update_environment)",
+      "result": "not_attempted_this_run",
+      "reason": "Unchanged rationale since 2026-12-03: this is an unattended scheduled run with no person present to act on the approval prompt update_environment would raise. This is the eighteenth consecutive blocked daily run (2026-11-21 through 2026-12-08) without the host allowlist or network level having been changed by a person. A single WebFetch confirmation (www.sec.gov, the Trip.com Q3 2026 6-K exhibit) was treated as sufficient per the tool's own guidance to stop after one host fails this way."
+    },
+    {
+      "tool": "WebSearch",
+      "result": "available",
+      "notes": "Used for discovery only per AGENTS.md; snippets and tool-synthesized summaries are not treated as opened primary sources and no claim-level records were added to state/developments.json from them. Seven targeted queries run this run (Trip.com Q3 2026 earnings, Booking Holdings/Priceline FTC status, Booking/Priceline FTC settlement search, Airbnb AI travel agent, Airbnb Chesky AI-lab related-party deal, Expedia Group December news, MakeMyTrip SEBI IPO). See data/2026-12-08/leads-unverified.json."
+    }
+  ],
+  "status": "blocked_network_access",
+  "consecutive_blocked_runs": "Eighteenth consecutive run (2026-11-21 through 2026-12-08) blocked by the identical network condition (network.type=limited, allowed_hosts=[])."
+}
