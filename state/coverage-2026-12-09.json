@@ -1,0 +1,22 @@
+{
+  "cutoff": "2026-12-09T00:00:00Z",
+  "window_start": "2026-12-08T00:00:00Z",
+  "companies": [
+    "Booking Holdings",
+    "Expedia Group",
+    "Trip.com Group",
+    "MakeMyTrip",
+    "Airbnb"
+  ],
+  "source_manifest": null,
+  "new_developments_added": 0,
+  "status": "blocked_network_access",
+  "limitations": "Nineteenth consecutive run blocked by the identical condition first reported 2026-11-21: get_environment shows network.type=limited, allowed_hosts=[], unchanged. This run reconfirmed the block via get_environment, one WebFetch attempt against www.sec.gov (getaddrinfo ENOTFOUND, targeting the Trip.com Q3 2026 6-K exhibit), and an explicit update_environment retry (the first since 2026-12-03) requesting 17 primary-source hosts -- refused directly by the tool with an instruction not to retry further this run. WebSearch remained available and five targeted queries were run, recorded in data/2026-12-09/leads-unverified.json. No new claim-level facts reached primary-source verification. WebSearch surfaced, for the first time, candidate primary-source 8-K URLs for Expedia Group's Q4 2026 $0.48/share dividend (payable 2026-12-10, i.e. tomorrow) -- still unopened and therefore unverified before its payment date. Also surfaced: a plausible but unconfirmed hypothesis for Trip.com Group's RMB4.8bn vs RMB4.9bn net-income discrepancy (shareholders' vs total net income, gap possibly non-controlling interest), new non-GAAP net income/EPS figures for Trip.com, a new San Francisco v. Booking Holdings lawsuit lead (same Priceline/Guest Reservations relationship as the FTC matter), and a ~40% AI-support-automation statistic for Airbnb (Q3 2026). All WebSearch-tool paraphrase, not opened primary text, so per AGENTS.md no entries were added to state/developments.json.",
+  "access_log": "sources/2026-12-09/access-log.json",
+  "leads": "data/2026-12-09/leads-unverified.json",
+  "report": "reports/daily/2026-12-09.md",
+  "validated_at": null,
+  "validation_path": null,
+  "prior_checkpoint": "state/coverage-2026-12-08.json",
+  "remediation": "Unchanged from 2026-11-21 through 2026-12-08: a person needs to either (a) start this routine with \"Run now\" and approve the update_environment host-allowlist request when prompted in that live run, or (b) add the hosts manually in the environment's Network access settings (cloud environment menu in the session title bar -> Edit -> Limited -> Allowed domains): www.sec.gov, data.sec.gov, sec.gov, news.airbnb.com, ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, ctripcominternationalltd.gcs-web.com, www.prnewswire.com, www.globenewswire.com, www.businesswire.com, www.agoda.com, group.trip.com, skift.com, www.phocuswire.com, pymnts.com, finance.yahoo.com, partner.expediagroup.com, corporate.cartrawler.com, s26.q4cdn.com, foster.com. This is now a nineteen-day-old unresolved blocker, and this run's update_environment retry confirms the tool itself will refuse the request on every future unattended run without a live person approving it -- the only paths forward are a live 'Run now' invocation or a manual settings change. A push notification was sent on 2026-12-09 noting both the record duration and that the Expedia Group Q4 2026 dividend (payable 2026-12-10) could not be verified before its payment date (last escalation was 2026-12-08). The next run should prioritize the Expedia 8-K exhibits (now overdue) and the Trip.com Group Q3 2026 SEC 6-K exhibit (https://www.sec.gov/Archives/edgar/data/0001269238/000119312526484283/d150743dex991.htm, now eight days old with accumulating secondary-source figure detail), followed by Airbnb's Chesky AI-lab related-party disclosure, the Booking Partner Division/Skift articles and new San Francisco lawsuit lead, Expedia's Kiwi.com acquisition, and the MakeMyTrip SEBI IPO."
+}
