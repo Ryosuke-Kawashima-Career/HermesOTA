@@ -1,0 +1,57 @@
+{
+  "run_date": "2026-12-11",
+  "status": "unverified_secondary_only",
+  "note": "AGENTS.md requires an opened primary source before any claim-level record is created in state/developments.json. All items below come from WebSearch result snippets/synthesis only; no primary or trade-press source could be opened this run (WebFetch blocked; see sources/2026-12-11/access-log.json). These are carried/updated leads for the next run with access, not claims.",
+  "supersedes": "data/2026-12-10/leads-unverified.json",
+  "leads": [
+    {
+      "topic": "Expedia Group Q3-declared dividend -- paid 2026-12-10, still unverified against an opened primary filing",
+      "priority": "medium (downgraded from 'urgent': payment date has now passed; no longer time-preventable, but still unconfirmed)",
+      "summary": "WebSearch this run reconfirms, via the same SEC EDGAR index snippet and third-party dividend-tracking sites (HL.co.uk, ChartRow), that Expedia's Form 8-K dated 2026-11-04 (Item 8.01) declared a $0.48/share quarterly dividend with record date 2026-11-18 and payment date 2026-12-10 -- now one day in the past. WebSearch again states it found no dividend-specific 8-K separate from the Q3 2026 earnings-release 8-K, consistent with 2026-12-10's finding that the declaration is embedded in the earnings release rather than a standalone Item 8.01 filing. No new information this run beyond reconfirmation; none of this is confirmed against opened filing text.",
+      "candidate_primary_source": "https://www.sec.gov/Archives/edgar/data/0001324424/000132442426000059/expe-20261104.htm (Form 8-K, filed 2026-11-04); https://www.sec.gov/Archives/edgar/data/0001324424/000132442426000059/earningsrelease-q32026.htm (Exhibit 99.1, Q3 2026 earnings release)",
+      "primary_source_status": "sec.gov blocked (session-wide, reconfirmed this run); not opened",
+      "action_next_run": "Open the Exhibit 99.1 earnings release and 8-K cover page directly to confirm the dividend-declaration paragraph, record date, payment date, and per-share amount, and to settle whether it was declared inside the earnings 8-K or a separate filing, before creating a development record. No longer time-urgent since the payment date has passed, but still an open item."
+    },
+    {
+      "topic": "Trip.com Group Q3 2026 results -- EPS/net-income reconciliation unresolved",
+      "priority": "high (carried; tenth day; no new figures surfaced this run)",
+      "summary": "WebSearch this run reconfirmed, without material change, the figures carried since 2026-12-08 through 2026-12-10: net income attributable to shareholders RMB4.8bn (US$719mn) vs. RMB19.9bn a year earlier (attributed by secondary sources to a one-off prior-year investment-disposal gain) and a ~RMB2.4-2.5bn loss in Q2 2026; 'net income' (not clearly specified as attributable-to-shareholders or total) reported elsewhere as RMB4.9bn (US$725mn); revenue RMB19.3bn, up 5% YoY and ~23% sequentially; non-GAAP diluted EPS RMB8.86 (US$1.32) vs. RMB7.27 a year earlier; GAAP diluted EPS RMB7.54 (US$1.12) -- the GAAP/non-GAAP EPS figures remain unreconciled against each other and against the net-income figures. No new discrepancies surfaced this run; the previously-noted 11.3% YoY revenue-growth figure (EarningsWhispers, last seen 2026-12-08) again did not resurface.",
+      "candidate_primary_source": "https://www.sec.gov/Archives/edgar/data/0001269238/000119312526484283/d150743dex991.htm (Form 6-K Exhibit 99.1, 'Trip.com Group Limited Reports Unaudited Third Quarter of 2026 Financial Results')",
+      "primary_source_status": "sec.gov blocked (session-wide); not opened (now ten days old and still unverified against primary text)",
+      "action_next_run": "Unchanged: open Exhibit 99.1 directly and reconcile (a) net income attributable to shareholders (RMB4.8bn) vs. total net income (RMB4.9bn), (b) the prior-year comparison base (RMB19.9bn) against revenue growth (5%), (c) non-GAAP net income/EPS (RMB8.86) vs. GAAP diluted EPS (RMB7.54), before creating any development record."
+    },
+    {
+      "topic": "Booking Holdings / Priceline FTC matter, Booking Partner Division, and related San Francisco litigation against Priceline-affiliated booking sites",
+      "priority": "high (carried; new correlation surfaced this run, still unopened)",
+      "summary": "No settlement or FTC complaint-filing news found this run. All FTC-matter facts carried from 2026-12-06 through 2026-12-10 were reconfirmed without change ($900M revenue reduction / $100M accrued loss; Priceline in discussions with the FTC per the 10-Q; Reuters-sourced affiliate name 'Guest Reservations'; Priceline excluded from the Booking Partner Division; unreconciled penalty-exposure figures across sources, one framing >$1bn, another >$500mn). New this run: a direct search for the San Francisco lawsuit lead (first flagged 2026-12-09, not re-queried 2026-12-10) returned a specific, named case: San Francisco City Attorney David Chiu filed 'People v. BookOnline' on 2026-07-29 against GuestReservations.com and BookOnline.com, naming Booking Holdings as a defendant and alleging the sites impersonate hotels' official booking pages and that Booking Holdings supplied their room inventory with knowledge of the scheme; the city seeks restitution and civil penalties of $2,500 per violation from each company. This is the same 'Guest Reservations' name that Reuters (per Skift, per prior leads) associated with the FTC/Priceline matter -- WebSearch's own synthesis did not state whether the SF suit's 'GuestReservations.com' and the FTC matter's 'Guest Reservations' affiliate are confirmed to be the same corporate entity; this must be verified against primary filing/complaint text, not assumed from name similarity. A separate, older and unrelated San Francisco hotel-occupancy-tax dispute involving Expedia subsidiaries (per Expedia's FY2016 10-K) also surfaced and should not be conflated with the 2026 booking-scam suit.",
+      "candidate_primary_source": "https://media.api.sf.gov/documents/2026-7-29_People_v_BookOnline_Complaint.pdf (SF City Attorney complaint, filed 2026-07-29); https://www.sec.gov/Archives/edgar/data/0001075531/000107553126000045/bkng-20260930.htm (Booking Holdings Q3 2026 Form 10-Q); https://skift.com/2026/11/18/booking-holdings-leaves-priceline-out-of-b2b-unit-amid-ftc-scrutiny/; https://skift.com/2026/11/03/booking-takes-1-billion-hit-over-possible-ftc-settlement-sees-mixed-travel-market/",
+      "primary_source_status": "sf.gov, sec.gov, and skift.com all presumed blocked under the session-wide network restriction (none individually re-tested this run per WebFetch tool guidance not to retry additional hosts after the first confirmed block); not opened",
+      "action_next_run": "Open the SF City Attorney complaint PDF directly to identify all named defendants, the relationship (if any) pleaded between GuestReservations.com/BookOnline.com and Booking Holdings/Priceline, and whether the complaint itself ties this matter to the FTC inquiry; open the 10-Q and both Skift articles; do not treat the entity-name similarity between the SF suit and the FTC-matter affiliate as confirmed without primary-source text."
+    },
+    {
+      "topic": "Airbnb AI roadmap and related-party IP sale",
+      "priority": "medium (carried; no December 2026 news found this run either)",
+      "summary": "No Airbnb news dated December 2026 was found this run (a dated sweep for 'Airbnb news December 10 2026' returned only pre-2026 or undated items). Reconfirmed without change: the Q3 2026 shareholder letter's forward-looking statement that Airbnb expects to begin rolling out an AI trip-planning/booking agent to guests in H1 2027; the $7.1 million related-party IP sale in November 2026 to an unnamed private AI lab, per the Q3 10-Q (not named in the filing itself per WebSearch's own synthesis); the ~40% of Q3 2026 support issues resolved without a human agent (up from about one-third in Q2 2026), a management-reported operational statistic.",
+      "candidate_primary_source": "Airbnb Inc. Form 10-Q for the quarter ended 2026-09-30, Related Party Transactions note, via SEC EDGAR; Airbnb Q3 2026 shareholder letter, via Airbnb investor relations",
+      "primary_source_status": "sec.gov blocked (session-wide); not opened",
+      "action_next_run": "Unchanged: open the 10-Q related-party-transactions footnote and the shareholder letter directly once reachable. Classify the H1 2027 AI-agent rollout as 'announced' (not piloted/launched) and the ~40% support-automation statistic as a management claim pending independent evidence, per AGENTS.md AI lifecycle definitions."
+    },
+    {
+      "topic": "MakeMyTrip (India) Ltd. SEBI IPO",
+      "priority": "low (unchanged)",
+      "summary": "No material change since 2026-12-06 through 2026-12-10. Reconfirmed: SEBI final observations issued 2026-11-06 on the confidentially-filed DRHP (originally filed 2026-07-24); offer-for-sale structure by MakeMyTrip Limited (Nasdaq parent) and ibibo Group Holdings (Singapore) Pte Ltd; expected deal size above $1 billion and Axis Capital Ltd. as book running lead manager, both still secondary-sourced only; price band, issue size, and subscription dates remain undisclosed pending the RHP stage in all sources found this run; listing expected on NSE and BSE.",
+      "candidate_primary_source": "SEBI filings / MakeMyTrip (India) Ltd. draft red herring prospectus; NSE/BSE listing filings; MakeMyTrip Limited SEC filing for the quarter ended 2026-09-30",
+      "primary_source_status": "not opened (SEBI/NSE/BSE and sec.gov hosts not on allowlist; general network block applies session-wide)",
+      "action_next_run": "Unchanged from prior runs; watch for RHP filing and price-band announcement."
+    },
+    {
+      "topic": "Expedia Group acquires Kiwi.com",
+      "priority": "low (carried; no close yet, reconfirmed H1 2027 target)",
+      "summary": "No news that the deal has closed. All coverage found remains from the 2026-11-25 announcement, consistently citing an expected close in H1 2027 subject to customary closing conditions. Price undisclosed in all sources. Reconfirmed without change: Kiwi.com's reported 2025 revenue of EUR227mn (US$264mn); Kiwi's EUR100mn convertible bond maturing 2027-06-28; Kiwi.com co-founder/CEO Oliver Dlouhy reported as saying the brand will continue operating standalone post-acquisition.",
+      "candidate_primary_source": "Expedia Group investor relations / press release announcing the Kiwi.com acquisition (2026-11-25); Skift coverage; PhocusWire coverage",
+      "primary_source_status": "ir.expediagroup.com, skift.com, and phocuswire.com all presumed blocked under the session-wide restriction; not opened",
+      "action_next_run": "Open Expedia's own press release and the trade-press articles directly once reachable before creating a development record."
+    }
+  ],
+  "dated_sweep_result": "Targeted 'news [Company] December 10 2026' and 'December 11 2026' style queries were run for all five covered entities this run (in addition to the above topic-specific queries). No company returned a story with a confirmed publication date in the 2026-12-10/2026-12-11 window beyond the already-tracked Expedia dividend payment date and the previously-known Trip.com Q3 results (released ~2026-12-01-03). This is a discovery-tool finding (absence of indexed results), not a confirmed absence of news -- WebSearch indexing lag is a known limitation and is not primary-source verification either way."
+}
