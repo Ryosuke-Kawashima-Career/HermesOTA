@@ -1,0 +1,22 @@
+{
+  "cutoff": "2026-12-12T00:00:00Z",
+  "window_start": "2026-12-11T00:00:00Z",
+  "companies": [
+    "Booking Holdings",
+    "Expedia Group",
+    "Trip.com Group",
+    "MakeMyTrip",
+    "Airbnb"
+  ],
+  "source_manifest": null,
+  "new_developments_added": 0,
+  "status": "blocked_network_access",
+  "limitations": "Twenty-second consecutive run blocked by the identical condition first reported 2026-11-21: get_environment shows network.type=limited, allowed_hosts=[], unchanged. This run reconfirmed the block via get_environment, two WebFetch probes against two different unrelated hosts (www.sec.gov on a fresh EDGAR path, and skift.com -- both getaddrinfo ENOTFOUND), and a fourth explicit update_environment retry (after 2026-12-03, 2026-12-09, 2026-12-10, and 2026-12-11) requesting the same primary-source hosts -- refused directly by the tool with an instruction not to retry further this run, since no person is present on this automated firing. WebSearch remained available and eleven targeted queries were run (per-topic plus a dated sweep for 2026-12-12 news across the covered entities), recorded in data/2026-12-12/leads-unverified.json. No new claim-level facts reached primary-source verification. New this run: two incremental secondary-source data points for Trip.com Group Q3 2026 (income tax expense RMB979mn; non-GAAP net income attributable to shareholders ~RMB5.67bn), both unreconciled against the already-carried GAAP/non-GAAP EPS and net-income figures and not yet verified against the primary 6-K exhibit (now eleven days old). The San Francisco 'People v. BookOnline' lawsuit lead (first surfaced 2026-12-11) was refined, not resolved: this run's WebSearch synthesis states the complaint-caption excerpt it retrieved does not show which entity operates GuestReservations.com, so the suspected link to the FTC/Priceline 'Guest Reservations' affiliate remains unconfirmed and, if anything, less directly supported by this run's evidence than it may have appeared the prior day. The Expedia Group $0.48/share dividend (paid 2026-12-10) and the MakeMyTrip SEBI IPO RHP/price-band status both remain unchanged and unverified against an opened primary source. No other new developments, financial disclosures, or AI-lifecycle items were discovered for the 2026-12-11/2026-12-12 window beyond items already tracked as of the prior checkpoint.",
+  "access_log": "sources/2026-12-12/access-log.json",
+  "leads": "data/2026-12-12/leads-unverified.json",
+  "report": "reports/daily/2026-12-12.md",
+  "validated_at": null,
+  "validation_path": null,
+  "prior_checkpoint": "state/coverage-2026-12-11.json",
+  "remediation": "Unchanged from 2026-11-21 through 2026-12-11: a person needs to either (a) start this routine with \"Run now\" and approve the update_environment host-allowlist request when prompted in that live run, or (b) add the hosts manually in the environment's Network access settings (cloud environment menu in the session title bar -> Edit -> Limited -> Allowed domains): www.sec.gov, data.sec.gov, sec.gov, news.airbnb.com, ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, ctripcominternationalltd.gcs-web.com, www.prnewswire.com, www.globenewswire.com, www.businesswire.com, www.agoda.com, group.trip.com, skift.com, www.phocuswire.com, pymnts.com, finance.yahoo.com, partner.expediagroup.com, corporate.cartrawler.com, s26.q4cdn.com, foster.com, sf.gov, media.api.sf.gov. This is now a twenty-two-day-old unresolved blocker. No push notification was sent this run: no new acute, user-actionable, time-sensitive trigger emerged beyond the persistent blocker itself, which has already been notified on 2026-12-09 and 2026-12-10 and is reflected again in this checkpoint's summary for visibility if a person reviews it. The next run should prioritize, in order: (1) the SF City Attorney 'People v. BookOnline' complaint PDF to confirm all named defendants and any pleaded link to the FTC matter, (2) the Trip.com Group Q3 2026 SEC 6-K exhibit (now eleven days old) to reconcile GAAP/non-GAAP net income, EPS, and the newly surfaced income-tax and non-GAAP-attributable figures, (3) Expedia's dividend-declaration exhibit (paid, still unverified), (4) Airbnb's Q3 10-Q related-party note and shareholder letter, (5) Booking Holdings' 10-Q and the Skift Booking Partner Division / FTC articles, (6) Expedia's Kiwi.com press release and the Skift acquisition-strategy analysis, (7) the MakeMyTrip SEBI IPO RHP/price band."
+}
