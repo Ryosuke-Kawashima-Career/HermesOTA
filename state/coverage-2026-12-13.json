@@ -1,0 +1,22 @@
+{
+  "cutoff": "2026-12-13T00:00:00Z",
+  "window_start": "2026-12-12T00:00:00Z",
+  "companies": [
+    "Booking Holdings",
+    "Expedia Group",
+    "Trip.com Group",
+    "MakeMyTrip",
+    "Airbnb"
+  ],
+  "source_manifest": null,
+  "new_developments_added": 0,
+  "status": "blocked_network_access",
+  "limitations": "Twenty-third consecutive run blocked by the identical condition first reported 2026-11-21: get_environment shows network.type=limited, allowed_hosts=[], unchanged. This run reconfirmed the block via get_environment, two WebFetch probes against two different hosts (www.sec.gov on an EDGAR path, and media.api.sf.gov -- the SF City Attorney document host -- both getaddrinfo ENOTFOUND), and a sixth explicit update_environment retry (after 2026-12-03, 2026-12-09, 2026-12-10, 2026-12-11, and 2026-12-12) requesting the same primary-source hosts -- refused directly by the tool with an instruction not to retry further this run, since no person is present on this automated firing. WebSearch remained available and seven targeted queries were run, recorded in data/2026-12-13/leads-unverified.json. No new claim-level facts reached primary-source verification. The most significant development this run is a materially more specific secondary-source claim (via WebSearch synthesis only) that Booking Holdings is directly named as a defendant in the SF 'People v. BookOnline' suit -- a reading that has differed across the last three consecutive runs (12-11 ambiguous, 12-12 narrowed/unsupported, 12-13 specific/supportive) and is explicitly flagged as unstable and unverified pending the primary complaint PDF, which a targeted WebFetch this run also failed to reach. Secondary, lower-priority new leads: Expedia's $676M in three 2026 acquisitions (Tiqets, CarTrawler, Layla), previously only partially recorded; and a second, differently-worded secondary-source recurrence of the unconfirmed Trip.com Q3 non-GAAP net income figure (~RMB5.67-5.7bn).",
+  "access_log": "sources/2026-12-13/access-log.json",
+  "leads": "data/2026-12-13/leads-unverified.json",
+  "report": "reports/daily/2026-12-13.md",
+  "validated_at": null,
+  "validation_path": null,
+  "prior_checkpoint": "state/coverage-2026-12-12.json",
+  "remediation": "Unchanged from 2026-11-21 through 2026-12-12: a person needs to either (a) start this routine with \"Run now\" and approve the update_environment host-allowlist request when prompted in that live run, or (b) add the hosts manually in the environment's Network access settings (cloud environment menu in the session title bar -> Edit -> Limited -> Allowed domains): www.sec.gov, data.sec.gov, sec.gov, news.airbnb.com, ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, ctripcominternationalltd.gcs-web.com, www.prnewswire.com, www.globenewswire.com, www.businesswire.com, www.agoda.com, group.trip.com, skift.com, www.phocuswire.com, pymnts.com, finance.yahoo.com, partner.expediagroup.com, corporate.cartrawler.com, s26.q4cdn.com, foster.com, sf.gov, media.api.sf.gov. This is now a twenty-three-day-old unresolved blocker. A push notification WAS sent this run, both for the 23-day duration (not re-escalated since 2026-12-10) and for the unverified-but-materially-more-specific Booking Holdings/SF-lawsuit lead. The next run should prioritize, in order: (1) the SF City Attorney 'People v. BookOnline' complaint PDF to confirm all named defendants, especially Booking Holdings, (2) the Trip.com Group Q3 2026 SEC 6-K exhibit (now twelve days old) to reconcile GAAP/non-GAAP net income and EPS, (3) Expedia's four 2026 acquisition press releases (Tiqets, CarTrawler, Layla, Kiwi.com), (4) Booking Holdings' 10-Q and the Skift Booking Partner Division / FTC articles, (5) Airbnb's Q3 10-Q related-party note and shareholder letter, (6) the MakeMyTrip SEBI IPO RHP/price band."
+}

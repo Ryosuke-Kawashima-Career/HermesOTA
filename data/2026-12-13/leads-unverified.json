@@ -1,0 +1,57 @@
+{
+  "run_date": "2026-12-13",
+  "status": "unverified_secondary_only",
+  "note": "AGENTS.md requires an opened primary source before any claim-level record is created in state/developments.json. All items below come from WebSearch result snippets/synthesis only; no primary or trade-press source could be opened this run (WebFetch blocked on sec.gov and media.api.sf.gov, confirming the session-wide block now also covers the SF City Attorney's document host; see sources/2026-12-13/access-log.json). These are carried/updated leads for the next run with access, not claims.",
+  "supersedes": "data/2026-12-12/leads-unverified.json",
+  "leads": [
+    {
+      "topic": "Booking Holdings named as a defendant in San Francisco 'People v. BookOnline' suit -- confidence materially increased this run, still unopened",
+      "priority": "high (escalated; most significant secondary-source change in the last several runs)",
+      "summary": "WebSearch this run returned a notably more specific synthesis than 2026-12-11/2026-12-12: it states 'the city names the operators of GuestReservations.com and BookOnline.com, as well as the online travel company Booking Holdings, as defendants' in People of the State of California v. BookOnline.com, LLC, et al. (SF Superior Court, filed 2026-07-29 by City Attorney David Chiu). This is a change from the 2026-12-12 checkpoint, which stated the retrieved excerpt did NOT show which entity operates GuestReservations.com and explicitly said the Booking Holdings link was 'not confirmed' and 'less directly supported.' Today's search also named additional specifics: defendants BookOnline.com LLC (Florida), RYADD Corp. d/b/a Book Online (Florida), and individuals surnamed Lineberry and Bagley (full names/roles cut off in the retrieved excerpt), plus alleged markups of 35-85% over actual hotel rates dating to approximately 2022, brought under Cal. Bus. & Prof. Code section 17200. A direct WebFetch attempt at the complaint PDF itself (media.api.sf.gov) failed with the same session-wide DNS block as every other host -- so this remains WebSearch-tool synthesis of secondary sources (courthousenews.com, sfstandard.com, nbcbayarea.com, localnewsmatters.org, sf.gov press release), not a reading of the complaint. Given that this is the second directional change on the same question in two consecutive runs (12-11: ambiguous link; 12-12: narrowed/less-supported; 12-13: more specific and more supportive), the underlying WebSearch tool's snippet synthesis should itself be treated as unstable/low-confidence on this specific point until the primary PDF is opened.",
+      "candidate_primary_source": "https://media.api.sf.gov/documents/2026-7-29_People_v_BookOnline_Complaint.pdf (SF City Attorney complaint, filed 2026-07-29); https://www.sf.gov/news-city-attorney-lawsuit-cracks-down-on-hotel-booking-scam (city press release); https://courthousenews.com/san-francisco-sues-booking-sites-over-scam-hotel-rooms; https://sfstandard.com/2026/07/29/san-francisco-hotel-booking-lawsuit-city-attorney/",
+      "primary_source_status": "media.api.sf.gov, sf.gov blocked (session-wide); not opened",
+      "action_next_run": "Highest priority: open the complaint PDF directly and quote the caption and the specific paragraph(s), if any, naming Booking Holdings as a defendant and describing its alleged role (e.g., affiliate-network liability vs. direct conduct). Do not add a development record on this topic from WebSearch synthesis alone, given the conflicting readings across the last three runs."
+    },
+    {
+      "topic": "Trip.com Group Q3 2026 results -- EPS/net-income reconciliation unresolved",
+      "priority": "high (carried; twelfth day; non-GAAP net income figure reconfirmed via a second, separately-worded source)",
+      "summary": "WebSearch this run reconfirmed the figures carried since 2026-12-08 (net income attributable to shareholders RMB4.8bn/US$719mn vs. RMB19.9bn a year earlier; revenue RMB19.3bn +5% YoY; GAAP diluted EPS RMB7.54/US$1.12; non-GAAP diluted EPS RMB8.86/US$1.32; income tax expense RMB979mn/US$146mn vs. RMB3.3bn a year earlier and RMB799mn in Q2 2026). The non-GAAP net income attributable to shareholders figure first surfaced 2026-12-12 (~RMB5.67bn) was returned again this run by a different secondary source (briefs.co), now stated as RMB5.7bn (US$845mn) vs. RMB19.2bn in Q3 2025 and RMB4.8bn in Q2 2026 -- WebSearch's own synthesis flagged this snippet as truncated/unlabeled and explicitly marked it 'unconfirmed.' None of these figures have been reconciled against each other via an opened primary source.",
+      "candidate_primary_source": "https://www.sec.gov/Archives/edgar/data/0001269238/000119312526484283/d150743dex991.htm (Form 6-K Exhibit 99.1, 'Trip.com Group Limited Reports Unaudited Third Quarter of 2026 Financial Results')",
+      "primary_source_status": "sec.gov blocked (session-wide); not opened (now twelve days old and still unverified against primary text)",
+      "action_next_run": "Unchanged: open Exhibit 99.1 directly and reconcile GAAP vs. non-GAAP net income attributable to shareholders, GAAP vs. non-GAAP diluted EPS, and income tax expense against pre-tax income, before creating any development record."
+    },
+    {
+      "topic": "Booking Holdings / Priceline FTC matter",
+      "priority": "medium (carried; no change this run beyond the SF-suit item above)",
+      "summary": "No settlement or FTC complaint-filing news found this run. FTC-matter facts carried since 2026-12-06 unchanged: $900M revenue reduction / $100M accrued loss disclosed in Priceline's Q3 2026 10-Q; ongoing settlement discussions; restitution/penalty exposure reportedly >$1bn per Booking's own disclosure; Priceline excluded from the new Booking Partner Division (announced 2026-11-18 per Skift) because of the potential FTC complaint.",
+      "candidate_primary_source": "https://www.sec.gov/Archives/edgar/data/0001075531/000107553126000045/bkng-20260930.htm (Booking Holdings Q3 2026 Form 10-Q)",
+      "primary_source_status": "sec.gov blocked (session-wide); not opened",
+      "action_next_run": "Open the 10-Q directly to confirm the $900M/$100M figures, the restitution/penalty exposure disclosure, and whether the 10-Q itself references the SF suit."
+    },
+    {
+      "topic": "Airbnb AI roadmap and related-party IP sale",
+      "priority": "medium (carried; no December 2026 news found this run either)",
+      "summary": "No Airbnb news dated December 2026 was found this run. All previously carried items (H1 2027 AI-agent rollout plan per the Q3 2026 shareholder letter; $7.1 million related-party IP sale to an unnamed private AI lab per the Q3 10-Q; ~40% of Q3 2026 support issues resolved without a human agent, up from roughly one-third in Q2 2026) are unchanged and were not independently re-confirmed this run.",
+      "candidate_primary_source": "Airbnb Inc. Form 10-Q for the quarter ended 2026-09-30, Related Party Transactions note, via SEC EDGAR; Airbnb Q3 2026 shareholder letter, via Airbnb investor relations",
+      "primary_source_status": "sec.gov and news.airbnb.com blocked (session-wide); not opened",
+      "action_next_run": "Unchanged: open the 10-Q related-party-transactions footnote and the shareholder letter directly once reachable. Classify the H1 2027 AI-agent rollout as 'announced' (not piloted/launched) and the ~40% support-automation statistic as a management claim pending independent evidence, per AGENTS.md AI lifecycle definitions."
+    },
+    {
+      "topic": "MakeMyTrip (India) Ltd. SEBI IPO",
+      "priority": "low (unchanged)",
+      "summary": "No material change since 2026-12-06. Reconfirmed via a fresh WebSearch sweep: SEBI final observations issued 2026-11-06 on the confidentially-filed DRHP; offer-for-sale structure by MakeMyTrip Limited (Nasdaq parent) and ibibo Group Holdings (Singapore) Pte Ltd; expected deal size above $1 billion; price band, issue size, and subscription dates remain undisclosed pending the RHP stage in all sources found this run (newest coverage found is dated approximately 2026-11-09/10).",
+      "candidate_primary_source": "SEBI filings / MakeMyTrip (India) Ltd. draft red herring prospectus; NSE/BSE listing filings",
+      "primary_source_status": "not opened (SEBI/NSE/BSE and sec.gov hosts not on allowlist; general network block applies session-wide)",
+      "action_next_run": "Unchanged from prior runs; watch for RHP filing and price-band announcement."
+    },
+    {
+      "topic": "Expedia Group acquisitions (Tiqets, CarTrawler, Layla) and Kiwi.com",
+      "priority": "low (carried; no close yet on Kiwi.com)",
+      "summary": "WebSearch this run reconfirmed, via a Skift secondary-source summary (2026-11-09), that Expedia spent $676 million on three acquisitions in the first nine months of 2026: Tiqets (Amsterdam-based attractions platform), CarTrawler (Dublin-based car rental/ground transportation platform), and Layla (Berlin-based AI trip planner). None of these three names or the aggregate figure have previously been recorded as development entries; all remain unopened at the primary-source level. The separately announced Kiwi.com acquisition (first surfaced 2026-11-25/30 per prior checkpoints) shows no close yet; H1 2027 expected-close timing reconfirmed without change.",
+      "candidate_primary_source": "Expedia Group investor relations / press releases announcing the Tiqets, CarTrawler, Layla, and Kiwi.com acquisitions; https://skift.com/2026/11/09/expedias-676-million-in-deals-points-to-more-b2b-buying/",
+      "primary_source_status": "ir.expediagroup.com and skift.com blocked (session-wide); not opened",
+      "action_next_run": "Open Expedia's press releases for each of the four 2026 acquisitions (Tiqets, CarTrawler, Layla, Kiwi.com) directly once reachable, confirm deal values/dates where disclosed, and create development records distinguishing announced vs. closed status for each, before relying on the aggregate Skift figure."
+    }
+  ],
+  "dated_sweep_result": "A general cross-entity query ('news December 12 2026') run this run returned no story with a confirmed publication date on or after 2026-12-11 beyond items already tracked. This is a discovery-tool finding (absence of indexed results for this exact date window), not a confirmed absence of news -- WebSearch indexing lag is a known limitation and is not primary-source verification either way."
+}
