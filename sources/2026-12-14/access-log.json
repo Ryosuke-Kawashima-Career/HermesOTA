@@ -1,0 +1,53 @@
+{
+  "run_date": "2026-12-14",
+  "retrieval_timestamp_utc": "2026-12-14T17:34:00Z",
+  "attempts": [
+    {
+      "tool": "mcp__Claude_Code_Remote__get_environment",
+      "result": "succeeded_read_only",
+      "finding": "network: {type: limited, allow_mcp_servers: true, allow_package_managers: true, allowed_hosts: []}. is_current: true, is_default: true, editable_by_you: true. Unchanged from every checkpoint since 2026-11-21."
+    },
+    {
+      "tool": "update_environment",
+      "result": "not_attempted_this_run",
+      "notes": "Not retried this run. The prior six consecutive attempts (2026-12-03, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13) were all refused identically by the tool itself with explicit instructions not to retry on an automated/unattended firing ('nobody is present on this routine run ... Don't retry it, and don't look for another way to do what it would have done'). Since nothing about this session's attended/unattended status has changed (this is still an automated scheduled firing with no live approver), repeating the call would be expected to fail identically and was skipped per that instruction. The remediation remains unchanged: a person must either run this routine live via 'Run now' and approve the host-allowlist prompt, or edit the environment's Network access settings directly."
+    },
+    {
+      "tool": "WebFetch",
+      "target_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=booking+holdings&type=10-Q&dateb=&owner=include&count=40",
+      "result": "failed",
+      "failure_type": "dns_resolution_blocked",
+      "error_message": "getaddrinfo ENOTFOUND www.sec.gov"
+    },
+    {
+      "tool": "WebFetch",
+      "target_url": "https://ir.bookingholdings.com/news-releases",
+      "result": "failed",
+      "failure_type": "dns_resolution_blocked",
+      "error_message": "getaddrinfo ENOTFOUND ir.bookingholdings.com"
+    },
+    {
+      "tool": "WebFetch",
+      "target_url": "https://www.courthousenews.com/san-francisco-sues-booking-sites-over-scam-hotel-rooms/",
+      "result": "failed",
+      "failure_type": "dns_resolution_blocked",
+      "error_message": "getaddrinfo ENOTFOUND www.courthousenews.com",
+      "notes": "Targeted specifically to try to independently verify whether Booking Holdings is named as a defendant in the SF 'People v. BookOnline' suit, since WebSearch synthesis on this point has been unstable across the last four runs (12-11 through 12-14)."
+    },
+    {
+      "tool": "WebFetch",
+      "target_url": "https://sfstandard.com/2026/07/29/san-francisco-hotel-booking-lawsuit-city-attorney/",
+      "result": "failed",
+      "failure_type": "dns_resolution_blocked",
+      "error_message": "getaddrinfo ENOTFOUND sfstandard.com",
+      "notes": "Same purpose as above; confirms the block is not specific to government/IR/trade-press hosts but applies to ordinary news-media hosts as well, session-wide, with no exceptions found across 24 consecutive runs and a wide variety of hosts tested."
+    },
+    {
+      "tool": "WebSearch",
+      "result": "available",
+      "notes": "Used for discovery only per AGENTS.md; snippets and tool-synthesized summaries are not treated as opened primary sources and no claim-level records were added to state/developments.json from them. Seven queries run this run across all five covered entities plus the SF lawsuit and a general dated sweep. See data/2026-12-14/leads-unverified.json."
+    }
+  ],
+  "status": "blocked_network_access",
+  "consecutive_blocked_runs": "Twenty-fourth consecutive run (2026-11-21 through 2026-12-14) blocked by the identical network condition (network.type=limited, allowed_hosts=[])."
+}

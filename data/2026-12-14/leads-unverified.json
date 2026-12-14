@@ -1,0 +1,65 @@
+{
+  "run_date": "2026-12-14",
+  "status": "unverified_secondary_only",
+  "note": "AGENTS.md requires an opened primary source before any claim-level record is created in state/developments.json. All items below come from WebSearch result snippets/synthesis only; no primary or trade-press source could be opened this run (WebFetch failed identically -- getaddrinfo ENOTFOUND -- on six different hosts tested: www.sec.gov, ir.bookingholdings.com, www.courthousenews.com, sfstandard.com, plus two more from 2026-12-13; see sources/2026-12-14/access-log.json). These are carried/updated leads for the next run with access, not claims.",
+  "supersedes": "data/2026-12-13/leads-unverified.json",
+  "leads": [
+    {
+      "topic": "Booking Holdings named as a defendant in San Francisco 'People v. BookOnline' suit -- fourth consecutive run with an unstable WebSearch-tool reading, still unopened",
+      "priority": "high (carried; same underlying question, now four runs of diverging synthesis)",
+      "summary": "An extended WebSearch this run again returned a specific synthesis naming Booking Holdings as a defendant: 'The complaint names the operators of GuestReservations.com and BookOnline.com, plus Booking Holdings' and that the city's claims include 'aiding and abetting against Booking Holdings' for allegedly 'knowingly' providing Book Online and Guest Reservations with hotel-room inventory and payment systems. It also surfaced one new specific not seen in prior runs: a defendant named 'Hyper Global Technologies, LLC', and a quoted Booking Holdings spokesperson statement to the SF Standard that the company is 'in the process of reviewing the lawsuit.' The tool's own summary flagged internal inconsistency, noting it 'didn't find a docket number' and that 'sources differ' on the case caption. Two direct WebFetch attempts this run -- at a Courthouse News article and an SF Standard article, specifically chosen to try to read the underlying reporting independently rather than rely on WebSearch's own synthesis -- both failed with the same session-wide DNS block as every other host. This is the fourth consecutive run with a different degree of specificity on this exact question from the WebSearch tool alone (12-11: ambiguous; 12-12: narrowed/unsupported; 12-13: specific/supportive; 12-14: specific/supportive plus a new unverified defendant name and a quoted spokesperson statement that cannot be independently checked). Per AGENTS.md, none of this is elevated to reported_fact, management_claim, or any classified record, because no primary or trade-press source has been opened -- only WebSearch's own paraphrase of search snippets.",
+      "candidate_primary_source": "https://media.api.sf.gov/documents/2026-7-29_People_v_BookOnline_Complaint.pdf (SF City Attorney complaint, filed 2026-07-29); https://www.courthousenews.com/san-francisco-sues-booking-sites-over-scam-hotel-rooms/; https://sfstandard.com/2026/07/29/san-francisco-hotel-booking-lawsuit-city-attorney/; https://www.kron4.com/news/bay-area/alleged-sf-hotel-booking-scam-had-up-to-85-markup-fees-city-attorney/",
+      "primary_source_status": "media.api.sf.gov, www.courthousenews.com, sfstandard.com all failed this run (getaddrinfo ENOTFOUND); not opened",
+      "action_next_run": "Highest priority, now four days running: open the complaint PDF directly and quote the caption and the specific paragraph(s) naming Booking Holdings and 'Hyper Global Technologies, LLC' as defendants, and their alleged roles. Do not add a development record on this topic from WebSearch synthesis alone -- the tool's own output has not been stable on this point across four runs."
+    },
+    {
+      "topic": "Trip.com Group -- overseas platform revenue growth, new secondary-source item this run",
+      "priority": "medium (new lead this run)",
+      "summary": "A new secondary source not seen in any prior run's leads file -- equalocean.com, dated 2026-12-03 per the search result title/URL slug -- states that Trip.com Group's overseas platform revenue grew more than 50% year-over-year in the first nine months of 2026, and that management described overseas revenue as a 'high-teens share of group revenue' that 'could top 20% in 2027.' This figure is distinct from the previously carried Q3-only revenue/net-income figures (RMB19.3bn revenue, RMB4.8bn net income) and has not been corroborated against a primary filing or a second independent outlet. Not opened; WebSearch snippet/synthesis only.",
+      "candidate_primary_source": "Trip.com Group Q3 2026 Form 6-K Exhibit 99.1 (same filing as the net-income reconciliation item below) likely contains a geographic/segment revenue breakdown; https://equalocean.com/news/2026120322443-trip-com-groups-overseas-platform-revenue-grows-more-than-50-first-nine-months",
+      "primary_source_status": "equalocean.com and sec.gov both unopened (session-wide block)",
+      "action_next_run": "Open the Q3 2026 6-K exhibit and check for a geographic or platform revenue breakdown that would substantiate or contradict the '>50% overseas growth' and 'high-teens-to-20% share' figures before treating them as anything beyond an unverified lead."
+    },
+    {
+      "topic": "Trip.com Group Q3 2026 results -- EPS/net-income reconciliation unresolved",
+      "priority": "high (carried; thirteenth day)",
+      "summary": "WebSearch this run reconfirmed the figures carried since 2026-12-08 (net income attributable to shareholders RMB4.8bn/US$719mn vs. RMB19.9bn a year earlier; revenue RMB19.3bn (~US$2.9bn) +5% YoY, +23% QoQ; GAAP diluted EPS RMB7.54/US$1.12; non-GAAP diluted EPS RMB8.86/US$1.32). One source (EarningsWhispers) added a new data point this run: reported EPS of $1.32 against a consensus estimate of $1.07/share -- an actual-vs-estimate comparison not previously carried, and itself unopened/unverified against a primary source. The unresolved non-GAAP net-income figure (~RMB5.67-5.7bn, first surfaced 2026-12-12) was not returned again this run. None of these figures have been reconciled against each other via an opened primary source.",
+      "candidate_primary_source": "https://www.sec.gov/Archives/edgar/data/0001269238/000119312526484283/d150743dex991.htm (Form 6-K Exhibit 99.1, 'Trip.com Group Limited Reports Unaudited Third Quarter of 2026 Financial Results')",
+      "primary_source_status": "sec.gov blocked (session-wide); not opened (now thirteen days old and still unverified against primary text)",
+      "action_next_run": "Unchanged: open Exhibit 99.1 directly and reconcile GAAP vs. non-GAAP net income attributable to shareholders, GAAP vs. non-GAAP diluted EPS, the EPS-vs-consensus claim, and the overseas-platform-revenue claim above, before creating any development record."
+    },
+    {
+      "topic": "Booking Holdings / Priceline FTC matter",
+      "priority": "medium (carried; no settlement news this run)",
+      "summary": "No settlement or finalized FTC complaint news found this run. Facts carried since 2026-12-06 reconfirmed unchanged: $900M revenue reduction / $100M accrued loss disclosed in Priceline's Q3 2026 10-Q; Priceline described as 'in discussions with the FTC to seek to resolve this matter'; likely terms per the 10-Q described as a payment to the FTC plus consumer restitution plus business-practice changes; one Skift report puts potential total exposure above $1bn; a separate, previously-tracked Reuters figure (reported in October per WebSearch synthesis) put potential penalties above $500M; Priceline excluded from the new Booking Partner Division (announced 2026-11-18 per Skift) because of the potential FTC complaint.",
+      "candidate_primary_source": "https://www.sec.gov/Archives/edgar/data/0001075531/000107553126000045/bkng-20260930.htm (Booking Holdings Q3 2026 Form 10-Q)",
+      "primary_source_status": "sec.gov blocked (session-wide); not opened",
+      "action_next_run": "Open the 10-Q directly to confirm the $900M/$100M figures, the restitution/penalty exposure disclosure and its exact wording, and whether the 10-Q itself references the SF suit or names a specific FTC dollar figure (vs. the differing $500M/$1bn secondary-source figures above)."
+    },
+    {
+      "topic": "Airbnb AI roadmap and related-party IP sale",
+      "priority": "medium (carried; no December 2026 news found this run either)",
+      "summary": "No Airbnb news dated December 2026 was found this run. All previously carried items (H1 2027 AI-agent rollout plan per the Q3 2026 shareholder letter, released 2026-11-05; CEO Brian Chesky reaffirming the 2027 timetable at Skift Global Forum; quoted rationale that 'We don't believe people will use one AI agent for everything'; ~40% of Q3 2026 support issues resolved without a human agent, up from roughly one-third in Q2 2026; $7.1 million related-party IP sale to an unnamed private AI lab per the Q3 10-Q) are unchanged and were not independently re-confirmed this run.",
+      "candidate_primary_source": "Airbnb Inc. Form 10-Q for the quarter ended 2026-09-30, Related Party Transactions note, via SEC EDGAR; Airbnb Q3 2026 shareholder letter, via Airbnb investor relations",
+      "primary_source_status": "sec.gov and news.airbnb.com blocked (session-wide); not opened",
+      "action_next_run": "Unchanged: open the 10-Q related-party-transactions footnote and the shareholder letter directly once reachable. Classify the H1 2027 AI-agent rollout as 'announced' (not piloted/launched) and the ~40% support-automation statistic as a management claim pending independent evidence, per AGENTS.md AI lifecycle definitions."
+    },
+    {
+      "topic": "MakeMyTrip (India) Ltd. SEBI IPO",
+      "priority": "low (unchanged)",
+      "summary": "No material change since 2026-12-06. Reconfirmed via a fresh WebSearch sweep: confidential DRHP filed with SEBI 2026-07-24 (lead manager Axis Capital Ltd.); SEBI final observations issued 2026-11-06; offer-for-sale structure by MakeMyTrip Limited (Nasdaq parent) and ibibo Group Holdings (Singapore) Pte Ltd; expected deal size above $1 billion. Price band, issue size, and subscription dates remain undisclosed pending the RHP stage in every source found this run (newest coverage found is still dated approximately 2026-11-09/10; no December filing indexed).",
+      "candidate_primary_source": "SEBI filings / MakeMyTrip (India) Ltd. draft red herring prospectus; NSE/BSE listing filings",
+      "primary_source_status": "not opened (SEBI/NSE/BSE and sec.gov hosts not on allowlist; general network block applies session-wide)",
+      "action_next_run": "Unchanged from prior runs; watch for RHP filing and price-band announcement."
+    },
+    {
+      "topic": "Expedia Group acquisitions (Tiqets, CarTrawler, Layla) and Kiwi.com",
+      "priority": "low (carried; no close yet on Kiwi.com)",
+      "summary": "WebSearch this run reconfirmed, via the same Skift secondary-source summary (2026-11-09) used in prior runs, the $676 million / three-acquisition figure (Tiqets, CarTrawler, Layla) in the first nine months of 2026. No new deal-value or closing-date detail surfaced this run beyond what was carried from 2026-12-13. The Expedia Q3 2026 earnings release (Nov 4) and guidance raise (Gross Bookings $131.4-$131.9B full-year; Q4 guidance $27.9-$28.4B) were reconfirmed via secondary sources (Morningstar/BusinessWire syndication, Barchart) but not opened as primary documents. The $0.48/share quarterly dividend (paid 2026-12-10) is now dropped from this leads file as no longer time-sensitive; it remains unverified against a primary filing and is not elevated to any classified record.",
+      "candidate_primary_source": "Expedia Group investor relations / press releases announcing the Tiqets, CarTrawler, and Layla acquisitions and Kiwi.com; https://skift.com/2026/11/09/expedias-676-million-in-deals-points-to-more-b2b-buying/; https://www.sec.gov/Archives/edgar/data/0001324424/000132442426000059/earningsrelease-q32026.htm (Q3 2026 8-K Exhibit 99.1)",
+      "primary_source_status": "ir.expediagroup.com and skift.com blocked (session-wide); not opened",
+      "action_next_run": "Open Expedia's press releases for each of the four 2026 acquisitions (Tiqets, CarTrawler, Layla, Kiwi.com) directly once reachable, confirm deal values/dates where disclosed, and create development records distinguishing announced vs. closed status for each, before relying on the aggregate Skift figure."
+    }
+  ],
+  "dated_sweep_result": "A general cross-entity query ('online travel agency news December 14 2026') run this run returned no story with a confirmed publication date on or after 2026-12-03 (the equalocean.com item above) beyond items already tracked. This is a discovery-tool finding (absence of indexed results for this exact date window, with the tool itself noting search-index lag), not a confirmed absence of news -- WebSearch indexing lag is a known limitation and is not primary-source verification either way."
+}
