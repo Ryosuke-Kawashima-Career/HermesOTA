@@ -1,0 +1,71 @@
+{
+  "run_date": "2026-12-15",
+  "note": "All items below are WebSearch-tool discovery/synthesis only. No primary source or trade-press article was opened (all WebFetch attempts this run failed with the session-wide network block; see sources/2026-12-15/access-log.json). None of these are classified as reported_fact, management_claim, or analysis per AGENTS.md, and none have been added to state/developments.json.",
+  "leads": [
+    {
+      "topic": "Booking Holdings / SF lawsuit (People v. BookOnline)",
+      "query": "\"People v. BookOnline\" Booking Holdings defendant San Francisco lawsuit",
+      "summary": "WebSearch's own synthesis this run is the most complete and internally consistent version seen across five consecutive runs (12-11 through 12-15). It states: case filed by the People of California (San Francisco City Attorney David Chiu) in SF Superior Court on 2026-07-29 against GuestReservations.com, BookOnline.com, their operators, and Booking Holdings, alleging violation of California's Unfair Competition Law; Booking Holdings is alleged to have knowingly supplied inventory and payment processing to the two sites and collected a fee on every booking while doing nothing to stop the deceptive conduct ('aided and abetted'); Booking Holdings has responded that it takes consumer protection seriously and believes the suit 'lacks merit'; an earlier spokesperson quote to SF Standard says the company was 'in the process of reviewing the lawsuit.' Reported markup range 35-85% per NBC Bay Area citing the city attorney's office; example figure $381/night at Palace Hotel SF from the complaint.",
+      "candidate_primary_sources": [
+        "https://media.api.sf.gov/documents/2026-7-29_People_v_BookOnline_Complaint.pdf",
+        "https://www.sf.gov/news-city-attorney-lawsuit-cracks-down-on-hotel-booking-scam",
+        "https://courthousenews.com/san-francisco-sues-booking-sites-over-scam-hotel-rooms",
+        "https://sfstandard.com/2026/07/29/san-francisco-hotel-booking-lawsuit-city-attorney/"
+      ],
+      "verification_status": "unopened_all_hosts_blocked",
+      "cross_run_note": "Fifth consecutive run (12-11, 12-12, 12-13, 12-14, 12-15) in which WebSearch's own synthesis of this matter has differed in degree of detail/confidence. Not elevated to any classified record until a primary or directly-read trade-press source is opened."
+    },
+    {
+      "topic": "Trip.com Group Q3 2026 financial reconciliation",
+      "query": "Trip.com Group Q3 2026 earnings 6-K non-GAAP net income",
+      "summary": "WebSearch synthesis states: Form 6-K Exhibit 99.1 filed with SEC EDGAR; non-GAAP net income attributable to Trip.com Group Limited approx. RMB 5,667 million (USD 845 million); non-GAAP diluted EPS RMB 8.86 (USD 1.32) per ordinary share/ADS; GAAP diluted EPS RMB 7.54 (USD 1.12); GAAP net income attributable to shareholders approx. RMB 4.8 billion (USD 719 million), down sharply YoY due to a prior-year one-off investment-disposal gain. Non-GAAP adjustments described as excluding share-based compensation and fair-value changes in equity securities/exchangeable notes recorded in other income, plus related tax effects. Figures now carried across multiple runs without independent verification against the filing itself.",
+      "candidate_primary_sources": [
+        "https://www.sec.gov/Archives/edgar/data/0001269238/000119312526484283/d150743dex991.htm"
+      ],
+      "verification_status": "unopened_all_hosts_blocked",
+      "limitations": "RMB/USD conversion basis and exact reconciliation table not independently confirmed; prior runs flagged a GAAP vs. non-GAAP net-income discrepancy hypothesis that remains unresolved without the primary filing."
+    },
+    {
+      "topic": "Expedia Group 2026 acquisitions ($676M aggregate: Tiqets, CarTrawler, Layla)",
+      "query": "Expedia Group news acquisition AI December 2026",
+      "summary": "No December 2026 item found; most recent coverage remains the 2026-11-09 Skift piece. WebSearch synthesis reiterates: Layla (Berlin AI trip-planning startup) acquired 2026-07-31, terms undisclosed; Skift (2026-11-09) reports Expedia made three acquisitions (Tiqets, CarTrawler in B2B; Layla in B2C) totaling $676M, with $4M accrued and the remainder paid in cash; a separate, undated Skift item also lists Kiwi.com as a further deal, not independently dated.",
+      "candidate_primary_sources": [
+        "https://skift.com/2026/11/09/expedias-676-million-in-deals-points-to-more-b2b-buying/",
+        "https://ir.expediagroup.com/news-and-events/news/news-details/2026/Expedia-Group-acquires-Layla-accelerating-its-AI-powered-trip-planning-and-booking-strategy/default.aspx"
+      ],
+      "verification_status": "unopened_all_hosts_blocked"
+    },
+    {
+      "topic": "MakeMyTrip (India) Ltd. SEBI IPO",
+      "query": "MakeMyTrip SEBI IPO price band RHP December 2026",
+      "summary": "No change from prior runs: confidential DRHP filed with SEBI 2026-07-24 (pre-filing route), Axis Capital as book-running lead manager; SEBI issued final observations 2026-11-06; expected to be an offer-for-sale (OFS); price band and RHP still not found in any source, with the newest indexed coverage dated approximately 2026-11-09/10.",
+      "candidate_primary_sources": [
+        "https://www.sebi.gov.in",
+        "https://www.chittorgarh.com/ipo/makemytrip-ipo/3203/"
+      ],
+      "verification_status": "unopened_all_hosts_blocked"
+    },
+    {
+      "topic": "Airbnb AI",
+      "query": "Airbnb AI news December 2026",
+      "summary": "No December 2026 item found; all results date September-November 2026 and match previously carried items: AI travel-agent commitment for H1 2027 (Chesky, Skift Global Forum, 2026-09-23); AI support bot handling ~40% of queries, expanding globally with voice support moving to the US; '2026 Fall Update' (TechCrunch, 2026-09-30) adding generative AI search, a friend-recommendation map, and group-travel tools; Chesky statement that Airbnb is not building its own models so AI spend won't materially affect P&L.",
+      "candidate_primary_sources": [
+        "https://news.airbnb.com",
+        "https://techcrunch.com/2026/09/30/airbnb-adds-ai-search-more-social-features/"
+      ],
+      "verification_status": "unopened_all_hosts_blocked",
+      "notes": "No new items this run; not a new lead, listed for completeness of today's sweep."
+    },
+    {
+      "topic": "Booking Holdings Q3 2026 dividend / FTC matter",
+      "query": "Booking Holdings news December 2026",
+      "summary": "WebSearch synthesis reiterates Q3 2026 results (~$8.9B revenue including a disclosed $900M reduction tied to the FTC/Priceline matter; ~345M room nights, +6.7% YoY; gross bookings +9.6% YoY) and a declared quarterly dividend of $0.42/share payable 2026-12-31 to holders of record 2026-12-11 (ex-dividend 2026-12-11); FTC staff gave Priceline notice in July 2026 of intent to recommend a complaint over disclosure, fee, support, and billing practices; no settlement reported. One low-quality AI-generated news brief (kalkine.com.au via a different aggregator) gives a conflicting $0.009/unit dividend figure with different dates; WebSearch itself flags this as unreliable and inconsistent with the company-consistent $0.42 figure appearing across multiple other sources.",
+      "candidate_primary_sources": [
+        "https://ir.bookingholdings.com/",
+        "https://s25.q4cdn.com/383369491/files/content_files/BKNG-3Q26-10Q.pdf",
+        "https://s25.q4cdn.com/383369491/files/content_files/Q3_26-Prepared-Remarks-for-Website.pdf"
+      ],
+      "verification_status": "unopened_all_hosts_blocked"
+    }
+  ]
+}
