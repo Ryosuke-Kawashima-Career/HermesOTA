@@ -1,0 +1,83 @@
+{
+  "run_date": "2026-12-16",
+  "note": "All items below are WebSearch-tool discovery/synthesis only. No primary source or trade-press article was opened this run (both targeted WebFetch attempts failed with the session-wide network block; see sources/2026-12-16/access-log.json). None of these are classified as reported_fact, management_claim, or analysis per AGENTS.md, and none have been added to state/developments.json.",
+  "leads": [
+    {
+      "topic": "Trip.com Group / China SAMR anti-monopoly penalty (NEW LEAD)",
+      "query": "Trip.com Group news December 2026",
+      "summary": "A single aggregator page (equalocean.com) surfaced in this run's search, alongside otherwise-reiterated Q3 2026 results coverage, states that Trip.com Group received an administrative penalty decision from China's State Administration for Market Regulation (SAMR) following an anti-monopoly investigation, with combined penalties (refunds, confiscation of illegal gains, and fines) reported at close to US$782 million. The same page's own headline cites a conflicting figure of RMB 3.5 billion. No other source corroborates this item in this run's results, and no primary SAMR notice, SEC/HKEX filing, or named trade-press article was found or opened.",
+      "candidate_primary_sources": [
+        "https://equalocean.com/news/2026120322443",
+        "https://equalocean.com/news/2026120322443-trip-com-groups-overseas-platform-revenue-grows-more-than-50-first-nine-months"
+      ],
+      "verification_status": "unopened_all_hosts_blocked_single_source_unconfirmed",
+      "limitations": "Single, non-primary aggregator source with an internally inconsistent figure (US$782M in body text vs. RMB3.5B in headline, which are not equivalent at any plausible RMB/USD rate). If real, this would be a material new regulatory action against Trip.com Group comparable in scale to the Booking Holdings/FTC matter already on record, so it is flagged as the most significant new item this run despite being unverified. Must not be treated as a reported_fact or management_claim until a primary SAMR/regulatory notice, an official company filing, or a named trade-press article is directly read."
+    },
+    {
+      "topic": "Booking Holdings / FTC matter — conflicting magnitude (\"$1B hit\")",
+      "query": "Booking Holdings news December 2026",
+      "summary": "A Techlicious headline appearing in this run's search results reads 'Priceline owner takes $1B hit over alleged deceptive hotel bookings,' which is a larger figure than the $900 million revenue reduction plus $100 million G&A accrual (summing to $1.0 billion in total P&L impact) already on record from Booking Holdings' own Q3 2026 disclosure. This may simply be the same $900M+$100M figures summed to 'about $1B' by the headline writer rather than a new, larger disclosure, but the article itself was not opened to confirm which. Flagged as a reconciliation item for the next run rather than a new fact.",
+      "candidate_primary_sources": [
+        "https://www.techlicious.com/blog/priceline-owner-takes-1b-hit-over-alleged-deceptive-hotel-bookings/",
+        "https://s25.q4cdn.com/383369491/files/content_files/BKNG-3Q26-10Q.pdf"
+      ],
+      "verification_status": "unopened_all_hosts_blocked",
+      "limitations": "Likely consistent with (not additive to) the already-recorded $900M revenue reduction + $100M G&A accrual, but not confirmed either way without opening the article or the 10-Q."
+    },
+    {
+      "topic": "Texas Attorney General lawsuit — travel reservation site, deceptive \"true price\" practices (NEW LEAD, entity unconfirmed)",
+      "query": "\"People v. BookOnline\" Booking Holdings lawsuit San Francisco",
+      "summary": "A result from texasattorneygeneral.gov titled 'Office of the Attorney General Sues Travel Reservation Site Over Deceptive Trade Practices Regarding True Price' surfaced alongside the SF lawsuit search results. It was not opened and its named defendant(s) are not yet established in this run; it may be a separate action against GuestReservations.com/BookOnline.com (the same two sites named in the SF suit) rather than against Booking Holdings itself, or it may be an unrelated matter. Recorded as a new, distinct, unverified lead pending confirmation of which company it targets.",
+      "candidate_primary_sources": [
+        "https://www.texasattorneygeneral.gov/news/releases/office-attorney-general-sues-travel-reservation-site-deceptive-trade-practices-regarding-true-price"
+      ],
+      "verification_status": "unopened_all_hosts_blocked_entity_unconfirmed",
+      "limitations": "Do not assume this names Booking Holdings or any covered company until opened; could equally be a state-level action against GuestReservations.com/BookOnline.com only, with no parent-company allegation."
+    },
+    {
+      "topic": "Booking Holdings / SF lawsuit (People v. BookOnline) — sixth consecutive differing synthesis",
+      "query": "\"People v. BookOnline\" Booking Holdings lawsuit San Francisco",
+      "summary": "This run's WebSearch synthesis again differs in specific detail from the prior five runs (12-11 through 12-15): filed 2026-07-29 in SF Superior Court by City Attorney David Chiu on behalf of the People of California; defendants GuestReservations.com, BookOnline.com, and Booking Holdings; alleges violation of California's Unfair Competition Law and that Booking Holdings 'aided and abetted' the scheme by knowingly supplying hotel-room inventory and payment systems while collecting a fee per booking. This run's markup example figure is a San Francisco hotel room at $775 via GuestReservations.com versus $419 booked directly through Marriott (approx. 85% markup) -- different from 2026-12-15's run, which cited a $381/night Palace Hotel SF figure with a 35-85% range attributed to NBC Bay Area. This run also states 'Booking Holdings could not be reached for comment' and that Travel Weekly reports Booking Holdings 'has not conceded these allegations' -- differing from 2026-12-15's run, which stated Booking Holdings said the suit 'lacks merit.' Some secondary commentary (a Foster Garvey law-firm blog, a travel forum thread) reportedly refers to the defendant as 'Booking.com' rather than 'Booking Holdings'; this run's WebSearch synthesis states the complaint itself names Booking Holdings, the parent, but this has not been independently confirmed by opening the complaint PDF.",
+      "candidate_primary_sources": [
+        "https://media.api.sf.gov/documents/2026-7-29_People_v_BookOnline_Complaint.pdf",
+        "https://www.sf.gov/news-city-attorney-lawsuit-cracks-down-on-hotel-booking-scam",
+        "https://courthousenews.com/san-francisco-sues-booking-sites-over-scam-hotel-rooms",
+        "https://sfstandard.com/2026/07/29/san-francisco-hotel-booking-lawsuit-city-attorney/",
+        "https://www.travelweekly.com/Mark-Pestronk/A-court-case-with-implications-for-hosts"
+      ],
+      "verification_status": "unopened_all_hosts_blocked",
+      "cross_run_note": "Sixth consecutive run (12-11, 12-12, 12-13, 12-14, 12-15, 12-16) in which WebSearch's own synthesis of this matter has materially differed -- this run on both the markup example/figure and the characterization of Booking Holdings' response ('lacks merit' on 12-15 vs. 'could not be reached for comment' / 'has not conceded' on 12-16). This instability across runs of the same underlying tool, on the same underlying event, is itself evidence that none of these characterizations should be treated as settled without opening a primary document or a single consistently-read trade-press article."
+    },
+    {
+      "topic": "Expedia Group — acquisitions/AI",
+      "query": "Expedia Group news December 2026 AI acquisition",
+      "summary": "No December 2026 item found; reconfirmed previously-carried figures: Layla acquired 2026-07-31 (terms undisclosed), Kiwi.com deal announced November 2026 (expected to close H1 2027), $676M aggregate across Tiqets/CarTrawler/Layla in the first nine months of 2026 per a Q3 filing (Skift, 2026-11-09), CarTrawler deal expected to close H2 2026. No new figures.",
+      "candidate_primary_sources": [
+        "https://skift.com/2026/11/09/expedias-676-million-in-deals-points-to-more-b2b-buying/",
+        "https://ir.expediagroup.com/news-and-events/news/news-details/2026/Expedia-Group-acquires-Layla-accelerating-its-AI-powered-trip-planning-and-booking-strategy/default.aspx"
+      ],
+      "verification_status": "unopened_all_hosts_blocked"
+    },
+    {
+      "topic": "MakeMyTrip (India) Ltd. SEBI IPO",
+      "query": "MakeMyTrip SEBI IPO price band December 2026",
+      "summary": "No change from prior runs: confidential DRHP filed 2026-07-24; SEBI final observations issued 2026-11-06; price band still undisclosed in all sources found (expected only at RHP stage shortly before the issue opens); offer-for-sale structure by MakeMyTrip (parent) and ibibo Group Holdings.",
+      "candidate_primary_sources": [
+        "https://www.sebi.gov.in",
+        "https://www.chittorgarh.com/ipo/makemytrip-ipo/3203/"
+      ],
+      "verification_status": "unopened_all_hosts_blocked"
+    },
+    {
+      "topic": "Airbnb AI",
+      "query": "Airbnb news December 2026 AI",
+      "summary": "No December 2026 item found; all previously carried items unchanged (H1 2027 AI-agent commitment, ~40% Q3 support-query automation with voice expansion to the US, Fall 2026 update with generative AI search and friend-recommendation map, CTO hire Ahmad Al-Dahle in January 2026, Chesky's no-own-models P&L statement).",
+      "candidate_primary_sources": [
+        "https://news.airbnb.com",
+        "https://techcrunch.com/2026/09/30/airbnb-adds-ai-search-more-social-features/"
+      ],
+      "verification_status": "unopened_all_hosts_blocked",
+      "notes": "No new items this run; not a new lead, listed for completeness of today's sweep."
+    }
+  ]
+}

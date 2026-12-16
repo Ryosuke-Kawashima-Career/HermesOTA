@@ -1,0 +1,39 @@
+{
+  "run_date": "2026-12-16",
+  "retrieval_timestamp_utc": "2026-12-16T17:36:00Z",
+  "attempts": [
+    {
+      "tool": "mcp__Claude_Code_Remote__get_environment",
+      "result": "succeeded_read_only",
+      "finding": "network: {type: limited, allow_mcp_servers: true, allow_package_managers: true, allowed_hosts: []}. is_current: true, is_default: true, editable_by_you: true, other_cloud_environments: []. Unchanged from every checkpoint since 2026-11-21."
+    },
+    {
+      "tool": "mcp__Claude_Code_Remote__update_environment",
+      "result": "not_attempted",
+      "notes": "Not retried this run. The identical call was refused by the tool itself on 2026-12-03, 2026-12-09 through 2026-12-13, each time with the explicit instruction not to retry it on an unattended automated firing and not to look for another way to do what it would have done. Nothing about this run's unattended, scheduler-fired status differs from those prior attempts, so repeating the call was skipped per the tool's own instruction rather than spent again."
+    },
+    {
+      "tool": "WebFetch",
+      "target_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=booking+holdings&type=10-Q",
+      "result": "failed",
+      "failure_type": "dns_resolution_blocked",
+      "error_message": "getaddrinfo ENOTFOUND www.sec.gov",
+      "notes": "Targeted to check SEC EDGAR directly for Booking Holdings' and Trip.com Group's most recent filings. Could not be opened."
+    },
+    {
+      "tool": "WebFetch",
+      "target_url": "https://www.sf.gov/news-city-attorney-lawsuit-cracks-down-on-hotel-booking-scam",
+      "result": "failed",
+      "failure_type": "dns_resolution_blocked",
+      "error_message": "getaddrinfo ENOTFOUND www.sf.gov",
+      "notes": "Targeted to directly read the San Francisco City Attorney's press release on 'People v. BookOnline' and confirm the exact named defendants and allegation language against Booking Holdings. Could not be opened. This is the sixth run to attempt a primary or trade-press source on this matter and fail identically."
+    },
+    {
+      "tool": "WebSearch",
+      "result": "available",
+      "notes": "Used for discovery only per AGENTS.md; snippets and tool-synthesized summaries are not treated as opened primary sources and no claim-level records were added to state/developments.json from them. Seven targeted queries run this run across all five covered entities and the SF lawsuit matter. See data/2026-12-16/leads-unverified.json."
+    }
+  ],
+  "status": "blocked_network_access",
+  "consecutive_blocked_runs": "Twenty-sixth consecutive run (2026-11-21 through 2026-12-16) blocked by the identical network condition (network.type=limited, allowed_hosts=[])."
+}

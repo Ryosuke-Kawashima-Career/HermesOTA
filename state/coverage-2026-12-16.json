@@ -1,0 +1,22 @@
+{
+  "cutoff": "2026-12-16T00:00:00Z",
+  "window_start": "2026-12-15T00:00:00Z",
+  "companies": [
+    "Booking Holdings",
+    "Expedia Group",
+    "Trip.com Group",
+    "MakeMyTrip",
+    "Airbnb"
+  ],
+  "source_manifest": null,
+  "new_developments_added": 0,
+  "status": "blocked_network_access",
+  "limitations": "Twenty-sixth consecutive run blocked by the identical condition first reported 2026-11-21: get_environment shows network.type=limited, allowed_hosts=[], unchanged. This run reconfirmed the block via get_environment and two WebFetch probes against two previously-untested-this-run hosts (www.sec.gov, www.sf.gov), both failing identically with getaddrinfo ENOTFOUND. update_environment was NOT retried this run: the identical call was refused by the tool itself on prior runs (2026-12-03, 2026-12-09 through 2026-12-13) with an explicit instruction not to retry on an unattended automated firing, and nothing about this run's unattended status differs, so repeating it was skipped per that instruction. WebSearch remained available and seven targeted queries were run, recorded in data/2026-12-16/leads-unverified.json. No new claim-level facts reached primary-source verification. Two new unverified leads surfaced this run: (1) a possible China SAMR anti-monopoly penalty against Trip.com Group (~US$782M per one uncorroborated aggregator source, with an internally inconsistent RMB3.5B headline figure on the same page), and (2) a Texas Attorney General action against an unnamed travel-reservation site over deceptive 'true price' practices, entity unconfirmed. The SF 'People v. BookOnline' matter produced a sixth consecutive run of materially differing WebSearch synthesis (markup example and company-response characterization both changed again from 2026-12-15).",
+  "access_log": "sources/2026-12-16/access-log.json",
+  "leads": "data/2026-12-16/leads-unverified.json",
+  "report": "reports/daily/2026-12-16.md",
+  "validated_at": null,
+  "validation_path": null,
+  "prior_checkpoint": "state/coverage-2026-12-15.json",
+  "remediation": "Unchanged from 2026-11-21 through 2026-12-15: a person needs to either (a) start this routine with \"Run now\" and approve the update_environment host-allowlist request when prompted in that live run, or (b) add the hosts manually in the environment's Network access settings (cloud environment menu in the session title bar -> Edit -> Limited -> Allowed domains): www.sec.gov, data.sec.gov, sec.gov, news.airbnb.com, ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, ctripcominternationalltd.gcs-web.com, www.prnewswire.com, www.globenewswire.com, www.businesswire.com, www.agoda.com, group.trip.com, skift.com, www.phocuswire.com, pymnts.com, finance.yahoo.com, s25.q4cdn.com, s201.q4cdn.com, sf.gov, www.sf.gov, media.api.sf.gov, courthousenews.com, sfstandard.com, equalocean.com, www.techlicious.com, www.texasattorneygeneral.gov. This is now a twenty-six-day-old unresolved blocker. A push notification is being sent this run: a new, potentially material unverified lead (the possible Trip.com Group SAMR anti-monopoly penalty) surfaced that cannot be verified without network access, alongside the 26-day blocker. The next run should prioritize, in order: (1) verify or refute the Trip.com Group SAMR penalty lead, (2) open the SF City Attorney 'People v. BookOnline' complaint PDF to confirm every named defendant and the exact allegations against Booking Holdings, (3) resolve whether the Techlicious '$1B hit' headline is new or restates existing figures, (4) confirm which entity the Texas AG action names, (5) open the Trip.com Group Q3 2026 Form 6-K Exhibit 99.1 directly to reconcile GAAP/non-GAAP net income and EPS, (6) open Expedia's acquisition press releases/Skift article, (7) open Booking Holdings' Q3 2026 10-Q, (8) open Airbnb's Q3 10-Q related-party note and shareholder letter, (9) check SEBI/NSE/BSE filings for MakeMyTrip's IPO price-band status."
+}
