@@ -1,0 +1,74 @@
+{
+  "run_date": "2026-12-17",
+  "note": "All items below are WebSearch-tool discovery/synthesis only. No primary source or trade-press article was opened this run (all five targeted WebFetch attempts failed with the session-wide network block; see sources/2026-12-17/access-log.json). None of these are classified as reported_fact, management_claim, or analysis per AGENTS.md, and none have been added to state/developments.json.",
+  "leads": [
+    {
+      "topic": "Trip.com Group / China SAMR anti-monopoly penalty — SIGNIFICANTLY CLARIFIED (still unopened)",
+      "query": "Trip.com Group SAMR anti-monopoly penalty December 2026",
+      "summary": "This run's WebSearch surfaced multiple independent, named outlets converging on a consistent account that was NOT visible from the single aggregator source carried over from 2026-12-16: South China Morning Post, PhocusWire, The Next Web, Skift, law firm Slaughter and May, RTHK, and Thairath all describe a SAMR (State Administration for Market Regulation) decision against Trip.com Group dated 2026-07-25 (i.e. nearly five months before this run, NOT a December 2026 event as the 2026-12-16 single-source lead's dateline implied). Reported figures across these sources are mutually consistent: a total penalty of RMB 5.179-5.2 billion, composed of RMB 1.658 billion in confiscated illegal gains plus a RMB 3.521 billion fine, equal to approximately US$765-770 million and described as 7.5% of Trip.com's 2025 domestic sales of RMB 46.958 billion. SAMR's finding was that Trip.com forced certain hotel partners into exclusive dealing and 'lowest price on the internet' obligations -- an abuse-of-dominance theory one law-firm source calls a first for SAMR. Sources differ on a smaller refund figure: one gives RMB 122 million in booking deposits, another (citing an SEC filing per PhocusWire) gives US$18 million in hotel order security deposits -- this discrepancy is itself unresolved and requires a primary filing or SAMR notice to reconcile. Trip.com's quoted response is that it 'accepts the ruling sincerely and resolutely' and will carry out rectification.",
+      "resolution_of_prior_lead": "This materially updates, and substantially downgrades the urgency of, the 2026-12-16 'NEW LEAD' framing. That lead (from a single equalocean.com aggregator page, unopened) suggested a possibly new, recent, ~US$782M/RMB3.5B penalty with an internally inconsistent figure. Today's broader, multi-outlet WebSearch synthesis instead describes what appears to be the same, already five-month-old (2026-07-25) SAMR decision, with a more internally consistent total (RMB5.2B / ~US$765-770M, where the RMB3.5B figure from 2026-12-16 appears to correspond only to the fine component of the larger RMB5.2B total, not the whole penalty). This is NOT a confirmation of a new December 2026 regulatory action; it is better, convergent secondary-source evidence that the underlying event is the well-covered July 2026 penalty, already nearly five months old and not previously captured in this project's state/developments.json.",
+      "candidate_primary_sources": [
+        "https://www.scmp.com/tech/policy/article/3361818/china-hits-tripcom-us765-million-antitrust-penalty-after-six-month-investigation",
+        "https://skift.com/2026/07/27/chinas-770-million-crackdown-on-trip-com-is-really-about-platform-power/",
+        "https://www.phocuswire.com/news/online/tripcom-group-fine-china-2026-monopoly-antitrust",
+        "https://www.slaughterandmay.com/insights/new-insights/a-costly-trip-lessons-from-china-s-rmb-5-2-billion-trip-com-decision/",
+        "https://news.rthk.hk/rthk/en/component/k2/1863578-20260725.htm"
+      ],
+      "verification_status": "unopened_all_hosts_blocked_but_cross_corroborated_by_multiple_named_outlets",
+      "limitations": "Still not independently verified by opening a single primary source (SAMR notice, Trip.com SEC/HKEX filing, or any one named article) -- WebFetch failed on www.scmp.com this run (fourth distinct host confirmed blocked). Per AGENTS.md, 'search snippets are discovery aids, not evidence that the source was read'; this remains unclassified (not reported_fact, management_claim, or analysis) despite now being corroborated across many independent outlets rather than a single aggregator. This is now the highest-priority item for the next run with network access: opening any one of the five candidate sources above, or Trip.com's own SEC Form 6-K/HKEX filing disclosing the penalty, would likely allow this to become the project's first recorded financial/regulatory development for Trip.com Group outside the October 2026 pilot set."
+    },
+    {
+      "topic": "Texas Attorney General lawsuit — travel reservation site, deceptive \"true price\" practices (unresolved, carried over)",
+      "query": "(carried over from 2026-12-16; not re-searched independently this run beyond the repeated WebFetch attempt)",
+      "summary": "No new information this run. The WebFetch attempt to open the Texas AG press release failed identically to 2026-12-16 (DNS-blocked). Entity named as defendant remains unconfirmed.",
+      "candidate_primary_sources": [
+        "https://www.texasattorneygeneral.gov/news/releases/office-attorney-general-sues-travel-reservation-site-deceptive-trade-practices-regarding-true-price"
+      ],
+      "verification_status": "unopened_all_hosts_blocked_entity_unconfirmed"
+    },
+    {
+      "topic": "Booking Holdings — news sweep",
+      "query": "Booking Holdings news December 17 2026",
+      "summary": "No new December 2026 item found. Search surfaced only older/undated items already on record or ambiguous: a 'Booking Partner Division' launch item with a truncated date ('18, 2026', month unclear), the April 2026 Kurt Sievers board appointment, and Q2 2026 earnings remarks. No new financial or AI disclosure identified this run.",
+      "candidate_primary_sources": [
+        "https://www.bookingholdings.com/media-room/",
+        "https://finviz.com/news/424558/booking-holdings-unveils-booking-partner-division-to-accelerate-b2b-travel-innovation"
+      ],
+      "verification_status": "unopened_all_hosts_blocked",
+      "notes": "No change to the SF 'People v. BookOnline' lawsuit situation was surfaced this run; that query was not repeated today given five+ prior runs of unstable WebSearch synthesis already on record and no new primary-source access. It remains an open item (see prior reports) pending network access."
+    },
+    {
+      "topic": "Expedia Group — news sweep",
+      "query": "Expedia Group news December 2026",
+      "summary": "No new December 2026 item beyond what was already on record, with one figure update to verify: this run's WebSearch states the quarterly dividend is $0.48/share payable 2026-12-10, where prior runs (through 2026-12-16) had $0.42/share for Booking Holdings' dividend (a different company) -- these are not in conflict, but Expedia Group's own $0.48/share dividend figure and 2026-12-10 payment date have not previously appeared in this project's records and should be confirmed against Expedia's own IR release once reachable. Q3 2026 results (Nov 4) reconfirmed: Gross Bookings +11% YoY, revenue +12% YoY, GAAP net income +7%, Adjusted EBITDA +17%; FY2026 gross-bookings guidance raised to $131.4-131.9B from $129.5-130.8B. The $676M aggregate 2026 acquisition spend (Tiqets/CarTrawler/Layla) reconfirmed unchanged.",
+      "candidate_primary_sources": [
+        "https://www.morningstar.com/news/business-wire/20261104270404/expedia-group-reports-third-quarter-2026-results",
+        "https://ir.expediagroup.com/news-and-events/news/news-details"
+      ],
+      "verification_status": "unopened_all_hosts_blocked",
+      "notes": "New figure (dividend $0.48/share, payable 2026-12-10) flagged for next-run primary-source confirmation; not added to data/ as a financial record because it has not been opened at a primary source, per AGENTS.md financial-fidelity requirements."
+    },
+    {
+      "topic": "MakeMyTrip (India) Ltd. SEBI IPO",
+      "query": "MakeMyTrip IPO price band SEBI December 2026",
+      "summary": "No change from prior runs: SEBI final observations issued 2026-11-06; price band still undisclosed in all sources found; offer-for-sale structure by MakeMyTrip (parent) and ibibo Group Holdings; listing proposed on BSE and NSE.",
+      "candidate_primary_sources": [
+        "https://www.sebi.gov.in",
+        "https://www.chittorgarh.com/ipo/makemytrip-ipo/3203/"
+      ],
+      "verification_status": "unopened_all_hosts_blocked",
+      "notes": "No new items this run; listed for completeness of today's sweep."
+    },
+    {
+      "topic": "Airbnb AI",
+      "query": "Airbnb AI news December 2026",
+      "summary": "No December 2026 item found; all previously carried items reconfirmed unchanged (H1 2027 own-AI-agent commitment, ~40% Q3 support-query automation, voice expansion to the US, Fall 2026 update, Chesky's no-own-models P&L statement, a new 'Airbnb claims AI search drives higher conversion than Google' management-claim headline from marketingweek.com not previously on record but unopened this run).",
+      "candidate_primary_sources": [
+        "https://www.marketingweek.com/airbnb-ai-search/",
+        "https://news.airbnb.com"
+      ],
+      "verification_status": "unopened_all_hosts_blocked",
+      "notes": "The marketingweek.com headline (Airbnb AI-search conversion claim) is flagged for next-run follow-up as a potential new management_claim record once a source can be opened; not previously seen in this project's leads files."
+    }
+  ]
+}

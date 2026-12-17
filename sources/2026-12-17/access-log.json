@@ -1,0 +1,54 @@
+{
+  "run_date": "2026-12-17",
+  "retrieval_timestamp_utc": "2026-12-17T17:36:04Z",
+  "attempts": [
+    {
+      "tool": "mcp__Claude_Code_Remote__get_environment",
+      "result": "succeeded_read_only",
+      "finding": "network: {type: limited, allow_mcp_servers: true, allow_package_managers: true, allowed_hosts: []}. is_current: true, is_default: true, editable_by_you: true, other_cloud_environments: []. Unchanged from every checkpoint since 2026-11-21."
+    },
+    {
+      "tool": "mcp__Claude_Code_Remote__update_environment",
+      "result": "not_attempted",
+      "notes": "Not retried this run, consistent with every run since 2026-12-03/2026-12-09 through 2026-12-13, when the identical call was refused by the tool itself with an explicit instruction not to retry on an unattended automated firing and not to look for another way to achieve the same effect. Nothing about this run's unattended, scheduler-fired status differs, so the call was skipped per that instruction rather than spent again. Calling it would show an approval prompt with no live approver present to answer it."
+    },
+    {
+      "tool": "WebFetch",
+      "target_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=booking+holdings&type=10-Q",
+      "result": "failed",
+      "failure_type": "dns_resolution_blocked",
+      "error_message": "getaddrinfo ENOTFOUND www.sec.gov"
+    },
+    {
+      "tool": "WebFetch",
+      "target_url": "https://equalocean.com/news/2026120322443",
+      "result": "failed",
+      "failure_type": "dns_resolution_blocked",
+      "error_message": "getaddrinfo ENOTFOUND equalocean.com",
+      "notes": "Targeted to re-check the SAMR/Trip.com Group penalty lead carried over from 2026-12-16."
+    },
+    {
+      "tool": "WebFetch",
+      "target_url": "https://www.texasattorneygeneral.gov/news/releases/office-attorney-general-sues-travel-reservation-site-deceptive-trade-practices-regarding-true-price",
+      "result": "failed",
+      "failure_type": "dns_resolution_blocked",
+      "error_message": "getaddrinfo ENOTFOUND www.texasattorneygeneral.gov",
+      "notes": "Targeted to confirm the defendant(s) named in the Texas AG action carried over from 2026-12-16."
+    },
+    {
+      "tool": "WebFetch",
+      "target_url": "https://www.scmp.com/tech/policy/article/3361818/china-hits-tripcom-us765-million-antitrust-penalty-after-six-month-investigation",
+      "result": "failed",
+      "failure_type": "dns_resolution_blocked",
+      "error_message": "getaddrinfo ENOTFOUND www.scmp.com",
+      "notes": "Targeted to directly verify SAMR penalty figures against a named trade outlet surfaced by this run's WebSearch. A fourth distinct host (after sec.gov, equalocean.com, texasattorneygeneral.gov) failing identically confirms this is a session-wide block, not host-specific, consistent with allowed_hosts=[]."
+    },
+    {
+      "tool": "WebSearch",
+      "result": "available",
+      "notes": "Used for discovery only per AGENTS.md; snippets and tool-synthesized summaries are not treated as opened primary sources and no claim-level records were added to state/developments.json from them. Six targeted queries run across all five covered entities plus the SAMR/Trip.com lead and the Texas AG lead. See data/2026-12-17/leads-unverified.json."
+    }
+  ],
+  "status": "blocked_network_access",
+  "consecutive_blocked_runs": "Twenty-seventh consecutive run (2026-11-21 through 2026-12-17) blocked by the identical network condition (network.type=limited, allowed_hosts=[])."
+}
