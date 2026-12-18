@@ -1,0 +1,28 @@
+{
+  "run_date": "2026-12-18",
+  "note": "All items below are WebSearch-tool discovery/synthesis only. No primary source or trade-press article was opened this run (all three targeted WebFetch attempts failed with the session-wide network block; see sources/2026-12-18/access-log.json). None of these are classified as reported_fact, management_claim, or analysis per AGENTS.md, and none have been added to state/developments.json. This run found no items beyond what 2026-12-17's leads file already recorded; it is a reconfirmation sweep, not a new-discovery one.",
+  "leads": [
+    {
+      "topic": "Trip.com Group / China SAMR anti-monopoly penalty -- unchanged from 2026-12-17, still unopened",
+      "query": "Trip.com Group SAMR antitrust fine RMB 5.2 billion July 2026",
+      "summary": "Reconfirms 2026-12-17's clarified account with no new figures or sources: SAMR decision dated 2026-07-25, total penalty RMB ~5.179-5.2 billion (RMB 1.658B confiscated gains + RMB 3.521-3.522B fine + RMB 122.78M hotel-deposit refund), approximately US$765-770 million, equal to 7.5% of Trip.com's 2025 domestic sales (RMB 46.958B). Conduct: SAMR found Trip.com used traffic allocation, platform rules, and backend price-adjustment tools to force hotels into exclusive dealing and 'lowest price on the internet' terms without consent. Company response quoted as 'sincerely accepts and will resolutely comply.' This run's search surfaced the same outlets as 2026-12-17 (SCMP, Skift, Thairath, Slaughter and May, Travolution) plus two new outlet names not previously logged -- TheNextWeb and ABC News (wire-service AP/Reuters syndication) -- which corroborate the same figures but do not resolve the still-open RMB122M-vs-US$18M refund discrepancy.",
+      "candidate_primary_sources": [
+        "https://www.scmp.com/tech/policy/article/3361818/china-hits-tripcom-us765-million-antitrust-penalty-after-six-month-investigation",
+        "https://skift.com/2026/07/27/chinas-770-million-crackdown-on-trip-com-is-really-about-platform-power/",
+        "https://www.slaughterandmay.com/insights/new-insights/a-costly-trip-lessons-from-china-s-rmb-5-2-billion-trip-com-decision/",
+        "https://thenextweb.com/news/china-fines-trip-com-765-million-antitrust-hotel-monopoly",
+        "https://www.travolution.com/news/travel-sectors/intermediaries/china-fines-trip.com-group-5.2bn-yuan-for-hotel-booking-monopoly/"
+      ],
+      "verification_status": "unopened_all_hosts_blocked_but_cross_corroborated_by_multiple_named_outlets",
+      "limitations": "Still not independently verified by opening a single primary source -- WebFetch failed on www.scmp.com and abcnews.com this run (fifth distinct host confirmed blocked). Unchanged top priority for the next run with network access per 2026-12-17's assessment; no new information this run beyond two additional corroborating outlet names."
+    },
+    {
+      "topic": "General five-entity news sweep -- no new items",
+      "query": "Booking Holdings Expedia Group Trip.com MakeMyTrip Airbnb news December 18 2026",
+      "summary": "Search returned no items dated December 2026; the most recent results were from early November 2026 and are already on file in prior leads files (data/2026-11-*/leads-unverified.json, data/2026-12-*/leads-unverified.json): MakeMyTrip's Quick Ride majority-stake entry into ride pooling (2026-11-06), Airbnb CEO Brian Chesky narrowing the AI-agent rollout timeline to H1 2027 (2026-11-05, already in state/developments.json as a management claim), and Trip.com/Agoda/Klook/Grab as early adopters of an unnamed 'personal AI agent' per a PhocusWire listing (2026-11-02). No company-specific item for Booking Holdings or Expedia Group dated after Q3 2026 earnings coverage surfaced. No action taken; listed for completeness only.",
+      "candidate_primary_sources": [],
+      "verification_status": "no_new_items_all_hosts_blocked",
+      "notes": "This confirms no new developments entered public discourse (as visible to WebSearch) since 2026-12-17's sweep, independent of the network block."
+    }
+  ]
+}

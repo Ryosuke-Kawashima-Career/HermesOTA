@@ -1,0 +1,22 @@
+{
+  "cutoff": "2026-12-18T00:00:00Z",
+  "window_start": "2026-12-17T00:00:00Z",
+  "companies": [
+    "Booking Holdings",
+    "Expedia Group",
+    "Trip.com Group",
+    "MakeMyTrip",
+    "Airbnb"
+  ],
+  "source_manifest": null,
+  "new_developments_added": 0,
+  "status": "blocked_network_access",
+  "limitations": "Twenty-eighth consecutive run blocked by the identical condition first reported 2026-11-21: get_environment shows network.type=limited, allowed_hosts=[], unchanged. This run reconfirmed the block via get_environment and three WebFetch probes against three distinct hosts (www.scmp.com, www.sec.gov, abcnews.com -- the last a plain general-news domain never tried before, confirming the block is session-wide and not limited to government/IR/trade-press categories), all failing identically with getaddrinfo ENOTFOUND. update_environment was NOT retried this run, consistent with prior runs' decision not to retry it on an unattended automated firing with no live approver present. WebSearch remained available; two targeted queries were run, recorded in data/2026-12-18/leads-unverified.json. No new claim-level facts reached primary-source verification, and no new leads emerged beyond what 2026-12-17 already recorded: this run's sweep reconfirmed the still-unopened Trip.com Group SAMR penalty lead (SAMR decision dated 2026-07-25, RMB ~5.2B / ~US$765-770M, cross-corroborated by two additional outlets this run -- TheNextWeb and ABC News/wire syndication -- beyond 2026-12-17's seven) and found no new company-specific items in a general sweep across all five entities (the only 'new' items found, MakeMyTrip's Quick Ride stake, Airbnb's H1 2027 AI-agent timeline, and a Trip.com/Agoda/Klook/Grab AI-agent adoption note, are all dated early November 2026 and already on file in this project's prior leads files, not new developments).",
+  "access_log": "sources/2026-12-18/access-log.json",
+  "leads": "data/2026-12-18/leads-unverified.json",
+  "report": "reports/daily/2026-12-18.md",
+  "validated_at": null,
+  "validation_path": null,
+  "prior_checkpoint": "state/coverage-2026-12-17.json",
+  "remediation": "Unchanged from 2026-11-21 through 2026-12-17: a person needs to either (a) start this routine with \"Run now\" and approve the update_environment host-allowlist request when prompted in that live run, or (b) add the hosts manually in the environment's Network access settings (cloud environment menu in the session title bar -> Edit -> Limited -> Allowed domains): www.sec.gov, data.sec.gov, sec.gov, news.airbnb.com, ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, ctripcominternationalltd.gcs-web.com, www.prnewswire.com, www.globenewswire.com, www.businesswire.com, www.agoda.com, group.trip.com, skift.com, www.phocuswire.com, pymnts.com, finance.yahoo.com, s25.q4cdn.com, s201.q4cdn.com, s202.q4cdn.com, sf.gov, www.sf.gov, media.api.sf.gov, courthousenews.com, sfstandard.com, equalocean.com, www.techlicious.com, www.texasattorneygeneral.gov, www.scmp.com, www.slaughterandmay.com, news.rthk.hk, thenextweb.com, abcnews.com, www.travolution.com. This is now a twenty-eight-day-old unresolved blocker with zero post-pilot claim-level records added in that span. No push notification is being sent this run: nothing materially new emerged beyond the blocker's continued duration and incremental (non-decision-relevant) corroboration of the already-escalated SAMR lead, consistent with the 2026-12-11/2026-12-12 precedent of not re-escalating on duration alone when no new actionable item surfaces. The next run should prioritize, in order: (1) open any one of the SAMR candidate sources (or Trip.com's own filing) and add the project's first post-pilot development record, (2) confirm Expedia Group's $0.48/share dividend against its own IR release, (3) open the marketingweek.com Airbnb AI-search article, (4) open the SF City Attorney 'People v. BookOnline' complaint PDF, (5) confirm which entity the Texas AG action names, (6) open the Trip.com Group Q3 2026 Form 6-K Exhibit 99.1, (7) open Booking Holdings' Q3 2026 10-Q, (8) open Airbnb's Q3 10-Q related-party note and shareholder letter, (9) check SEBI/NSE/BSE filings for MakeMyTrip's IPO price-band status."
+}
