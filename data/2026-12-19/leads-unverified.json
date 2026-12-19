@@ -1,0 +1,28 @@
+{
+  "run_date": "2026-12-19",
+  "note": "All items below are WebSearch-tool discovery/synthesis only. No primary source or trade-press article was opened this run (the one targeted WebFetch attempt failed with the session-wide network block; see sources/2026-12-19/access-log.json). None of these are classified as reported_fact, management_claim, or analysis per AGENTS.md, and none have been added to state/developments.json. This run found no items beyond what 2026-12-18's leads file already recorded; it is a reconfirmation sweep, not a new-discovery one.",
+  "leads": [
+    {
+      "topic": "Trip.com Group / China SAMR anti-monopoly penalty -- unchanged from 2026-12-18, still unopened",
+      "query": "Trip.com Group SAMR fine RMB 5.2 billion monopoly penalty",
+      "summary": "Reconfirms prior runs' account with no new figures: SAMR decision dated 2026-07-25, total penalty RMB ~5.179-5.2 billion (RMB 1.658B confiscated illegal gains + RMB 3.521-3.522B fine), approximately US$765-770 million, equal to 7.5% of Trip.com's 2025 domestic sales (RMB 46.958B). Separate order to refund RMB 122 million in hotel reserve-fund deposits. Conduct: SAMR found Trip.com Group violated Articles 22(4) and 22(5) of China's Anti-Monopoly Law via traffic allocation, platform rules, and technical tools pushing hotels into exclusive dealing and 'lowest price across the internet' terms. Company response quoted as 'sincerely accepts and will resolutely comply.' Outlets surfaced this run: SCMP, Skift, Thairath, Travolution, ABC News, Fortune, RTHK, PhocusWire -- same set as prior runs, no new outlets or figures.",
+      "candidate_primary_sources": [
+        "https://www.scmp.com/tech/policy/article/3361818/china-hits-tripcom-us765-million-antitrust-penalty-after-six-month-investigation",
+        "https://skift.com/2026/07/27/chinas-770-million-crackdown-on-trip-com-is-really-about-platform-power/",
+        "https://www.travolution.com/news/travel-sectors/intermediaries/china-fines-trip.com-group-5.2bn-yuan-for-hotel-booking-monopoly/",
+        "https://www.phocuswire.com/news/online/tripcom-group-fine-china-2026-monopoly-antitrust",
+        "https://fortune.com/2026/07/27/trip-com-struck-with-765-million-penalty-from-china-over-monopoly-allegations/"
+      ],
+      "verification_status": "unopened_all_hosts_blocked_but_cross_corroborated_by_multiple_named_outlets",
+      "limitations": "Still not independently verified by opening a single primary source -- WebFetch to www.sec.gov failed this run (session-wide block). Unchanged top priority for the next run with network access; no new information this run."
+    },
+    {
+      "topic": "General five-entity news and earnings/filing sweep -- no new items",
+      "query": "Booking Holdings Expedia Trip.com MakeMyTrip Airbnb news / earnings December 2026",
+      "summary": "Search returned no items dated December 2026 for any of the five entities. The latest material found is a November 5, 2026 third-party SEC-filing analysis of Booking Holdings' and Expedia's Q3 2026 results (already superseded in prior leads/state records) and MakeMyTrip's fiscal Q3 report from January 2026 (stale). Q4/full-year earnings for these calendar-year reporters are not expected until February 2027, so no new release is due in this window. No company-specific item dated after Q3 2026 earnings coverage surfaced for any of the five entities. No action taken; listed for completeness only.",
+      "candidate_primary_sources": [],
+      "verification_status": "no_new_items_all_hosts_blocked",
+      "notes": "Confirms no new developments entered public discourse (as visible to WebSearch) since 2026-12-18's sweep, independent of the network block."
+    }
+  ]
+}
