@@ -1,0 +1,22 @@
+{
+  "cutoff": "2026-12-20T00:00:00Z",
+  "window_start": "2026-12-19T00:00:00Z",
+  "companies": [
+    "Booking Holdings",
+    "Expedia Group",
+    "Trip.com Group",
+    "MakeMyTrip",
+    "Airbnb"
+  ],
+  "source_manifest": null,
+  "new_developments_added": 0,
+  "status": "blocked_network_access",
+  "limitations": "Thirtieth consecutive run blocked by the identical condition first reported 2026-11-21: get_environment shows network.type=limited, allowed_hosts=[], unchanged. This run reconfirmed the block via get_environment and one WebFetch probe against www.sec.gov, failing with getaddrinfo ENOTFOUND, consistent with every prior probe. update_environment was NOT retried this run, consistent with prior runs' decision not to retry it on an unattended automated firing with no live approver present. WebSearch remained available; five queries were run (one general sweep plus one per entity), recorded in data/2026-12-20/leads-unverified.json. No new claim-level facts reached primary-source verification. Three items not present in 2026-12-18/19 leads surfaced this run: an OpenTable/me&u acquisition lead (no URL surfaced), a conflicting RMB3.5B vs. the long-tracked RMB5.2B Trip.com SAMR penalty figure, and an internally inconsistent Trip.com Q3 2026 revenue/EPS synthesis -- all unopened and unverified.",
+  "access_log": "sources/2026-12-20/access-log.json",
+  "leads": "data/2026-12-20/leads-unverified.json",
+  "report": "reports/daily/2026-12-20.md",
+  "validated_at": null,
+  "validation_path": null,
+  "prior_checkpoint": "state/coverage-2026-12-19.json",
+  "remediation": "Unchanged from 2026-11-21 through 2026-12-19: a person needs to either (a) start this routine with \"Run now\" and approve the update_environment host-allowlist request when prompted in that live run, or (b) add the hosts manually in the environment's Network access settings (cloud environment menu in the session title bar -> Edit -> Limited -> Allowed domains): www.sec.gov, data.sec.gov, sec.gov, news.airbnb.com, ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, ctripcominternationalltd.gcs-web.com, www.prnewswire.com, www.globenewswire.com, www.businesswire.com, www.agoda.com, group.trip.com, skift.com, www.phocuswire.com, pymnts.com, finance.yahoo.com, s25.q4cdn.com, s201.q4cdn.com, s202.q4cdn.com, sf.gov, www.sf.gov, media.api.sf.gov, courthousenews.com, sfstandard.com, equalocean.com, www.techlicious.com, www.texasattorneygeneral.gov, www.scmp.com, www.slaughterandmay.com, news.rthk.hk, thenextweb.com, abcnews.com, www.travolution.com, fortune.com. This is now a thirty-day-old unresolved blocker with zero post-pilot claim-level records added in that span. No push notification is sent this run: the blocker's duration and remediation were already escalated on 2026-12-19 (29-day, duration-based re-escalation), and no new decision-relevant finding emerged today beyond additional unverified WebSearch leads already captured in data/2026-12-20/leads-unverified.json. The next run should prioritize, in order: (1) open any one of the SAMR candidate sources (or Trip.com's own filing) and add the project's first post-pilot development record, (2) reconcile the new RMB3.5B figure against the long-tracked RMB5.2B SAMR total, (3) confirm Expedia Group's $0.48/share dividend against its own IR release, (4) open the marketingweek.com Airbnb AI-search article, (5) open the SF City Attorney 'People v. BookOnline' complaint PDF, (6) confirm which entity the Texas AG action names, (7) open the Trip.com Group Q3 2026 Form 6-K Exhibit 99.1 and reconcile the internally inconsistent revenue/EPS figures surfaced this run, (8) open Booking Holdings' Q3 2026 10-Q, (9) open Airbnb's Q3 10-Q related-party note and shareholder letter, (10) check SEBI/NSE/BSE filings for MakeMyTrip's IPO price-band status, (11) find a citable primary source or named outlet for the OpenTable/me&u acquisition lead."
+}

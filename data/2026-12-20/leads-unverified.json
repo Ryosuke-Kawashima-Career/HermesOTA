@@ -1,0 +1,65 @@
+{
+  "run_date": "2026-12-20",
+  "note": "All items below are WebSearch-tool discovery/synthesis only. No primary source or trade-press article was opened this run (the one targeted WebFetch attempt failed with the session-wide network block; see sources/2026-12-20/access-log.json). None of these are classified as reported_fact, management_claim, or analysis per AGENTS.md, and none have been added to state/developments.json.",
+  "leads": [
+    {
+      "topic": "Booking Holdings / OpenTable -- acquisition of me&u (Australia), not previously recorded in leads files",
+      "query": "Booking Holdings news December 2026",
+      "summary": "WebSearch synthesis states that on 2026-11-25, OpenTable (a Booking Holdings unit) agreed to acquire me&u, described as an Australian restaurant-technology provider, with the transaction expected to close in H1 2027. This is a new lead not present in 2026-12-18 or 2026-12-19 leads files. No deal value, source outlet, or primary announcement URL was surfaced by the tool synthesis.",
+      "candidate_primary_sources": [],
+      "verification_status": "unopened_no_url_surfaced",
+      "limitations": "Tool summary gave no citable URL for this specific item; the query's link list (q4cdn filings, ir.bookingholdings.com, pulse2.com, finimize.com) did not include an identifiable me&u/OpenTable-specific article. Needs a follow-up targeted search once network access is restored to find the originating press release or trade-press article before this can become a development record."
+    },
+    {
+      "topic": "Trip.com Group -- conflicting anti-monopoly penalty figure (RMB3.5 billion vs. long-tracked RMB5.2 billion)",
+      "query": "Trip.com Group news December 2026",
+      "summary": "One surfaced item (unnamed outlet via tool synthesis, apparently dated around 2026-12-13) describes an 'RMB3.5 billion fine in China's anti-monopoly investigation' with 'rectification measures announced.' This figure and framing differ from the RMB ~5.179-5.2 billion total penalty (RMB1.658B disgorgement + RMB3.521-3.522B fine) tied to the SAMR decision dated 2026-07-25 that this project has tracked unopened since 2026-11-21 across SCMP, Skift, Fortune, Travolution, PhocusWire, ABC News, RTHK and Thairath. The RMB3.5B figure is close to only the fine component (RMB3.521-3.522B) of the previously tracked total, raising the possibility this is the same underlying SAMR matter reported with a rounded fine-only figure rather than a new, separate penalty -- but this cannot be confirmed without opening a primary source.",
+      "candidate_primary_sources": [],
+      "verification_status": "unopened_conflicts_with_prior_tracked_figure",
+      "limitations": "The tool synthesis did not surface a specific outlet name or URL for the RMB3.5B figure, so it cannot yet be distinguished from, or reconciled with, the long-tracked RMB5.2B SAMR matter. Flagged as a discrepancy for the next run with network access: open a primary source for the 2026-07-25 SAMR decision and check whether any later announcement (e.g., a 2026-12-13 rectification update) restates or revises the fine component alone."
+    },
+    {
+      "topic": "Trip.com Group -- Q3 2026 earnings call and overseas-platform revenue share (unopened)",
+      "query": "Trip.com Group news December 2026",
+      "summary": "Tool synthesis states Trip.com Group's Q3 2026 earnings call was held 2026-12-01 (US Eastern Time) and that management described the overseas platform as a 'high-teens share of group revenue,' potentially exceeding 20% in 2027. A separate figure -- unaudited Q3 2026 revenue of RMB19.3 billion, up 5% year on year -- was also surfaced, alongside an inconsistent EPS/revenue framing ('$1.32 per share on $2.87 billion revenue') that does not reconcile with the RMB figure and looks like a currency/entity mismatch in the tool's own synthesis.",
+      "candidate_primary_sources": [
+        "https://ctripcominternationalltd.gcs-web.com/news-releases/news-release-details/tripcom-group-limited-reports-unaudited-fourth-quarter-and-5"
+      ],
+      "verification_status": "unopened_internally_inconsistent_synthesis",
+      "limitations": "The RMB19.3B-revenue and the $1.32-EPS/$2.87B-revenue figures appear to conflict within the same tool summary and must not be cited until a primary filing (Form 6-K Exhibit 99.1) is opened and reconciled. This is an escalation of the existing next-run priority to open Trip.com's Q3 2026 6-K."
+    },
+    {
+      "topic": "Trip.com Group -- 2027 outbound travel forecast (minor, product/marketing)",
+      "query": "Trip.com Group news December 2026",
+      "summary": "Tool synthesis references a 2026-12-15 Trip.com Group release naming Tokyo, Seoul, and Bangkok as the top global outbound destinations by flight bookings for Q1 2027.",
+      "candidate_primary_sources": [],
+      "verification_status": "unopened_low_materiality",
+      "limitations": "No URL surfaced; low materiality (marketing/trend forecast, not financial or product-launch). Not prioritized for follow-up ahead of the SAMR and Q3 6-K items above."
+    },
+    {
+      "topic": "Expedia Group -- Form 4 insider sale (Dzielak), immaterial to strategy coverage",
+      "query": "Expedia Group announcement December 2026",
+      "summary": "Tool synthesis states Expedia Group Chief Legal Officer Robert J. Dzielak filed a Form 4 on 2026-12-04 disclosing a sale of 3,506 shares at $255/share on the same date.",
+      "candidate_primary_sources": [],
+      "verification_status": "unopened_routine_insider_filing",
+      "limitations": "Routine insider-trading disclosure, not a strategy/financial/AI development in scope per AGENTS.md mission. Recorded for completeness only; not a candidate for a development record."
+    },
+    {
+      "topic": "MakeMyTrip -- share-price move, no identified catalyst",
+      "query": "MakeMyTrip news December 2026",
+      "summary": "Tool synthesis states MakeMyTrip (NASDAQ: MMYT) rose 5.30% to USD 58.01 on 2026-12-11, with the surfaced report naming no specific catalyst.",
+      "candidate_primary_sources": [],
+      "verification_status": "unopened_no_catalyst_identified",
+      "limitations": "A share-price move without an identified corporate event is not itself a development per AGENTS.md (reported fact requires an attributable result or disclosed event). Not actionable without a primary cause; not prioritized for follow-up."
+    },
+    {
+      "topic": "Airbnb -- no items dated December 2026 found",
+      "query": "Airbnb announcement December 2026",
+      "summary": "No December 2026 Airbnb item surfaced. Most recent material remains the AI-agent timeline from Skift (2026-09-23, CEO Brian Chesky) and the May 2026 summer release -- both already on file from the pilot run and prior leads.",
+      "candidate_primary_sources": [],
+      "verification_status": "no_new_items",
+      "limitations": "Newsroom (news.airbnb.com) remains unreachable (session-wide block); search-index lag cannot be ruled out as the reason for the absence of a December 2026 item."
+    }
+  ],
+  "comparison_to_prior_run": "2026-12-19's leads file was a pure reconfirmation of 2026-12-18 with no new items. This run (2026-12-20) surfaces three items not present in 2026-12-18/19 leads files: the OpenTable/me&u acquisition lead, the conflicting RMB3.5B vs. RMB5.2B Trip.com penalty figure, and an internally inconsistent Trip.com Q3 2026 revenue/EPS synthesis. None could be opened or verified this run; all require the same network-access remediation as the pre-existing SAMR lead."
+}
