@@ -1,0 +1,22 @@
+{
+  "cutoff": "2026-12-21T00:00:00Z",
+  "window_start": "2026-12-20T00:00:00Z",
+  "companies": [
+    "Booking Holdings",
+    "Expedia Group",
+    "Trip.com Group",
+    "MakeMyTrip",
+    "Airbnb"
+  ],
+  "source_manifest": null,
+  "new_developments_added": 0,
+  "status": "blocked_network_access",
+  "limitations": "Thirty-second consecutive run blocked by the identical condition first reported 2026-11-21: get_environment shows network.type=limited, allowed_hosts=[], unchanged. This run reconfirmed the block via get_environment and two WebFetch probes (www.sec.gov, www.caixinglobal.com), both failing with getaddrinfo ENOTFOUND, consistent with every prior probe. update_environment was NOT retried this run, consistent with prior runs' decision not to retry it on an unattended automated firing with no live approver present. WebSearch remained available; five queries were run (one per entity), recorded in data/2026-12-21/leads-unverified.json. No new claim-level facts reached primary-source verification. Two notable findings this run: (1) the 2026-12-20 RMB3.5B-vs-RMB5.2B Trip.com SAMR discrepancy is substantially reconciled by WebSearch synthesis (RMB3.5B is apparently the fine-only component of the already-tracked RMB5.2B total: RMB3.52B fine + RMB1.66B disgorgement), corroborated across seven named outlets but still unopened; (2) a new lead -- an unnamed 'AI lab' IP Sale and Transaction Agreement disclosed in Airbnb's Form 10-Q (per WebSearch synthesis), not present in any prior leads file, unopened and unverified.",
+  "access_log": "sources/2026-12-21/access-log.json",
+  "leads": "data/2026-12-21/leads-unverified.json",
+  "report": "reports/daily/2026-12-21.md",
+  "validated_at": null,
+  "validation_path": null,
+  "prior_checkpoint": "state/coverage-2026-12-20.json",
+  "remediation": "Unchanged from 2026-11-21 through 2026-12-20: a person needs to either (a) start this routine with \"Run now\" and approve the update_environment host-allowlist request when prompted in that live run, or (b) add the hosts manually in the environment's Network access settings (cloud environment menu in the session title bar -> Edit -> Limited -> Allowed domains): www.sec.gov, data.sec.gov, sec.gov, news.airbnb.com, ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, ctripcominternationalltd.gcs-web.com, www.prnewswire.com, www.globenewswire.com, www.businesswire.com, www.agoda.com, group.trip.com, skift.com, www.phocuswire.com, pymnts.com, finance.yahoo.com, s25.q4cdn.com, s201.q4cdn.com, s202.q4cdn.com, www.caixinglobal.com, sf.gov, www.sf.gov, media.api.sf.gov, courthousenews.com, sfstandard.com, equalocean.com, www.techlicious.com, www.texasattorneygeneral.gov, www.scmp.com, www.slaughterandmay.com, news.rthk.hk, thenextweb.com, abcnews.com, www.travolution.com, fortune.com, www.rttnews.com. This is now a thirty-two-day-old unresolved blocker with zero post-pilot claim-level records added in that span. No push notification is sent this run: last escalated 2026-12-19 (29-day, duration-based), and today's findings (SAMR reconciliation, new Airbnb AI-lab lead) are unopened WebSearch synthesis without a concrete deadline, not meeting this routine's bar for a repeat notification within two days of the last one. The next run should prioritize, in order: (1) open a SAMR candidate source (now well-corroborated across 7 outlets) and add the project's first post-pilot development record, (2) open Airbnb's Q3 2026 10-Q and identify the AI-lab IP-transaction counterparty, (3) confirm Expedia's and Booking Holdings' dividend dates against their own IR releases, (4) open the marketingweek.com Airbnb AI-search article, (5) open the SF City Attorney 'People v. BookOnline' complaint PDF, (6) confirm which entity the Texas AG action names, (7) open Booking Holdings' Q3 2026 10-Q and Prepared Remarks, (8) open Airbnb's 10-Q related-party note and shareholder letter for the AI-bot usage figures, (9) check SEBI/NSE/BSE filings for MakeMyTrip's IPO status and resolve the quarter-end dating conflict, (10) find a citable source for the OpenTable/me&u acquisition lead."
+}

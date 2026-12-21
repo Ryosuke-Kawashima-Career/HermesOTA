@@ -1,0 +1,44 @@
+{
+  "retrieval_date": "2026-12-21T17:36:20Z",
+  "environment_check": {
+    "tool": "get_environment",
+    "result": {
+      "environment_id": "env_0144bVPgkceBiXkkQE9ZG6Pv",
+      "name": "Default",
+      "network_type": "limited",
+      "allowed_hosts": [],
+      "is_current": true,
+      "is_default": true
+    },
+    "note": "Unchanged since 2026-11-21. Thirty-second consecutive confirmed-blocked run."
+  },
+  "webfetch_probes": [
+    {
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BKNG&type=10-Q",
+      "retrieval_date": "2026-12-21T17:36:20Z",
+      "result": "failure",
+      "failure_type": "DNS resolution blocked by session network policy (getaddrinfo ENOTFOUND)",
+      "tool_message": "getaddrinfo ENOTFOUND www.sec.gov. Host outside session's allowed network domains."
+    },
+    {
+      "url": "https://www.caixinglobal.com/2026-07-27/china-fines-tripcom-765-million-following-antitrust-probe-102468473.html",
+      "retrieval_date": "2026-12-21T17:36:20Z",
+      "result": "failure",
+      "failure_type": "DNS resolution blocked by session network policy (getaddrinfo ENOTFOUND)",
+      "tool_message": "getaddrinfo ENOTFOUND www.caixinglobal.com. Host outside session's allowed network domains.",
+      "note": "This was the strongest candidate primary/named-outlet source for reconciling the Trip.com SAMR fine breakdown; could not be opened."
+    }
+  ],
+  "update_environment_attempted_this_run": false,
+  "update_environment_rationale": "Not retried this run. Prior runs (first documented 2026-12-03, reconfirmed 2026-12-09) report the tool itself refusing the call outright because no person is present to approve it on an unattended scheduled run, with an explicit instruction not to retry or seek another route. This instruction comes from the tool's own stated protocol (approval is required in every permission mode, every time, for every call), not from this session's memory, so it is treated as binding across sessions and was not re-attempted.",
+  "websearch_queries_this_run": [
+    "Booking Holdings news December 2026",
+    "Expedia Group news December 2026",
+    "Trip.com Group news December 2026 SAMR fine",
+    "Airbnb news December 2026 AI",
+    "MakeMyTrip news December 2026"
+  ],
+  "websearch_status": "available; used for discovery only, not as citable evidence per AGENTS.md (\"Search snippets are discovery aids, not evidence that the source was read\")",
+  "scope_of_limitation": "Session-wide; applies to all non-allowlisted hosts, confirmed again today against two previously-untested-this-run hosts (www.sec.gov, www.caixinglobal.com), consistent with all prior probes across more than 30 distinct hosts since 2026-11-21.",
+  "no_fabrication_statement": "No figures, quotations, dates, or access were fabricated. No bypass of access controls was attempted."
+}

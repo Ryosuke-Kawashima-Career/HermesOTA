@@ -1,0 +1,89 @@
+{
+  "run_date": "2026-12-21",
+  "retrieval_timestamp": "2026-12-21T17:36:20Z",
+  "classification_note": "All items below are WebSearch-tool synthesis/paraphrase, not opened primary or trade-press sources. None are classified as reported_fact, management_claim, or analysis per AGENTS.md. None have been added to state/developments.json.",
+  "leads": [
+    {
+      "lead_id": "2026-12-21-booking-opentable-meandu",
+      "company": "Booking Holdings",
+      "brand": "OpenTable",
+      "topic": "M&A",
+      "summary": "WebSearch synthesis states OpenTable (a Booking Holdings unit) signed a deal to acquire me&u, described as an 'AI-native' Australian restaurant-technology/solutions provider, with the transaction expected to close in H1 2027.",
+      "status": "recurring_from_2026-12-20_now_more_specific",
+      "change_from_prior": "2026-12-20's lead had no attributed outlet or URL. Today's WebSearch synthesis adds the 'AI-native' characterization but still surfaced no specific URL or named outlet in the result's link list.",
+      "candidate_sources": "None directly returned in today's link list; prior-run candidate sources (OpenTable newsroom, Booking Holdings IR, Australian trade press) remain unopened.",
+      "opened": false,
+      "verified": false
+    },
+    {
+      "lead_id": "2026-12-21-tripcom-samr-reconciliation",
+      "company": "Trip.com Group",
+      "brand": null,
+      "topic": "Regulatory / antitrust",
+      "summary": "Today's WebSearch sweep returned a materially more consistent and better-corroborated account of the China SAMR antitrust penalty than 2026-12-20's conflicting figure: total penalty ~RMB5.2 billion (~US$765-770M), composed of a RMB3.52 billion fine plus RMB1.66 billion in confiscated/disgorged gains, per named outlets Caixin Global (2026-07-27) and PYMNTS, with additional corroboration from SCMP, Skift, RTTNews, The Next Web, Slaughter and May, and Travolution. The fine is reported as 7.5% of Trip.com's 2025 mainland China revenue, with an additional RMB122 million ordered refunded to hotel operators (per Skift). Company response: Trip.com said it accepts the decision and will carry out rectification measures (per RTTNews, attributed to the company).",
+      "status": "reconciles_2026-12-20_discrepancy",
+      "change_from_prior": "This resolves the 2026-12-20 RMB3.5B-vs-RMB5.2B discrepancy as apparently the same underlying 2026-07-25 SAMR decision, with RMB3.5B being only the fine component of the RMB5.2B total (fine + disgorgement) this project has tracked since 2026-11-21. This reconciliation is still WebSearch-tool synthesis, not an opened primary or trade-press source, and must not be treated as verified.",
+      "candidate_sources": [
+        "https://www.caixinglobal.com/2026-07-27/china-fines-tripcom-765-million-following-antitrust-probe-102468473.html",
+        "https://www.pymnts.com/?p=4003692",
+        "https://www.scmp.com/tech/policy/article/3361818/china-hits-tripcom-us765-million-antitrust-penalty-after-six-month-investigation",
+        "https://skift.com/2026/07/27/chinas-770-million-crackdown-on-trip-com-is-really-about-platform-power/",
+        "https://www.travolution.com/news/travel-sectors/intermediaries/china-fines-trip.com-group-5.2bn-yuan-for-hotel-booking-monopoly/",
+        "https://www.slaughterandmay.com/insights/new-insights/a-costly-trip-lessons-from-china-s-rmb-5-2-billion-trip-com-decision/",
+        "https://www.rttnews.com/3670569/trip-com-fined-by-samr-for-online-hotel-booking-abuses.aspx?type=bn"
+      ],
+      "opened": false,
+      "verified": false,
+      "attempted_open": "https://www.caixinglobal.com/2026-07-27/china-fines-tripcom-765-million-following-antitrust-probe-102468473.html",
+      "attempted_open_result": "failed, getaddrinfo ENOTFOUND (see sources/2026-12-21/access-log.json)"
+    },
+    {
+      "lead_id": "2026-12-21-airbnb-ip-sale-ai-lab",
+      "company": "Airbnb",
+      "brand": null,
+      "topic": "AI / strategic transaction",
+      "summary": "NEW LEAD. WebSearch synthesis states Airbnb's Form 10-Q (reporting November 2026) discloses that Airbnb entered into an 'IP Sale and Transaction Agreement' with what is described only as 'a recently formed and privately held artificial intelligence lab.' The counterparty is not named in the WebSearch synthesis. No further deal terms (consideration, IP scope, timing) were surfaced.",
+      "status": "new_this_run",
+      "change_from_prior": "Not present in any prior run's leads file (checked data/*/leads-unverified.json via grep for 'IP Sale' and 'artificial intelligence lab' — no prior matches).",
+      "materiality_note": "If accurate, this would be a new, specific, independently-verifiable-once-unblocked AI-related strategic transaction for Airbnb, distinct from the already-tracked 'own AI agent planned for H1 2027' and 'AI search/Fall 2026 update' items. It should be checkable directly against Airbnb's Q3 2026 Form 10-Q (Commitments/Related-Party or Subsequent Events footnotes) once SEC EDGAR access is restored.",
+      "candidate_sources": "Airbnb Q3 2026 Form 10-Q (SEC EDGAR, CIK for Airbnb, Inc.) — exact filing URL not yet identified; no direct link surfaced in today's WebSearch result list.",
+      "opened": false,
+      "verified": false
+    },
+    {
+      "lead_id": "2026-12-21-airbnb-ai-bot-usage-recurring",
+      "company": "Airbnb",
+      "brand": null,
+      "topic": "AI / customer service",
+      "summary": "Recurring management-claim-shaped figures from Airbnb's Q3 2026 shareholder letter, per WebSearch synthesis: AI support bot (US-launched) now handles ~40% of all customer queries, works in 50+ languages, and is moving to voice support in the US; separately, Airbnb says 80% of its engineers use AI tools, with an internal goal of 100%.",
+      "status": "recurring_context_not_previously_isolated_as_a_distinct_lead",
+      "candidate_sources": "Airbnb Q3 2026 shareholder letter (news.airbnb.com or SEC Form 10-Q exhibit) — not yet opened.",
+      "opened": false,
+      "verified": false,
+      "note": "Would be classified management_claim (company-asserted usage figures) if an Airbnb-published source is opened; independent verification of the 40%/80% figures has not been found."
+    },
+    {
+      "lead_id": "2026-12-21-booking-dividend-date-conflict",
+      "company": "Booking Holdings",
+      "brand": null,
+      "topic": "Capital return",
+      "summary": "Today's WebSearch synthesis again surfaces Booking Holdings' $0.42/share quarterly dividend, record date December 11, 2026, payable December 31, 2026 (per kalkine.com.au paraphrase) -- but flags that 'one source, a generated news brief,' gives a conflicting record/payment date (record Dec 9, paid Jan 7, 2027). This is the same conflict pattern noted in the 2026-12-20 report for Expedia's dividend, now also appearing for Booking Holdings.",
+      "status": "new_conflict_detail_this_run",
+      "candidate_sources": "https://ir.bookingholdings.com/ (not yet opened); https://s25.q4cdn.com/383369491/files/content_files/Q3_26-Prepared-Remarks-for-Website.pdf",
+      "opened": false,
+      "verified": false
+    },
+    {
+      "lead_id": "2026-12-21-makemytrip-quarter-end-conflict-recurring",
+      "company": "MakeMyTrip",
+      "brand": null,
+      "topic": "Financial reporting",
+      "summary": "Recurrence of the previously flagged (2026-12-20) conflicting fiscal-quarter-end dating across secondary outlets (Entrackr describing a quarter ending Dec 31, 2026 vs. other sources treating that quarter as already reported). No resolution found this run.",
+      "status": "unresolved_recurring",
+      "opened": false,
+      "verified": false
+    }
+  ],
+  "no_items_opened_or_verified_this_run": true,
+  "total_leads": 6
+}
