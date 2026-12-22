@@ -1,0 +1,73 @@
+{
+  "run_date": "2026-12-22",
+  "retrieval_timestamp_utc": "2026-12-22T17:35:31Z",
+  "environment_check": {
+    "tool": "get_environment",
+    "result": {
+      "network_type": "limited",
+      "allowed_hosts": [],
+      "allow_mcp_servers": true,
+      "allow_package_managers": true,
+      "is_default": true,
+      "editable_by_you": true
+    },
+    "note": "Identical to every check since 2026-11-21. This is the thirty-third consecutive day with allowed_hosts=[]."
+  },
+  "update_environment_attempted": false,
+  "update_environment_note": "Not retried this run. Directly confirmed by the 2026-12-03 run that the tool refuses the call outright on an unattended scheduled run with no live approver, and explicitly instructed not to retry or seek another route. Treated as binding across session boundaries.",
+  "webfetch_attempts": [
+    {
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BKNG&type=10-Q",
+      "purpose": "Reconfirm block; candidate source for Booking Holdings 10-Q",
+      "result": "FAILED",
+      "error": "getaddrinfo ENOTFOUND www.sec.gov"
+    },
+    {
+      "url": "https://www.caixinglobal.com/2026-07-27/china-fines-tripcom-765-million-following-antitrust-probe-102468473.html",
+      "purpose": "Candidate primary/trade-press source for Trip.com SAMR penalty",
+      "result": "FAILED",
+      "error": "getaddrinfo ENOTFOUND www.caixinglobal.com"
+    },
+    {
+      "url": "https://www.travolution.com/news/travel-sectors/intermediaries/china-fines-trip.com-group-5.2bn-yuan-for-hotel-booking-monopoly/",
+      "purpose": "Candidate source for Trip.com SAMR penalty (new host, not previously tried)",
+      "result": "FAILED",
+      "error": "getaddrinfo ENOTFOUND www.travolution.com"
+    },
+    {
+      "url": "https://skift.com/2026/07/27/chinas-770-million-crackdown-on-trip-com-is-really-about-platform-power/",
+      "purpose": "Candidate source for Trip.com SAMR penalty (new host, not previously tried)",
+      "result": "FAILED",
+      "error": "getaddrinfo ENOTFOUND skift.com"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/0001559720/000155972026000032/abnb-20260930.htm",
+      "purpose": "Primary source: Airbnb Q3 2026 Form 10-Q, related-party transactions note (AI lab IP sale)",
+      "result": "FAILED",
+      "error": "getaddrinfo ENOTFOUND www.sec.gov"
+    },
+    {
+      "url": "https://dealroom.co/news/133866-airbnb-gets-option-to-invest-in-cheskys-self-funded-ai-lab-after-7-1m-ip/",
+      "purpose": "Candidate source for Airbnb AI-lab IP transaction (new host, not previously tried)",
+      "result": "FAILED",
+      "error": "getaddrinfo ENOTFOUND dealroom.co"
+    },
+    {
+      "url": "https://fourweekmba.com/ai-cheskys-new-ai-lab-paid-airbnb-7-1m-for-ip-filing-shows/",
+      "purpose": "Candidate source for Airbnb AI-lab IP transaction (new host, not previously tried)",
+      "result": "FAILED",
+      "error": "getaddrinfo ENOTFOUND fourweekmba.com"
+    }
+  ],
+  "websearch_queries": [
+    "Trip.com Group SAMR antitrust fine RMB5.2 billion July 2026",
+    "Airbnb 10-Q \"IP Sale and Transaction Agreement\" artificial intelligence lab",
+    "Booking Holdings news December 2026",
+    "Expedia Group news December 2026",
+    "MakeMyTrip news December 2026",
+    "Airbnb news December 2026 AI"
+  ],
+  "websearch_status": "available; used for discovery only per AGENTS.md (\"Search snippets are discovery aids, not evidence that the source was read\"). Output recorded in data/2026-12-22/leads-unverified.json, not treated as claims.",
+  "scope_of_limitation": "Session-wide. Applies to all non-allowlisted hosts tested this run, including four hosts never previously probed (www.travolution.com, skift.com, dealroom.co, fourweekmba.com), confirming the block is not limited to the subset of hosts tried in prior runs.",
+  "remediation_unchanged": "A person must either run this routine live with \"Run now\" and approve the update_environment host-allowlist request when prompted in that live run, or add the needed hosts manually in the environment's Network access settings (cloud environment menu in the session title bar -> Edit -> Limited -> Allowed domains)."
+}

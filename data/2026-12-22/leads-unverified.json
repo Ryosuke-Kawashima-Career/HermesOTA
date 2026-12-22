@@ -1,0 +1,72 @@
+{
+  "run_date": "2026-12-22",
+  "status": "all items below are WebSearch-synthesis paraphrase, not opened primary or trade-press sources; none are classified as reported_fact, management_claim, or analysis per AGENTS.md",
+  "leads": [
+    {
+      "lead_id": "abnb-ai-lab-ip-sale-2026-11",
+      "company": "Airbnb",
+      "topic": "AI / related-party transaction / governance",
+      "summary": "WebSearch synthesis (multiple outlets: dealroom.co, skift.com, fourweekmba.com, aiweekly.co, unite.ai, finimize.com) describes Airbnb's Q3 2026 Form 10-Q disclosing that in November 2026 Airbnb entered an 'IP Sale and Transaction Agreement' with a recently formed, privately held AI lab. The lab paid Airbnb $7.1 million cash for certain IP and reimbursed certain expenses. CEO Brian Chesky is described as the lab's founder with a controlling equity interest who performs services for it while remaining Airbnb's CEO/co-founder/board chairman; CTO Ahmad Al-Dahle is also described as holding equity in and performing services for the lab. A special committee of independent directors is said to have approved the transaction under Airbnb's related-party transaction policy. Airbnb reportedly received the right to invest in future AI Lab equity rounds and a license to use certain AI Lab IP internally. One outlet (not independently corroborated) names a California filing allegedly listing the entity under a temporary name 'Kaboodle Labs'; this specific detail is flagged as unconfirmed by the synthesis itself.",
+      "significance": "If accurate, this is a related-party transaction between Airbnb and an AI venture personally controlled by its own CEO and CTO -- a governance/conflict-of-interest matter distinct from Airbnb's product-facing AI announcements (AI agent for H1 2027, fall 2026 AI search). This is materially more specific than the 2026-12-21 lead (which had no dollar figure, no named individuals, no governance detail).",
+      "candidate_primary_source": "https://www.sec.gov/Archives/edgar/data/0001559720/000155972026000032/abnb-20260930.htm (Airbnb Q3 2026 Form 10-Q, related-party transactions note) -- attempted this run, blocked (getaddrinfo ENOTFOUND www.sec.gov)",
+      "candidate_secondary_sources": [
+        "https://skift.com/2026/11/07/airbnb-sells-ip-to-ai-lab-owned-by-its-ceo-and-cto/",
+        "https://dealroom.co/news/133866-airbnb-gets-option-to-invest-in-cheskys-self-funded-ai-lab-after-7-1m-ip/",
+        "https://fourweekmba.com/ai-cheskys-new-ai-lab-paid-airbnb-7-1m-for-ip-filing-shows/",
+        "https://aiweekly.co/alerts/airbnb-discloses-71m-ip-sale-to-cheskys-private-ai-lab",
+        "https://www.unite.ai/airbnb-discloses-ai-lab-deal-with-investment-and-licensing-rights/",
+        "https://finimize.com/content/airbnb-strikes-71-million-ai-deal-with-chesky-linked-lab"
+      ],
+      "opened_this_run": false,
+      "first_seen": "2026-12-21",
+      "updated": "2026-12-22",
+      "change_from_prior_run": "Prior run (2026-12-21) had only an unnamed lab and no dollar figure. This run's synthesis adds: $7.1M amount, named individuals (Chesky, Al-Dahle), special-committee governance detail, and the investment-option/license-back terms. All still unverified."
+    },
+    {
+      "lead_id": "tripcom-samr-2026-07-penalty",
+      "company": "Trip.com Group",
+      "topic": "regulatory / antitrust",
+      "summary": "WebSearch synthesis, now corroborated across at least 10 named outlets (SCMP, Skift, Travolution, Slaughter and May, The Next Web, Honolulu Star-Advertiser, ABC News, Thairath, plus prior runs' Caixin Global, PYMNTS, RTTNews), consistently describes a SAMR decision dated 2026-07-25 against Trip.com Group: total package of RMB 5.2 billion (~US$765-770M, sources vary on conversion), composed of a RMB 3.52 billion fine plus RMB 1.66 billion disgorgement of illegal gains, plus a separate order to refund RMB 122 million in withheld hotel-operator deposits. The fine is said to equal 7.5% of Trip.com's 2025 domestic (China) revenue of RMB 46.958 billion -- the highest fine-to-turnover ratio in a Chinese platform-economy abuse case to date, though smaller in absolute terms than Alibaba's 2021 RMB 18.2B penalty. Conduct dates to 2020 (exclusive hotel-platform dealing, 'lowest price across the internet' clauses); investigation opened January 2026.",
+      "significance": "This remains the project's strongest unopened lead for a first post-pilot development record. Essentially unchanged in substance from 2026-12-21's reconciliation; today's run adds more named corroborating outlets and the RMB 46.958B 2025 domestic-revenue denominator (useful for an eventual percentage-of-revenue calculation once a primary source is opened).",
+      "candidate_primary_source": "Trip.com Group's own SEC/HKEX filing disclosing the SAMR decision, not yet located by WebSearch",
+      "candidate_secondary_sources": [
+        "https://www.scmp.com/tech/policy/article/3361818/china-hits-tripcom-us765-million-antitrust-penalty-after-six-month-investigation",
+        "https://skift.com/2026/07/27/chinas-770-million-crackdown-on-trip-com-is-really-about-platform-power/",
+        "https://www.travolution.com/news/travel-sectors/intermediaries/china-fines-trip.com-group-5.2bn-yuan-for-hotel-booking-monopoly/",
+        "https://www.slaughterandmay.com/media/ixoki4mq/en-client-briefing-lessons-from-chinas-tripcom-decision.pdf",
+        "https://thenextweb.com/news/china-fines-trip-com-765-million-antitrust-hotel-monopoly",
+        "https://abcnews.com/International/wireStory/china-hits-travel-platform-trip-765m-penalties-monopoly-135075822"
+      ],
+      "opened_this_run": false,
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-22",
+      "change_from_prior_run": "Added RMB 46.958B 2025 domestic-revenue denominator and additional corroborating outlet names (SCMP direct article, ABC News, Thairath, Honolulu Star-Advertiser). The RMB3.5B-vs-RMB5.2B apparent discrepancy first flagged 2026-12-20 is confirmed by this run's synthesis to be fine-only (RMB3.52B) vs. total package (RMB5.2B) -- i.e., not two different penalties, consistent with 2026-12-21's reconciliation."
+    },
+    {
+      "lead_id": "bkng-dividend-conflict",
+      "company": "Booking Holdings",
+      "topic": "financial / dividend",
+      "summary": "Recurring: most sources (kalkine.com.au and others) give record date December 11, 2026, payment date December 31, 2026 for the $0.42/share quarterly dividend. One prior-run outlet gave a conflicting Dec 9 record / Jan 7 2027 pay schedule but was itself flagged by this run's WebSearch synthesis as an 'AI-generated news item with an unclear basis' -- i.e., the synthesis itself now favors the Dec 11/Dec 31 dates as more reliable.",
+      "opened_this_run": false,
+      "first_seen": "2026-12-21",
+      "updated": "2026-12-22",
+      "change_from_prior_run": "WebSearch synthesis now explicitly discounts the conflicting source rather than presenting both as equally weighted."
+    },
+    {
+      "lead_id": "mmyt-q3-fy26-results",
+      "company": "MakeMyTrip",
+      "topic": "financial",
+      "summary": "WebSearch surfaces a secondary report (entrackr.com) of MakeMyTrip Q3 FY26 revenue of $295M with profit down 74% year-over-year, and a separate altexsoft.com report of a $51M profit driven by hotel bookings despite an air-travel slump. These two figures are not reconciled by the synthesis (one implies a large profit decline, the other cites a positive $51M profit without a comparison base) and may describe different periods or bases. Not opened.",
+      "opened_this_run": false,
+      "first_seen": "2026-12-22",
+      "updated": "2026-12-22",
+      "limitations": "Potential internal inconsistency between the two cited figures; fiscal period/basis unclear from snippets alone. Needs primary-source (SEC 6-K or SEBI filing) resolution."
+    }
+  ],
+  "no_new_items_this_run": [
+    "Expedia Group: no new items beyond previously-tracked Q3 2026 guidance raise, $0.48 dividend, and $676M acquisitions lead (Tiqets, CarTrawler, Layla).",
+    "MakeMyTrip: no December-specific company announcement found beyond the recurring stock move and seasonal 'Travel Ka Muhurat' sale, both previously tracked.",
+    "Booking Holdings: no new items beyond previously-tracked OpenTable/me&u acquisition, FTC $900M revenue reduction, and Q3 results.",
+    "Airbnb AI agent/search items (H1 2027 agent, fall 2026 AI search, ~40% support-automation rate): reconfirmed, unchanged from prior runs."
+  ]
+}

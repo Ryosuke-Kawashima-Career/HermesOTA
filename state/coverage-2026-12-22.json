@@ -1,0 +1,22 @@
+{
+  "cutoff": "2026-12-22T00:00:00Z",
+  "window_start": "2026-12-21T00:00:00Z",
+  "companies": [
+    "Booking Holdings",
+    "Expedia Group",
+    "Trip.com Group",
+    "MakeMyTrip",
+    "Airbnb"
+  ],
+  "source_manifest": null,
+  "new_developments_added": 0,
+  "status": "blocked_network_access",
+  "limitations": "Thirty-third consecutive run blocked by the identical condition first reported 2026-11-21: get_environment shows network.type=limited, allowed_hosts=[], unchanged. This run reconfirmed the block via get_environment and seven WebFetch probes, five against hosts never previously tested (www.travolution.com, skift.com, dealroom.co, fourweekmba.com, and the Airbnb 10-Q path on www.sec.gov) -- all seven failed identically with getaddrinfo ENOTFOUND. update_environment was NOT retried this run, consistent with the 2026-12-03 run's direct confirmation that the tool refuses the call outright on an unattended run and should not be retried. WebSearch remained available; six queries were run, recorded in data/2026-12-22/leads-unverified.json. No new claim-level facts reached primary-source verification. The most significant finding this run: the Airbnb 'AI lab' IP-transaction lead (first surfaced 2026-12-21, then generic) is now substantially more specific per WebSearch synthesis across six named outlets -- $7.1M cash paid to Airbnb by a private AI lab for IP, with CEO Brian Chesky and CTO Ahmad Al-Dahle described as equity holders and service-providers to that lab, special-committee approval, and an investment-option/license-back to Airbnb. Entirely unverified; both the primary source (Airbnb's 10-Q on SEC EDGAR) and two secondary outlets (dealroom.co, fourweekmba.com) were attempted and blocked this run.",
+  "access_log": "sources/2026-12-22/access-log.json",
+  "leads": "data/2026-12-22/leads-unverified.json",
+  "report": "reports/daily/2026-12-22.md",
+  "validated_at": null,
+  "validation_path": null,
+  "prior_checkpoint": "state/coverage-2026-12-21.json",
+  "remediation": "Unchanged from 2026-11-21: a person needs to either (a) start this routine with \"Run now\" and approve the update_environment host-allowlist request when prompted in that live run, or (b) add the hosts manually in the environment's Network access settings (cloud environment menu in the session title bar -> Edit -> Limited -> Allowed domains): www.sec.gov, data.sec.gov, sec.gov, news.airbnb.com, ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, ctripcominternationalltd.gcs-web.com, www.prnewswire.com, www.globenewswire.com, www.businesswire.com, skift.com, www.phocuswire.com, pymnts.com, finance.yahoo.com, s25.q4cdn.com, s201.q4cdn.com, s202.q4cdn.com, www.caixinglobal.com, www.scmp.com, www.travolution.com, www.slaughterandmay.com, thenextweb.com, abcnews.com, dealroom.co, fourweekmba.com, aiweekly.co, www.unite.ai, finimize.com, equalocean.com, courthousenews.com, sfstandard.com, sf.gov, www.sf.gov, media.api.sf.gov, www.texasattorneygeneral.gov, news.rthk.hk, fortune.com, www.rttnews.com, www.techlicious.com. This is now a thirty-three-day-old unresolved blocker with zero post-pilot claim-level records added in that span. A push notification is sent this run: the duration (33 days, last escalated 2026-12-19) combined with today's materially more specific Airbnb AI-lab/related-party finding (named individuals, dollar amount, governance detail) meets this routine's bar for a repeat notification. The next run should prioritize, in order: (1) open Airbnb's Q3 2026 10-Q related-party note and confirm/refute the AI-lab transaction details, (2) open a SAMR candidate source and add the project's first post-pilot development record, (3) open the two conflicting MakeMyTrip secondary sources against a primary filing, (4) confirm Expedia's and Booking Holdings' dividend dates against their own IR releases, (5) open the marketingweek.com Airbnb AI-search article, (6) open the SF City Attorney 'People v. BookOnline' complaint PDF, (7) confirm which entity the Texas AG action names, (8) open Booking Holdings' Q3 2026 10-Q and Prepared Remarks, (9) check SEBI/NSE/BSE filings for MakeMyTrip's IPO status, (10) confirm Expedia's $676M acquisitions figure against its own 10-Q footnote."
+}
