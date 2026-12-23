@@ -1,0 +1,22 @@
+{
+  "cutoff": "2026-12-23T00:00:00Z",
+  "window_start": "2026-12-22T00:00:00Z",
+  "companies": [
+    "Booking Holdings",
+    "Expedia Group",
+    "Trip.com Group",
+    "MakeMyTrip",
+    "Airbnb"
+  ],
+  "source_manifest": null,
+  "new_developments_added": 0,
+  "status": "blocked_network_access",
+  "limitations": "Thirty-fourth consecutive run blocked by the identical condition first reported 2026-11-21: get_environment shows network.type=limited, allowed_hosts=[], unchanged. This run reconfirmed the block via get_environment and one WebFetch probe (www.sec.gov), which failed identically with getaddrinfo ENOTFOUND. update_environment was NOT attempted this run, per the 2026-12-03 run's direct tool refusal with an explicit instruction not to retry and not to seek another route. WebSearch remained available; five queries were run, recorded in data/2026-12-23/leads-unverified.json. No new claim-level facts reached primary-source verification. Most useful result: WebSearch synthesis appears to reconcile the 2026-12-22 MakeMyTrip 'unreconciled figures' lead as reported-PAT ($7.3M, -73.1% YoY) versus adjusted-net-profit ($51.4M, +14.4% YoY) for the same quarter (Q3 FY26, ended 2025-12-31), rather than two inconsistent accounts -- still unverified against MakeMyTrip's own filing. A new, routine lead surfaced: Expedia Group quarterly dividend of $0.48/share payable 2026-12-10.",
+  "access_log": "sources/2026-12-23/access-log.json",
+  "leads": "data/2026-12-23/leads-unverified.json",
+  "report": "reports/daily/2026-12-23.md",
+  "validated_at": null,
+  "validation_path": null,
+  "prior_checkpoint": "state/coverage-2026-12-22.json",
+  "remediation": "Unchanged from 2026-11-21: a person needs to either (a) start this routine with \"Run now\" and approve the update_environment host-allowlist request when prompted in that live run, or (b) add the hosts manually in the environment's Network access settings (cloud environment menu in the session title bar -> Edit -> Limited -> Allowed domains): www.sec.gov, data.sec.gov, sec.gov, news.airbnb.com, ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, ctripcominternationalltd.gcs-web.com, www.prnewswire.com, www.globenewswire.com, www.businesswire.com, www.phocuswire.com, pymnts.com, finance.yahoo.com, s25.q4cdn.com, s201.q4cdn.com, s202.q4cdn.com, www.caixinglobal.com, www.scmp.com, www.travolution.com, www.slaughterandmay.com, thenextweb.com, abcnews.com, dealroom.co, fourweekmba.com, aiweekly.co, www.unite.ai, finimize.com, equalocean.com, courthousenews.com, sfstandard.com, sf.gov, www.sf.gov, media.api.sf.gov, www.texasattorneygeneral.gov, news.rthk.hk, fortune.com, www.rttnews.com, www.techlicious.com, skift.com, entrackr.com, inc42.com, altexsoft.com, www.macroaxis.com. This is now a thirty-four-day-old unresolved blocker with zero post-pilot claim-level records added in that span. No push notification is sent this run: the prior run (2026-12-22) already escalated on both duration and a then-new decision-relevant finding; today's results are incremental (a search-tool reconciliation and one routine dividend lead) and do not independently meet the notification bar. The next run should prioritize, in order: (1) open Airbnb's Q3 2026 10-Q related-party note, (2) open a SAMR candidate source and add the project's first post-pilot development record, (3) open MakeMyTrip's own 6-K/IR release to confirm the reported-vs-adjusted profit reconciliation and revenue-growth basis, (4) confirm Expedia's new $0.48/share dividend figure against its own IR release, (5) confirm Booking Holdings' dividend dates against its own IR release, (6) open the SF City Attorney 'People v. BookOnline' complaint PDF, (7) confirm which entity the Texas AG action names, (8) open Booking Holdings' Q3 2026 10-Q and Prepared Remarks, (9) check SEBI/NSE/BSE filings for MakeMyTrip's IPO status, (10) confirm Expedia's $676M acquisitions figure against its own 10-Q footnote."
+}

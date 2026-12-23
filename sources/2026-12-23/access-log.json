@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-23",
+  "retrieval_timestamp_utc": "2026-12-23T17:36:06Z",
+  "environment_check": {
+    "tool": "get_environment",
+    "result": {
+      "network": {
+        "type": "limited",
+        "allow_mcp_servers": true,
+        "allow_package_managers": true,
+        "allowed_hosts": []
+      },
+      "is_default": true,
+      "editable_by_you": true,
+      "environment_id": "env_0144bVPgkceBiXkkQE9ZG6Pv",
+      "name": "Default"
+    },
+    "note": "Identical to every run since 2026-11-21. This is the thirty-fourth consecutive scheduled run with allowed_hosts empty."
+  },
+  "update_environment_attempt": {
+    "tool": "update_environment",
+    "result": "NOT_ATTEMPTED",
+    "detail": "Not retried this run. The 2026-12-03 run obtained a direct, explicit refusal from the tool itself ('The update_environment call needs a person's approval, and nobody is present on this routine run, so it was refused and nothing was changed. Don't retry it, and don't look for another way to do what it would have done.'), and get_environment's own tool description states a session a routine started cannot be moved to another environment and that switch_session/switch_environment should be treated as unavailable. This run treats that refusal as durable guidance rather than re-testing it, consistent with every run since 2026-12-03."
+  },
+  "probes": [
+    {
+      "method": "WebFetch",
+      "target": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BKNG&type=10-Q",
+      "timestamp_utc": "2026-12-23T17:36:06Z",
+      "result": "FAILED",
+      "detail": "getaddrinfo ENOTFOUND www.sec.gov. Tool's own message: 'In this cloud session a host fails to resolve like this when it is outside the session's allowed network domains... If another host has failed the same way, stop trying more sites.' Per this and 33 consecutive identical results since 2026-11-21, no further WebFetch probes were attempted this run."
+    },
+    {
+      "method": "WebSearch",
+      "result": "AVAILABLE",
+      "detail": "WebSearch remained usable. Five targeted queries run this cycle: (1) 'Airbnb AI lab IP Sale Transaction Agreement Chesky 10-Q' (follow-up verification attempt on the 2026-12-21/22 lead), (2) 'Trip.com Group SAMR fine RMB 5.2 billion antitrust' (follow-up on long-tracked lead), (3) 'Booking Holdings news December 23 2026', (4) 'Expedia Group news December 2026', (5) 'MakeMyTrip Q3 FY26 results revenue profit' (follow-up reconciliation attempt on the 2026-12-22 unreconciled-figures lead). All results are WebSearch-tool synthesis/paraphrase of secondary sources, not opened primary documents, per AGENTS.md 'Open the source before citing its contents.' Recorded as leads in data/2026-12-23/leads-unverified.json, not as claims."
+    }
+  ],
+  "conclusion": "Blocker first identified 2026-11-21 is unchanged on 2026-12-23 (thirty-fourth consecutive scheduled run, 33 days with zero post-pilot claim-level records added). This run's most useful WebSearch result is a synthesis that appears to reconcile the 2026-12-22 MakeMyTrip 'unreconciled figures' lead: the $295M/-74%-profit figure (entrackr.com, inc42.com: reported PAT $7.3M, down 73.1% YoY) and the $51M-profit figure (altexsoft.com) both describe the same quarter (Q3 FY26, ended 2025-12-31) but different profit bases -- reported PAT ($7.3M) versus adjusted net profit ($51.4M, +14.4% YoY). This is WebSearch-tool synthesis, not independent primary-source verification, and is not elevated to reported_fact or analysis.",
+  "remediation_unchanged": "A person needs to either (a) start this routine with \"Run now\" and approve the update_environment host-allowlist request when prompted in that live run, or (b) add the hosts manually in the environment's Network access settings (cloud environment menu in the session title bar -> Edit -> Limited -> Allowed domains): www.sec.gov, data.sec.gov, sec.gov, news.airbnb.com, ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, ctripcominternationalltd.gcs-web.com, www.prnewswire.com, www.globenewswire.com, www.businesswire.com, skift.com, www.phocuswire.com, pymnts.com, finance.yahoo.com, s25.q4cdn.com, s201.q4cdn.com, s202.q4cdn.com, www.scmp.com, www.travolution.com, www.slaughterandmay.com, thenextweb.com, abcnews.com, dealroom.co, fourweekmba.com, aiweekly.co, www.unite.ai, finimize.com, entrackr.com, inc42.com, altexsoft.com."
+}
