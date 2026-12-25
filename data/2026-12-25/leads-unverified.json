@@ -1,0 +1,110 @@
+{
+  "run_date": "2026-12-25",
+  "status": "all items below are WebSearch-synthesis paraphrase or search-result snippets, not opened primary or trade-press sources (network block confirmed host-wide this run); none are classified as reported_fact, management_claim, or analysis per AGENTS.md",
+  "leads": [
+    {
+      "lead_id": "tripcom-samr-2026-07-penalty",
+      "company": "Trip.com Group",
+      "topic": "regulatory / antitrust",
+      "summary": "No material change from 2026-12-22/24's reconciled form. New this run: a WebSearch synthesis names the specific legal basis cited in the SAMR decision -- Article 22(4) and (5) of China's Anti-Monopoly Law (exclusive-dealing/dominant-position provisions) -- and locates (but did not open) what appears to be Trip.com's own investor-relations-hosted copy of the 6-K at ctripcominternationalltd.gcs-web.com. Figures unchanged: RMB 3,521M fine + RMB 1,658M disgorgement (~RMB 5.18-5.2B) + separate RMB 122M (US$18.0M) hotel-deposit refund order; SAMR decision dated 2026-07-25; investigation announced 2026-01-14.",
+      "significance": "Still the project's strongest unopened lead for a first post-pilot development record. The ctripcominternationalltd.gcs-web.com URL is a new, more-primary candidate (company's own IR-hosted document host) versus only aggregator/trade-press coverage, but it remains unopened -- this host was not in this run's WebFetch probe list and gcs-web.com is not yet an allowed host.",
+      "candidate_primary_source": "https://ctripcominternationalltd.gcs-web.com/static-files/81fab236-94eb-4f94-b6f0-3af904804945 (appears to be Trip.com's own hosted copy of the Form 6-K / exhibit disclosing the SAMR decision; not opened, not independently confirmed as the correct/complete document)",
+      "candidate_secondary_sources": [
+        "https://www.phocuswire.com/news/online/tripcom-group-fine-china-2026-monopoly-antitrust",
+        "https://www.scmp.com/tech/policy/article/3361818/china-hits-tripcom-us765-million-antitrust-penalty-after-six-month-investigation",
+        "https://thenextweb.com/news/china-fines-trip-com-765-million-antitrust-hotel-monopoly",
+        "https://www.travolution.com/news/travel-sectors/intermediaries/china-fines-trip.com-group-5.2bn-yuan-for-hotel-booking-monopoly/"
+      ],
+      "opened_this_run": false,
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-25",
+      "change_from_prior_run": "Added the specific Anti-Monopoly Law articles (22(4) and (5)) cited in the decision per WebSearch synthesis, and located a candidate company-IR-hosted document URL not previously captured."
+    },
+    {
+      "lead_id": "mmyt-q3-fy26-results",
+      "company": "MakeMyTrip",
+      "topic": "financial",
+      "summary": "No material change from 2026-12-24. This run's WebSearch synthesis adds segment-level detail not previously captured: hotels-and-packages revenue +9.7% reported / +14.4% constant currency; bus ticketing +16.5% reported / +21.2% constant currency; air ticketing roughly flat reported / +2.7% constant currency; rupee-translation FX losses of $5.3M per an earnings-call summary. The company's own non-IFRS 'constant currency' definition is now paraphrased: results assuming the current period's FX rates equal the comparable prior-year period's rates. The 6-K exhibit (Exhibit 99.1, filed with the January 21, 2026-dated 6-K -- note: this is the filing date for the quarter ended 2025-12-31, i.e., MakeMyTrip's fiscal Q3 FY26) is now explicitly identified as the primary source for all figures in this lead, with two SEC EDGAR Archives URLs located by WebSearch.",
+      "significance": "Two exact SEC EDGAR Archives URLs for MakeMyTrip 6-K exhibits were surfaced by WebSearch this run (data/1495153/000119312526017187 and .../000119312526017166) but neither was independently opened -- www.sec.gov remains blocked for this project. Until opened, the reported-vs-constant-currency revenue growth figures (10.6%/15.4%) and segment breakdown remain WebSearch synthesis, not a verified primary-source quotation.",
+      "candidate_primary_source": "https://www.sec.gov/Archives/edgar/data/1495153/000119312526017187/mmyt-ex99_1.htm and https://www.sec.gov/Archives/edgar/data/1495153/000119312526017166/mmyt-ex99_1.htm (two candidate SEC EDGAR Archives URLs for the Q3 FY26 6-K Exhibit 99.1; which one is the final/correct version not independently confirmed; not opened, blocked)",
+      "candidate_secondary_sources": [
+        "https://quartr.com/events/makemytrip-limited-mmyt-q3-2026_FGfq8M5r",
+        "https://www.fool.com/earnings/call-transcripts/2026/01/21/makemytrip-mmyt-q3-2026-earnings-call-transcript/",
+        "https://www.stocktitan.net/sec-filings/MMYT/6-k-make-my-trip-ltd-current-report-foreign-issuer-f30d4e853931.html"
+      ],
+      "opened_this_run": false,
+      "first_seen": "2026-12-22",
+      "updated": "2026-12-25",
+      "change_from_prior_run": "Added segment-level growth detail (hotels/packages, bus, air) and the FX-loss figure; located two exact SEC EDGAR Archives candidate URLs for the underlying 6-K exhibit."
+    },
+    {
+      "lead_id": "tx-ag-true-price-lawsuit-bkng",
+      "company": "Booking Holdings",
+      "topic": "regulatory / legal",
+      "summary": "RESOLVED (per WebSearch synthesis, still unverified against a primary document): the Texas Attorney General's 'true price' travel-reservation-site action, previously an open question (which entity it names), is a lawsuit filed by the Texas OAG against Booking Holdings in August 2023 in a San Antonio district court, alleging Deceptive Trade Practices Act violations for excluding mandatory fees from advertised room rates. It was settled in August 2025: Booking Holdings paid $9.5M total ($8M to the Texas Supreme Court Judicial Fund, $1.5M for the state's legal costs), agreed to disclose total price including mandatory fees upfront, and did not admit wrongdoing. This is therefore a historical, already-closed matter as of this run, not an open/ongoing action -- it predates this project's pilot and daily-coverage window (2026-09-28 onward) by roughly a year for the settlement and over three years for the filing.",
+      "significance": "Closes a standing open question from the 2026-12-24 report's next-run-priorities list (#7). Because the underlying filing date (2023) and settlement date (2025) both fall outside this project's coverage window (established 2026-09-28), this is not itself a candidate for a new development_id under AGENTS.md's dedupe/coverage logic -- it is background/context, not a new event within scope. No action needed beyond closing the open question.",
+      "candidate_primary_source": "https://www.texasattorneygeneral.gov/news/releases/office-attorney-general-sues-travel-reservation-site-deceptive-trade-practices-regarding-true-price and https://oag.state.tx.us/news/releases/attorney-general-ken-paxton-secures-historic-95-million-settlement-booking-engaging-deceptive-junk (neither opened; texasattorneygeneral.gov and oag.state.tx.us both blocked)",
+      "candidate_secondary_sources": [
+        "https://skift.com/2023/08/14/texas-sues-booking-holdings-over-allegedly-deceptive-fees",
+        "https://www.pymnts.com/legal/2025/booking-holdings-settles-texas-lawsuit-alleging-it-obscured-mandatory-fees",
+        "https://news.bloomberglaw.com/litigation/booking-com-pays-9-5-million-to-settle-texas-junk-fee-lawsuit"
+      ],
+      "opened_this_run": false,
+      "first_seen": "2026-12-25",
+      "updated": "2026-12-25",
+      "change_from_prior_run": "New this run: identifies the named entity (Booking Holdings), filing date (Aug 2023), and settlement (Aug 2025, $9.5M) by WebSearch synthesis; found no Expedia-named Texas AG 'true price' action. Recommend removing this from next-run priorities as out-of-window/resolved, pending primary confirmation if ever reachable."
+    },
+    {
+      "lead_id": "expe-dividend-2026-12",
+      "company": "Expedia Group",
+      "topic": "financial / dividend",
+      "summary": "No change from 2026-12-24. Not re-queried this run; carried forward unverified.",
+      "significance": "Same as 2026-12-24: unverified verbatim-reading filing quotation; www.sec.gov remains blocked.",
+      "candidate_primary_source": "https://www.sec.gov/Archives/edgar/data/0001324424/000132442426000059/expe-20261104.htm",
+      "candidate_secondary_sources": ["https://www.macroaxis.com/in-the-news/EXPE"],
+      "opened_this_run": false,
+      "first_seen": "2026-12-23",
+      "updated": "2026-12-24",
+      "change_from_prior_run": "Not re-queried this run."
+    },
+    {
+      "lead_id": "abnb-ai-lab-ip-sale-2026-11",
+      "company": "Airbnb",
+      "topic": "AI / related-party transaction / governance",
+      "summary": "No change from 2026-12-24. This run's fresh query for 'Airbnb Chesky AI lab December 2026' returned only June 2026 origin coverage (the initial Bloomberg/Fortune/Skift/TechCrunch reporting that Chesky was starting the lab) with nothing newly dated; no December 2026 update to the lab's name, team, funding, or Airbnb's related-party-transaction disclosure was found.",
+      "significance": "Unchanged; still entirely unverified against Airbnb's own Q3 2026 10-Q -- www.sec.gov remains blocked.",
+      "candidate_primary_source": "Airbnb Q3 2026 Form 10-Q, filed 2026-11-05 per Skift, related-party-transactions note",
+      "candidate_secondary_sources": [
+        "https://skift.com/2026/11/07/airbnb-sells-ip-to-ai-lab-owned-by-its-ceo-and-cto/",
+        "https://fourweekmba.com/ai-cheskys-new-ai-lab-paid-airbnb-7-1m-for-ip-filing-shows/"
+      ],
+      "opened_this_run": false,
+      "first_seen": "2026-12-21",
+      "updated": "2026-12-25",
+      "change_from_prior_run": "Re-queried with a December-2026-specific search; found no update. No new figures."
+    },
+    {
+      "lead_id": "bkng-dec-2026-general-sweep",
+      "company": "Booking Holdings",
+      "topic": "financial / general",
+      "summary": "No material change from 2026-12-24. One new secondary data point from this run's WebSearch synthesis: Q3 2026 net income reported as $2.717 billion (not previously captured at this precision), and room nights growth of 6.7% YoY (also new). Dividend ($0.42/share, record date Dec 11, pay date Dec 31, 2026), the $900M FTC/Priceline revenue reduction plus a further $100M G&A loss accrual (the $100M figure is new this run), and the OpenTable/me&u acquisition (expected close H1 2027) are all otherwise unchanged.",
+      "significance": "No new decision-relevant fact; the $2.717B net income and 6.7% room-nights growth and $100M G&A accrual are minor figure refinements useful for a future calculation once the Q3 10-Q itself can be opened.",
+      "candidate_primary_source": "Booking Holdings Q3 2026 Form 10-Q and Prepared Remarks, located at s25.q4cdn.com (blocked)",
+      "candidate_secondary_sources": [
+        "https://pulse2.com/booking-holdings-reports-54-5-billion-in-third-quarter-2026-gross-bookings-and-8-9-billion-in-revenue/",
+        "https://kalkine.com.au/news/dividend-stocks/booking-holdings-nasdaqbkng-dividend-record-date-december-11-a-usd-042-distribution-after-a-usd-900-million-ftc-revenue-reduction"
+      ],
+      "opened_this_run": false,
+      "first_seen": "2026-12-16",
+      "updated": "2026-12-25",
+      "change_from_prior_run": "Added net income ($2.717B), room-nights growth (6.7%), and a separate $100M G&A loss-accrual figure tied to the FTC/Priceline matter."
+    }
+  ],
+  "no_change_items": [
+    "Expedia's $676M acquisitions (Tiqets, CarTrawler, Layla) -- not re-queried this run.",
+    "Expedia's Fall 2026 product release (30+ AI features across Expedia/Hotels.com/Vrbo, Activity Planner, Vrbo AI Voice Agent, Hotels.com AI Compare, Responsible AI Council) -- re-surfaced this run via a general Expedia AI query but with no new date or figures beyond what secondary coverage (Hospitality Net, PhocusWire) already described in prior runs; still not opened at its primary source (expedia.com/product/release/fall2026).",
+    "Booking Holdings board appointment (Kurt Sievers) and 'Booking Partner Division' -- not re-queried this run.",
+    "SF 'People v. BookOnline' lawsuit -- not re-queried this run.",
+    "MakeMyTrip IPO/SEBI status -- not re-queried this run."
+  ]
+}

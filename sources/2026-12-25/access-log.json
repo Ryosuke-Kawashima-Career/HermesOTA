@@ -1,0 +1,58 @@
+{
+  "run_date": "2026-12-25",
+  "retrieval_timestamp_utc": "2026-12-25T17:34:00Z",
+  "environment_check": {
+    "tool": "get_environment",
+    "result": {
+      "network.type": "limited",
+      "allowed_hosts": [],
+      "is_default": true,
+      "editable_by_you": true,
+      "session_has_repository": true,
+      "saved_for_session_repositories": []
+    },
+    "called_twice_this_run": true,
+    "note": "Checked once before the update_environment attempt and once after, to confirm the attempt did not silently change anything. Both calls returned identical values."
+  },
+  "remediation_attempt": {
+    "tool": "update_environment",
+    "arguments_summary": "add_allowed_hosts for 20 hosts needed for SEC EDGAR, company IR, wire services, and key trade press (www.sec.gov, data.sec.gov, s25.q4cdn.com, ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, news.airbnb.com, www.prnewswire.com, www.globenewswire.com, www.businesswire.com, skift.com, www.phocuswire.com, pymnts.com, finance.yahoo.com, ctripcominternationalltd.gcs-web.com, s201.q4cdn.com, s202.q4cdn.com, www.stocktitan.net, quartr.com)",
+    "result": "refused: \"The update_environment call needs a person's approval, and nobody is present on this routine run, so it was refused and nothing was changed. Don't retry it, and don't look for another way to do what it would have done.\"",
+    "attempted_once_only": true,
+    "per_tool_instruction": "Instructed not to retry and not to seek another route to the same effect this run."
+  },
+  "fetch_attempts": [
+    {
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BKNG&type=10-Q",
+      "tool": "WebFetch",
+      "result": "error: getaddrinfo ENOTFOUND www.sec.gov",
+      "failure_type": "dns_resolution_blocked_by_session_network_policy"
+    },
+    {
+      "url": "https://skift.com/2026/07/27/chinas-770-million-crackdown-on-trip-com-is-really-about-platform-power/",
+      "tool": "WebFetch",
+      "result": "error: getaddrinfo ENOTFOUND skift.com",
+      "failure_type": "dns_resolution_blocked_by_session_network_policy",
+      "note": "First attempt this run to probe a non-SEC trade-press host directly; confirms the block is not limited to SEC/regulatory hosts."
+    },
+    {
+      "url": "https://www.stocktitan.net/sec-filings/MMYT/6-k-make-my-trip-ltd-current-report-foreign-issuer-431fa090ae1c.html",
+      "tool": "WebFetch",
+      "result": "error: getaddrinfo ENOTFOUND www.stocktitan.net",
+      "failure_type": "dns_resolution_blocked_by_session_network_policy"
+    }
+  ],
+  "websearch_queries": [
+    "Booking Holdings Expedia Trip.com MakeMyTrip Airbnb news December 25 2026",
+    "Trip.com Group SEC filing SAMR RMB 5.2 billion fine disclosure 6-K",
+    "MakeMyTrip Q3 FY26 6-K revenue growth constant currency reported currency",
+    "Airbnb Chesky AI lab December 2026",
+    "Booking Holdings news December 2026",
+    "Expedia Group news December 2026 AI product launch",
+    "\"MakeMyTrip\" OR \"Trip.com\" OR \"Expedia\" OR \"Booking Holdings\" OR \"Airbnb\" travel December 24 2026",
+    "Texas Attorney General travel reservation site \"true price\" lawsuit Booking Expedia"
+  ],
+  "scope_of_limitation": "Session-wide. Confirmed again this run that the block applies uniformly across SEC/regulatory hosts, company IR hosts, and ordinary trade-press hosts (skift.com, stocktitan.net) alike -- it is not limited to a subset of sensitive or financial hosts. No host tested since 2026-11-21 has resolved successfully.",
+  "consecutive_blocked_runs": "36th consecutive daily run blocked by this condition (2026-11-21 through 2026-12-25), per the prior run's count of 35 through 2026-12-24.",
+  "remediation_unchanged": "Unchanged: a person must either open this routine with \"Run now\" and approve the update_environment prompt live, or add the hosts manually in the environment's Network access settings (session/environment menu -> Edit -> Limited -> Allowed domains)."
+}

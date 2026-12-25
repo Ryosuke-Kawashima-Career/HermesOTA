@@ -1,0 +1,22 @@
+{
+  "cutoff": "2026-12-25T00:00:00Z",
+  "window_start": "2026-12-24T00:00:00Z",
+  "companies": [
+    "Booking Holdings",
+    "Expedia Group",
+    "Trip.com Group",
+    "MakeMyTrip",
+    "Airbnb"
+  ],
+  "source_manifest": null,
+  "new_developments_added": 0,
+  "status": "blocked_network_access_remediation_attempted_and_refused",
+  "limitations": "Thirty-sixth consecutive run blocked by the identical condition first reported 2026-11-21: get_environment shows network.type=limited, allowed_hosts=[], unchanged, checked twice this run. Unlike every run since 2026-12-03, this run attempted update_environment (requesting 20 specific hosts: SEC EDGAR, the four companies' IR sites, and key wire/trade-press hosts) directly on the session's Default environment, per get_environment's guidance that a routine-started session cannot switch environments and none is saved for this repository. The call was refused: 'nobody is present on this routine run... Don't retry it, and don't look for another way to do what it would have done.' Three WebFetch probes were also attempted and failed identically (getaddrinfo ENOTFOUND): www.sec.gov (baseline), skift.com (first non-SEC, non-financial trade-press host tested directly -- confirms the block is host-wide, not source-type-specific), and www.stocktitan.net (a SEC-filing-aggregator host). WebSearch remained available; eight queries were run, recorded in data/2026-12-25/leads-unverified.json. No new claim-level facts reached primary-source verification. One standing open question was resolved via WebSearch synthesis (unverified): the Texas Attorney General's 'true price' action names Booking Holdings, filed August 2023, settled August 2025 for $9.5M -- both dates outside this project's coverage window, so not added as an in-window development record.",
+  "access_log": "sources/2026-12-25/access-log.json",
+  "leads": "data/2026-12-25/leads-unverified.json",
+  "report": "reports/daily/2026-12-25.md",
+  "validated_at": null,
+  "validation_path": null,
+  "prior_checkpoint": "state/coverage-2026-12-24.json",
+  "remediation": "Changed this run: the blocker can no longer be resolved by any future unattended run attempting update_environment -- that path is confirmed refused and the refusal explicitly instructs against retrying. Resolution now requires direct human action: (a) open this run or routine in the Claude app, send a message, and approve the update_environment prompt live when it appears, or (b) start the routine with \"Run now\" and approve the prompt there, or (c) add the hosts directly in the environment's Network access settings (environment menu -> Edit -> Limited -> Allowed domains). Candidate host list (used in this run's refused request): www.sec.gov, data.sec.gov, s25.q4cdn.com, s201.q4cdn.com, s202.q4cdn.com, ir.bookingholdings.com, ir.expediagroup.com, investors.trip.com, ir.makemytrip.com, ctripcominternationalltd.gcs-web.com, news.airbnb.com, www.prnewswire.com, www.globenewswire.com, www.businesswire.com, skift.com, www.phocuswire.com, pymnts.com, finance.yahoo.com, www.stocktitan.net, quartr.com. This is now a thirty-six-day-old unresolved blocker with zero post-pilot claim-level records added in that span. A push notification IS sent this run (breaking the recent no-repeat pattern): the refusal confirms the blocker now requires direct human action rather than further agent retries, which is new, decision-relevant information. The next run should NOT retry update_environment, and should prioritize, once any host is allowed: (1) Trip.com's candidate IR-hosted 6-K document at ctripcominternationalltd.gcs-web.com for the SAMR decision, (2) either of the two SEC EDGAR Archives URLs located this run for MakeMyTrip's Q3 FY26 6-K Exhibit 99.1, (3) Airbnb's Q3 2026 10-Q related-party note, (4) Expedia's located 8-K/10-Q URLs for the dividend confirmation, (5) Booking Holdings' located q4cdn 10-Q/Prepared Remarks URLs, (6) the SF City Attorney 'People v. BookOnline' complaint PDF, (7) SEBI/NSE/BSE filings for MakeMyTrip's IPO status, (8) Expedia's $676M acquisitions figure against its own 10-Q footnote."
+}
